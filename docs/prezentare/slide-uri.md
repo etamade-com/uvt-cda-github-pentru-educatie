@@ -375,24 +375,25 @@ Surse:
 Un asistent AI care poate propune texte, explica Markdown și ajuta la construirea unei pagini web.
 
 ## Copilot Pro
-**1.000**
+**1.500**
 
-credite AI de bază / lună
+credite AI / lună (1.000 de bază + 500 suplimentare)
 
-## Copilot Max
-**10.000**
+## Exemplu UVT
+**1.500**
 
-credite AI de bază / lună
+credite AI / lună, observate în contul unui cadru didactic
 
-> 10.000 nu reprezintă un beneficiu academic garantat. Verificați limita din cont. [Planurile Copilot](https://docs.github.com/en/copilot/get-started/plans), reper: 1 decembrie 2026.
+> Cadrele didactice eligibile pot beneficia gratuit de Copilot Pro. Verificați numărul de credite din propriul cont. [Planurile Copilot](https://docs.github.com/en/copilot/get-started/plans), reper: 1 decembrie 2026.
 
 <!-- notes
-Cadrele didactice eligibile, cu statut academic confirmat, pot activa Copilot Pro gratuit. Studenții au Copilot Student, cu condiții proprii. Valorile reprezintă numărul de credite de bază indicat în documentația consultată la 1 decembrie 2026. Planurile și numărul de credite pot varia. Activarea Copilot nu este obligatorie pentru exerciții.
+Cadrele didactice eligibile, cu statut academic confirmat, pot activa Copilot Pro gratuit. Studenții au Copilot Student, cu condiții proprii. Documentația GitHub consultată la 1 decembrie 2026 indică pentru planul Copilot Pro 1.000 de credite de bază și 500 de credite suplimentare (flex allotment), în total 1.500 pe lună. Aceeași valoare a fost observată de formator în contul unui cadru didactic UVT. Componenta suplimentară poate varia, iar eligibilitatea academică și numărul de credite trebuie verificate în cont. Pentru comparație, planurile comerciale Pro+ și Max includ la această dată 7.000, respectiv 20.000 de credite lunare. Activarea Copilot nu este obligatorie pentru exerciții.
 
 Surse:
 - https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers
 - https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students
 - https://docs.github.com/en/copilot/get-started/plans
+- https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
 -->
 
 ---
