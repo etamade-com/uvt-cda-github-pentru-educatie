@@ -56,10 +56,14 @@ Ce informație ar trebui să primească elevul?
 
 Aspecte disponibile: `cover`, `quote`, `cards`, `steps`, `compare`, `files`, `numbers`, `table`, `code`, `activity`. Recomandăm cel mult 3–4 casete pe slide și propoziții scurte. Notele rămân ascunse în prezentarea obișnuită, dar sunt publice în fișierul Markdown. Dacă o prezentare conține conținut nepublic, nu o publicați prin acest site.
 
+## Reutilizarea prezentărilor
+
+Materialele didactice originale sunt disponibile sub [CC BY 4.0](../LICENSE-CONTENT.md), iar codul sub [MIT](../LICENSE). Păstrați atribuirea autorului, linkul către sursă și licență și menționați modificările. Siglele și mărcile nu sunt incluse în licență; înlocuiți-le sau eliminați-le în adaptările pentru care nu aveți dreptul de reutilizare.
+
 ## De reținut
 
 O prezentare pe web poate fi actualizată după curs. Dacă studenții trebuie să lucreze după o ediție precisă, indicați data/versiunea și conservați copia de la momentul respectiv. Verificați întotdeauna lizibilitatea pe proiector și pe telefon.
 
-Pentru local/offline, urmați instrucțiunile din [README](../README.md) și [ghidul formatorului](../organizare/README.md).
+Pentru testare locală și export offline, consultați [documentația tehnică](../organizare/intretinere.md).
 
 [Înapoi la început](../README.md)

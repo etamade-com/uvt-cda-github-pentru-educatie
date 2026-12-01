@@ -1,0 +1,61 @@
+# Întreținerea proiectului
+
+Repository: [etamade-com/uvt-cda-github-pentru-educatie](https://github.com/etamade-com/uvt-cda-github-pentru-educatie) · [Site-ul atelierului](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/)
+
+## Structură
+
+| Fișier / director | Rol |
+| --- | --- |
+| `docs/` | Site static publicat prin GitHub Pages. |
+| `docs/prezentare/slide-uri.md` | Sursa prezentării atelierului. |
+| `docs/prezentare/seminar-exemplu.md` | Sursa prezentării demonstrative. |
+| `docs/seminar/ghid.md` | Sursa ghidului online. |
+| `docs/assets/site.js` | Afișarea conținutului Markdown. |
+| `docs/assets/deck.js`, `deck.css` | Interfața și tema prezentărilor. |
+| `docs/assets/base.css`, `brand/` | Stiluri și resurse grafice locale. |
+| `tools/export-offline.py` | Export opțional al prezentării într-un singur HTML. |
+
+Site-ul folosește HTML, CSS, JavaScript și Markdown. Nu este necesară instalarea unui generator, a unor biblioteci externe sau compilarea. Nu distribuiți sigle și mărci în afara condițiilor permise de titulari.
+
+## Publicare
+
+Repository-ul original este public și servește drept șablon. În **Settings → Pages → Build and deployment**, folosiți **Deploy from a branch**, ramura `main` și directorul `/docs`. Păstrați `docs/.nojekyll`. Publicarea folosește infrastructura GitHub Pages; nu necesită un workflow propriu de compilare.
+
+Pentru actualizări, editați sursa Markdown în ramura de lucru, verificați rezultatul, apoi deschideți un pull request către `main`. După merge, verificați publicarea din fila Actions și deschideți site-ul.
+
+Dacă publicați o copie pe alt cont, actualizați linkurile explicite din README și, dacă utilizați un domeniu personalizat, valoarea `fallbackRepository` din `docs/assets/site.js`. La adresele standard GitHub Pages, site-ul deduce repository-ul din adresă.
+
+## Testare locală
+
+Cu Python 3 disponibil, din rădăcina repository-ului:
+
+```bash
+python3 -m http.server 8000 --directory docs
+```
+
+Deschideți `http://localhost:8000/`, `http://localhost:8000/prezentare/` sau `http://localhost:8000/prezentare/seminar-exemplu.html`.
+
+Nu deschideți direct pagina de prezentare prin dublu clic: browserul poate bloca citirea fișierelor Markdown locale. Pentru afișarea offline nu este nevoie de internet; linkurile externe și operațiunile GitHub necesită conexiune.
+
+## Export offline
+
+Scriptul utilizează exclusiv biblioteca standard Python. Generați o copie autonomă:
+
+```bash
+python3 tools/export-offline.py
+python3 tools/export-offline.py --demo seminar-offline.html
+```
+
+Fișierele rezultate (`prezentare-offline.html`, `seminar-offline.html`) pot fi deschise în browser fără server. Exportul include stilurile, codul, slide-urile și resursele de brand locale. Regenerați-l după modificarea sursei. Pentru alte imagini sau fișiere media adăugate ulterior, folosiți serverul local și verificați disponibilitatea lor offline.
+
+## Verificări înainte de atelier
+
+- Deschideți prezentarea și exemplul de seminar.
+- Verificați navigarea, cuprinsul, notele separate și editorul Markdown.
+- Testați afișarea pe proiector și pe telefon.
+- Verificați linkurile către resurse și demonstrația Pages.
+- Păstrați copia offline actualizată.
+
+Nu modificați codul sau tema cu puțin timp înainte de atelier fără a verifica afișarea tuturor diapozitivelor. Păstrați [licențele și atribuirea](../LICENSE-CONTENT.md).
+
+[Înapoi la ghidul formatorului](README.md) · [Pagina principală](../README.md)

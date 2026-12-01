@@ -1,6 +1,16 @@
 # Identitate vizuală și credite
 
-- ETAMADE: https://etamade.ro/ și https://github.com/etamade-com/website. Fișierele SVG provin din arhiva sursă ETAMADE v3 (septembrie 2026), recuperată în conversație. Contururile siglei sunt păstrate, iar umplerea variantei pentru proiecție este fixată la culoarea temei. Simbolul sculptural provine din site. Familia de fonturi este cea de sistem folosită de site; nu se distribuie fișiere de font.
-- CDA–UVT: https://cda.uvt.ro/conferinta-cda-2026/. Sigla originală din `docs/assets/brand/cda-logo.webp` a fost furnizată de formator (457 × 490 pixeli, fundal transparent). URL-ul indicat de formator: https://cda.uvt.ro/wp-content/uploads/2022/11/cropped-Logo-CDA-03-1.png. Fișierul WEBP este păstrat fără redesenare sau modificare de conținut. Culorile albastre și aurii ale temei sunt o adaptare inspirată din identitatea CDA, nu specificații certificate de un manual de brand.
-- Rendererul și interfața prezentării sunt realizate în HTML, CSS și JavaScript local, pornind de la prima versiune HTML a atelierului. Nu există dependențe de biblioteci de prezentare sau de generatoare externe.
-- Acesta este suportul atelierului autorului, nu site-ul oficial CDA sau UVT. Siglele aparțin titularilor. Înainte de publicare, confirmați dreptul de utilizare și licența materialelor didactice originale.
+## Autor și surse
+
+- Adrian Marinescu · ETAMADE — autorul atelierului „Introducere în utilizarea GitHub pentru educație”, Conferința CDA 2026, Universitatea de Vest din Timișoara.
+- ETAMADE: https://etamade.ro/ și https://github.com/etamade-com/website. Sigla și simbolul sculptural provin din identitatea vizuală ETAMADE. Tema folosește fonturi de sistem, fără distribuirea de fișiere de font.
+- CDA–UVT: https://cda.uvt.ro/conferinta-cda-2026/. Sigla originală este stocată în `docs/assets/brand/cda-logo.webp`. Sursa oficială: https://cda.uvt.ro/wp-content/uploads/2022/11/cropped-Logo-CDA-03-1.png. Accentele albastre și aurii sunt inspirate de identitatea CDA, nu reprezintă o specificație oficială a manualului de brand.
+- Referințele pedagogice sunt indicate în materialele respective și în [bibliografie](05-resurse/bibliografie.md).
+
+## Licențe și drepturi
+
+Codul original este licențiat [MIT](LICENSE), iar materialele didactice originale [CC BY 4.0](LICENSE-CONTENT.md).
+
+Siglele, mărcile și materialele terților rămân ale titularilor și sunt excluse din licențele proiectului. Reutilizarea lor necesită respectarea drepturilor aplicabile; în materialele adaptate, nu sugerați afilierea sau aprobarea din partea ETAMADE, CDA ori UVT.
+
+Acesta este suportul atelierului, nu site-ul oficial al conferinței sau al universității.

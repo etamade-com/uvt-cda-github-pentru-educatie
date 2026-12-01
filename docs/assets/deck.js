@@ -1,11 +1,11 @@
 (() => {
 'use strict';
-const {el,inline,blocks,repo,offline,setupLinks}=window.CDA;
+const {el,inline,blocks,repo,setupLinks}=window.CDA;
 const $=id=>document.getElementById(id);
 const sourceFile=document.body.dataset.source||'slide-uri.md';
 const demo=document.body.dataset.deck==='seminar';
 const brandImage=(name,cls,alt)=>{const img=el('img',cls);img.src=window.CDA_BRAND?.[name]||'../assets/brand/'+name;img.alt=alt;img.decoding='sync';return img;};
-let rawSlides=[], originals=[], index=0, drawerMode='', dirty=new Set(), notesWindow=null;
+let rawSlides=[], originals=[], index=0, dirty=new Set(), notesWindow=null;
 const dialog=$('drawer'), stage=$('stage');
 function splitDeck(text){
   const chunks=[];let cur=[],fenced=false,inNotes=false;
@@ -77,7 +77,7 @@ function showError(message){stage.replaceChildren(el('div','error',message));}
 function fromHash(){const m=location.hash.match(/^#slide-(\d+)$/);return m?Number(m[1])-1:0;}
 function downloadSource(){const blob=new Blob([rawSlides.join('\n\n---\n\n')+'\n'],{type:'text/markdown;charset=utf-8'});const url=URL.createObjectURL(blob);const a=el('a');a.href=url;a.download=sourceFile;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);}
 function openDrawer(mode){
-  if(!rawSlides.length)return;drawerMode=mode;dialog.dataset.mode=mode;const c=$('drawer-content');c.replaceChildren();const data=parse(rawSlides[index]);
+  if(!rawSlides.length)return;dialog.dataset.mode=mode;const c=$('drawer-content');c.replaceChildren();const data=parse(rawSlides[index]);
   if(mode==='overview'){
     $('drawer-title').textContent='Cuprins · '+rawSlides.length+' slide-uri';const grid=el('div','overview-grid');rawSlides.forEach((raw,i)=>{const d=parse(raw);const b=el('button','overview-item'+(i===index?' active':''));if(i===index)b.setAttribute('aria-current','true');b.append(el('b','',String(i+1).padStart(2,'0')),el('span','',d.title));b.addEventListener('click',()=>{dialog.close();go(i)});grid.append(b)});c.append(grid);
   }else if(mode==='notes'){
