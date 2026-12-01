@@ -1,0 +1,65 @@
+# Prezentări didactice în Markdown și HTML
+
+Prezentarea atelierului este chiar o demonstrație a acestei metode. În loc să păstrăm câte un fișier PPTX pentru fiecare an universitar, putem păstra conținutul unei prezentări ca text, îl putem revizui în Git și afișa pe web.
+
+## De ce merită încercat în educație?
+
+- **Actualizare:** putem corecta o cerință, o bibliografie sau o explicație; după publicare, studenții folosesc aceeași adresă.
+- **Revizuire colegială:** diferențele dintre două ediții sunt vizibile rând cu rând. Un coleg poate propune o adaptare prin pull request.
+- **Reutilizare:** conținutul text poate fi preluat într-o fișă, într-un ghid sau într-o conversație cu AI, dacă drepturile și regulile instituției permit.
+- **Trasabilitate:** mesajul commit-ului și istoricul ne ajută să reconstruim modificările. Pentru o ediție stabilă, păstrăm un tag/release sau link la commit; site-ul public curent se poate schimba.
+
+Nu este o metodă de predare în sine care garantează învățarea, ci o tehnică de elaborare, colaborare și publicare a suportului didactic. PowerPoint rămâne potrivit pentru prezentări cu elemente vizuale complexe și aspect fix.
+
+## Cum este construită prezentarea noastră?
+
+| Fișier | Rol |
+| --- | --- |
+| [`docs/prezentare/slide-uri.md`](../docs/prezentare/slide-uri.md) | Conținutul prezentării și notele; sursa unică pe care o edităm |
+| [`docs/prezentare/index.html`](../docs/prezentare/index.html) | Interfața de prezentare |
+| `docs/assets/deck.css` | Aspectul diapozitivelor |
+| `docs/assets/deck.js` și `site.js` | Navigarea și afișarea Markdown |
+| `docs/.nojekyll` | Permite publicarea fișierelor statice fără conversia implicită Jekyll |
+
+Nu există un pas de compilare obligatoriu, CDN sau server de aplicație. Siglele și stilurile se găsesc local în `docs/assets/brand/` și în CSS. Exemplul de șase slide-uri din [seminar-exemplu.md](../docs/prezentare/seminar-exemplu.md) folosește același renderer. Browserul citește fișierul Markdown publicat în același site și îl afișează ca slide-uri. Acest exemplu are un renderer local pentru o **submulțime documentată** a sintaxei Markdown, nu întreaga specificație CommonMark/GFM. Sunt acceptate titluri, paragrafe, liste simple, liste numerotate, căsuțe de bifat, text aldin/cursiv, linkuri, imagini cu text alternativ și URL permis, tabele simple, citate, cod între backticks și blocuri de cod. Evitați listele imbricate, HTML brut, tabelele cu caractere `|` în celule și formatarea avansată. Pentru imagini, folosiți URL-uri relative explicite, de exemplu `../assets/imagine.png`, ori adrese HTTPS autorizate.
+
+## Mini-exercițiu: schimbăm un slide
+
+1. Deschideți prezentarea din site și alegeți **Sursă**. Puteți modifica temporar textul slide-ului curent, apoi apăsați **Previzualizează**. Aceasta nu modifică repository-ul și se pierde la reîncărcare.
+2. În copia proprie a repository-ului, deschideți `docs/prezentare/slide-uri.md` și editați un exemplu, de pildă slide-ul „Ce a schimbat studentul după feedback?”. Folosiți un exemplu fictiv din disciplina dumneavoastră. Din site, butonul **Editează pe GitHub** deschide editorul fișierului din ramura `main` (trebuie să aveți permisiune de scriere).
+3. Salvați un commit cu mesajul `Adaptez exemplul de obiectiv pentru seminarul meu`. Pentru o revizuire în echipă, lucrați pe o ramură și deschideți un pull request.
+4. Deschideți **History** și observați diferențele. Dacă Pages este activ, așteptați publicarea și reîncărcați site-ul; nu este necesar să modificați fișierele HTML sau JavaScript.
+5. Dacă ați previzualizat mai multe schimbări în editorul site-ului, opțiunea **Descarcă toate slide-urile (.md)** include și modificările temporare; înlocuiți sursa din copia proprie și salvați-o în GitHub. Nu este o sincronizare automată cu contul GitHub.
+
+## Cum adăugăm un slide nou?
+
+Deschideți sursa completă și adăugați un separator `---` pe un rând propriu între diapozitive. Începeți fiecare diapozitiv cu un titlu `#`. Primul paragraf este subtitlul; titlurile `##` delimitează casete de conținut. Comentariul opțional `section` stabilește secțiunea, iar `layout` alege aspectul. Un exemplu:
+
+```markdown
+<!-- section: Seminar 4; layout: cards -->
+# Ce este evaluarea formativă?
+
+La final, studenții vor formula un feedback care indică următorul pas.
+
+## Activitate
+Analizați în perechi un caz fictiv.
+
+## Reflecție
+Ce informație ar trebui să primească elevul?
+
+> Un feedback util îl ajută pe elev să știe ce are de făcut mai departe.
+
+<!-- notes
+Întrebați participanții ce ar schimba în exemplu.
+-->
+```
+
+Aspecte disponibile: `cover`, `quote`, `cards`, `steps`, `compare`, `files`, `numbers`, `table`, `code`, `activity`. Recomandăm cel mult 3–4 casete pe slide și propoziții scurte. Notele rămân ascunse în prezentarea obișnuită, dar sunt publice în fișierul Markdown. Dacă o prezentare conține conținut nepublic, nu o publicați prin acest site.
+
+## De reținut
+
+O prezentare pe web poate fi actualizată după curs. Dacă studenții trebuie să lucreze după o ediție precisă, indicați data/versiunea și conservați copia de la momentul respectiv. Verificați întotdeauna lizibilitatea pe proiector și pe telefon.
+
+Pentru local/offline, urmați instrucțiunile din [README](../README.md) și [ghidul formatorului](../organizare/README.md).
+
+[Înapoi la început](../README.md)

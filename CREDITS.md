@@ -1,0 +1,6 @@
+# Identitate vizuală și credite
+
+- ETAMADE: https://etamade.ro/ și https://github.com/etamade-com/website. Fișierele SVG provin din arhiva sursă ETAMADE v3 (septembrie 2026), recuperată în conversație. Contururile siglei sunt păstrate, iar umplerea variantei pentru proiecție este fixată la culoarea temei. Simbolul sculptural provine din site. Familia de fonturi este cea de sistem folosită de site; nu se distribuie fișiere de font.
+- CDA–UVT: https://cda.uvt.ro/conferinta-cda-2026/. Sigla originală din `docs/assets/brand/cda-logo.webp` a fost furnizată de formator (457 × 490 pixeli, fundal transparent). URL-ul indicat de formator: https://cda.uvt.ro/wp-content/uploads/2022/11/cropped-Logo-CDA-03-1.png. Fișierul WEBP este păstrat fără redesenare sau modificare de conținut. Culorile albastre și aurii ale temei sunt o adaptare inspirată din identitatea CDA, nu specificații certificate de un manual de brand.
+- Rendererul și interfața prezentării sunt realizate în HTML, CSS și JavaScript local, pornind de la prima versiune HTML a atelierului. Nu există dependențe de biblioteci de prezentare sau de generatoare externe.
+- Acesta este suportul atelierului autorului, nu site-ul oficial CDA sau UVT. Siglele aparțin titularilor. Înainte de publicare, confirmați dreptul de utilizare și licența materialelor didactice originale.

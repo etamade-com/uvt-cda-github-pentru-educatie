@@ -1,0 +1,81 @@
+<!-- section: Seminar demonstrativ; layout: cover -->
+# Feedbackul care ajută elevul să învețe
+
+Exemplu de seminar DPPD · material fictiv
+
+**Ce poate face elevul mai bine după ce primește feedback?**
+
+<!-- notes
+Exemplu editabil pentru proiectul P5. Invitați participanții să adapteze obiectivele, situația și activitatea la disciplina lor. Apăsați N pentru notițe și → pentru următorul slide.
+-->
+
+---
+
+<!-- section: Seminar demonstrativ; layout: cards -->
+# La finalul seminarului
+
+Studenții vor putea formula un feedback care indică:
+
+- ce a realizat elevul; 
+- ce anume trebuie îmbunătățit; 
+- un pas concret pentru a continua.
+
+<!-- notes
+Întrebați studenții cum se deosebește feedbackul descriptiv de o notă.
+
+Sursă: https://doi.org/10.3102/003465430298487
+-->
+
+---
+
+<!-- section: Seminar demonstrativ; layout: quote -->
+# O situație de la clasă
+
+Un elev a rezolvat corect exercițiul, dar nu a explicat raționamentul.
+
+> „Foarte bine!”
+
+Ce informație îi lipsește elevului pentru a ști cum să progreseze?
+
+<!-- notes
+Lăsați un minut de gândire individuală. Nu prezentați imediat exemplul următor.
+-->
+
+---
+
+<!-- section: Seminar demonstrativ; layout: cards -->
+# Lucrăm în perechi
+
+1. Formulați o observație descriptivă.
+2. Propuneți un pas următor, realizabil de către elev.
+3. Comparați răspunsurile și explicați o diferență.
+
+<!-- notes
+Acordați 5 minute. Un student joacă rolul profesorului, celălalt pe cel al colegului care oferă feedback.
+-->
+
+---
+
+<!-- section: Seminar demonstrativ; layout: quote -->
+# Exemplu de răspuns
+
+> Ai ales operația potrivită și ai obținut rezultatul corect. La următorul exercițiu, explică într-o propoziție de ce ai ales această operație.
+
+<!-- notes
+Încurajați variante argumentate, nu un singur răspuns corect.
+-->
+
+---
+
+<!-- section: Seminar demonstrativ; layout: cards -->
+# Reflecție și revizuire
+
+- Ce ajută elevul să acționeze mai departe?
+- Cum am adapta exemplul pentru disciplina noastră?
+- Ce modificare am consemna în Git și de ce?
+
+**Surse:** [Hattie și Timperley (2007)](https://doi.org/10.3102/003465430298487) · [Black și Wiliam (1998)](https://doi.org/10.1080/0969595980050102)
+
+<!-- notes
+Invitați studenții să modifice materialul în Markdown. După feedback, cereți un commit cu o explicație pedagogică, nu doar „actualizare”.
+-->

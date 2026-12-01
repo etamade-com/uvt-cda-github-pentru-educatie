@@ -1,0 +1,25 @@
+# P5 (bonus). Prezentarea unui seminar, versionată în Git
+
+**2–3 ore | individual sau în perechi | opțional**
+
+Pornind de la propria copie a repository-ului, realizați o prezentare de 5–8 slide-uri pentru o temă de pedagogie, didactica specialității sau practică pedagogică. Folosiți chiar structura HTML și Markdown a atelierului.
+
+## Cerințe
+
+- [ ] Un titlu și un rezultat de învățare observabil.
+- [ ] O explicație clară, un exemplu fictiv, o activitate și o întrebare de reflecție.
+- [ ] Trimiteri bibliografice verificate și text alternativ la imagini, dacă există.
+- [ ] Cel puțin două versiuni în Git, cu mesaje de commit care explică modificările.
+- [ ] O revizuire pedagogică argumentată, de preferat în urma unui feedback colegial.
+- [ ] Prezentarea este lizibilă în browser, la dimensiunea unui proiector și pe telefon.
+
+## Pașii tehnici
+
+1. Citiți [ghidul de prezentări HTML](../05-resurse/prezentari-html.md).
+2. În proiectul propriu, adaptați `docs/prezentare/slide-uri.md` sau porniți de la [exemplul de șase slide-uri](../docs/prezentare/seminar-exemplu.md). Pentru acesta din urmă, pagina de afișare este `prezentare/seminar-exemplu.html`. Păstrați 5–8 slide-uri, separați-le prin `---` și utilizați `#`, `##`, liste sau un exemplu de cod.
+3. Salvați prima versiune, apoi revizuiți-o. Deschideți istoricul sau folosiți o ramură și un pull request.
+4. Dacă materialul este destinat publicului, activați Pages din `main` / `docs` și deschideți adresa care se termină în `/prezentare/`. Nu faceți public un repository care conține date private; prezentați local dacă este nevoie.
+
+**Rezultat:** adresa site-ului sau o demonstrație locală, linkul autorizat către versiunea/commit-ul din Git și o scurtă reflecție: ce schimbare a fost importantă pedagogic și de ce?
+
+[Toate proiectele](README.md)
