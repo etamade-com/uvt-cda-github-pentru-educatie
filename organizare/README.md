@@ -4,46 +4,46 @@
 
 1. Verificați [repository-ul publicat](https://github.com/etamade-com/uvt-cda-github-pentru-educatie) și opțiunea Settings → General → Template repository, astfel încât participanții să își poată crea propriile copii.
 2. În Settings → General → Features, activați Issues dacă doriți discuții ulterioare. Nu acordați tuturor participanților drept de editare asupra repository-ului original.
-3. Materialele didactice originale sunt licențiate [CC BY 4.0](../LICENSE-CONTENT.md), iar codul [MIT](../LICENSE). Verificați drepturile de publicare pentru orice material adăugat, inclusiv note și resurse ale terților. Păstrați atribuirea și respectați drepturile asupra siglelor.
+3. Materialele didactice originale sunt licențiate [CC BY 4.0](../LICENSE-CONTENT.md), iar codul [MIT](../LICENSE). Verificați dreptul de publicare pentru toate materialele adăugate, inclusiv notele și resursele terților. Menționați autorul și sursa și respectați drepturile asupra siglelor.
 4. Verificați [site-ul atelierului](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/), [ghidul de seminar](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/seminar/) și [prezentarea](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/prezentare/) pe proiector. Configurarea Pages este descrisă în [documentația tehnică](intretinere.md).
-5. Testați traseul **Use this template**, într-un repository separat, apoi ștergeți sau arhivați copia de test dacă nu vă mai trebuie. Efectuați un commit, un PR și un merge. Verificați accesul la pagină și afișarea fișierelor.
-6. Distribuiți linkul repository-ului original și invitați participanții să își creeze/verifice contul GitHub înainte de atelier, dacă pot. Nu condiționați participarea de activarea GitHub Education sau Copilot.
+5. Testați crearea unui proiect prin **Use this template** într-un repository separat. Ulterior, puteți șterge sau arhiva copia de test. Creați un commit, deschideți un pull request și integrați modificarea prin merge. Verificați accesul la pagină și afișarea fișierelor.
+6. Distribuiți linkul repository-ului original și invitați participanții să își creeze și să își verifice contul GitHub înainte de atelier, în măsura posibilităților. Nu condiționați participarea de activarea GitHub Education sau Copilot.
 
 ## Agenda flexibilă (150 de minute)
 
 | Interval | Activitate | Obiectiv |
 | --- | --- | --- |
 | 10:15–10:45 | Introducere, istoria Git, DPPD, Education și AI | Context și motivație |
-| 10:45–11:00 | Cont și copie din șablon | Fiecare intră în propriul proiect |
+| 10:45–11:00 | Cont și copie din șablon | Fiecare participant își creează propriul proiect |
 | 11:00–11:20 | Exercițiul 1 | Markdown, commit și istoric |
 | 11:20–11:45 | Exercițiul 2 | Branch, PR, feedback, merge |
-| 11:45–11:50 | Pauză | Recuperăm ritmul |
+| 11:45–11:50 | Pauză | Pauză și sprijin individual |
 | 11:50–12:05 | Bonus PDF–Markdown–AI | Conversie și verificare; opțional |
 | 12:05–12:25 | GitHub Pages + prezentarea HTML | Demonstrație: ghidul seminarului și sursa Markdown a slide-urilor |
-| 12:25–12:35 | Rezervă / mini-proiect cu AI / întrebări | Recuperăm pașii rămași |
+| 12:25–12:35 | Rezervă / miniproiect cu AI / întrebări | Recuperăm pașii rămași |
 | 12:35–12:45 | Proiecte pentru acasă și concluzii | Transfer în activitatea didactică |
 
-**Notă:** prezentarea HTML are 42 de slide-uri și urmărește această agendă. Slide-urile 29–30 dezvăluie tehnica de construire și versionare a prezentărilor web. Pentru un ritm bun, folosiți Cuprins pentru a sări peste exemple opționale. Anexele 41–42 sunt pentru aprofundare.
+**Notă:** prezentarea HTML are 42 de slide-uri și urmărește această agendă. Slide-urile 29–30 dezvăluie tehnica de construire și versionare a prezentărilor web. Dacă timpul este limitat, folosiți butonul **Cuprins** pentru a omite exemplele opționale. Anexele 41–42 sunt pentru aprofundare.
 
-## Ritmul pentru minimum 12 participanți
+## Organizarea activităților pentru cel puțin 12 participanți
 
 Lucrați în minimum șase perechi. Fiecare își păstrează contul propriu; colegii se ajută și își explică pașii. După exercițiul 1, verificați rapid dacă majoritatea a găsit istoricul. Dacă nu, demonstrați din nou, fără a trece la activitățile opționale. Pentru feedback, un comentariu verbal bine formulat este preferabil unei întârzieri provocate de configurarea accesului la un proiect privat.
 
 ## Dacă timpul devine insuficient
 
 - La 11:20, dacă încă se creează conturi: treceți la o demonstrație a PR-ului în proiectul formatorului; participanții continuă ulterior.
-- La 11:45: prioritizați înțelegerea commit-ului și a PR-ului. Nu este necesar ca toți să fi făcut merge.
-- La 12:05: arătați un site deja publicat dacă Pages întârzie. Nu așteptați în grup după fiecare publicare.
+- La 11:45: prioritizați înțelegerea commit-ului și a PR-ului. Nu este obligatoriu ca fiecare participant să fi integrat deja modificarea.
+- La 12:05: arătați un site deja publicat dacă Pages întârzie. Nu întrerupeți activitatea întregului grup pentru fiecare publicare.
 - La 12:35: treceți obligatoriu la proiecte, recapitulare și întrebări.
 
-Dacă nu funcționează internetul, deschideți fișa Markdown într-un editor local, comparați oral două variante și folosiți exportul HTML offline sau serverul local indicat în [documentația tehnică](intretinere.md). Regenerați exportul după schimbările sursei prin `python3 tools/export-offline.py`. Dacă accesul la AI lipsește, exemplul se poate discuta fără apel AI.
+Dacă nu funcționează internetul, deschideți fișa Markdown într-un editor local, comparați oral două variante și folosiți exportul HTML offline sau serverul local indicat în [documentația tehnică](intretinere.md). Regenerați exportul după schimbările sursei prin `python3 tools/export-offline.py`. Dacă nu este disponibil un instrument AI, discutați exemplul fără a-l utiliza.
 
 ## Demonstrația prezentării HTML (în intervalul Pages)
 
 1. Porniți prezentarea din browser. Folosiți **F** pentru ecran complet, **N** pentru note și **O** pentru cuprins. Notele apar într-un dialog; opțiunea **Deschide notele într-o fereastră separată** permite mutarea lor pe al doilea monitor. Fereastra se sincronizează cu slide-ul curent. Dacă browserul blochează ferestrele pop-up, utilizați dialogul.
 2. La slide-ul 29, apăsați **Sursă**; modificați temporar o propoziție, apoi **Previzualizează**. Arătați că nu s-a modificat repository-ul.
-3. Într-un proiect de test, deschideți `docs/prezentare/slide-uri.md` în GitHub și salvați un commit. Arătați istoricul. După publicare, reîncărcați site-ul. Nu promiteți actualizare instantanee.
-4. Dacă nu avem timp, lăsați [proiectul P5](../04-proiecte-acasa/p5-prezentare-html.md) pentru acasă.
+3. Într-un proiect de test, deschideți `docs/prezentare/slide-uri.md` în GitHub și salvați un commit. Arătați istoricul. După publicare, reîncărcați site-ul. Explicați că actualizarea site-ului nu este instantanee.
+4. Dacă timpul nu permite, lăsați [proiectul P5](../04-proiecte-acasa/p5-prezentare-html.md) pentru acasă.
 
 ## Întreținerea repository-ului
 

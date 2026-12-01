@@ -12,8 +12,8 @@ Un elev a redactat un răspuns la o cerință de argumentare. Profesorul îi spu
 
 ## Activitate
 
-1. Identificați în perechi de ce mesajul nu îl ajută suficient pe elev (5 minute).
-2. Formulați un feedback care indică ce este deja reușit și care este următorul pas (10 minute).
+1. Discutați în perechi de ce mesajul nu îl ajută suficient pe elev (5 minute).
+2. Formulați un mesaj de feedback care evidențiază reușita elevului și îi indică următorul pas (10 minute).
 3. Discutați două exemple în plen și motivați alegerea formulărilor (10 minute).
 4. Notați individual o idee pe care ați aplica-o în practica pedagogică (5 minute).
 

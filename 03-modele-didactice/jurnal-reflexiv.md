@@ -1,6 +1,6 @@
 # Jurnal reflexiv – după o lecție
 
-*Șablon gol, adaptabil. În atelier, răspunsurile sunt fictive.*
+*Model adaptabil de jurnal. În cadrul atelierului, răspunsurile se referă la situații fictive.*
 
 ## Ce mi-am propus?
 
@@ -16,6 +16,6 @@ Ce sugestie ați primit? Ce considerați că merită schimbat și de ce?
 
 ## Ce voi încerca data viitoare?
 
-Formulați o schimbare mică și un indiciu prin care veți observa dacă a funcționat.
+Propuneți o schimbare punctuală și precizați prin ce indicator veți aprecia efectul ei.
 
 > Istoricul modificărilor poate susține reflecția, dar nu dovedește singur autoratul sau calitatea predării.

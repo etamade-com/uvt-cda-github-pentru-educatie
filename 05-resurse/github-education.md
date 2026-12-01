@@ -1,14 +1,14 @@
 # GitHub Education și Copilot
 
-GitHub oferă beneficii pentru mediul academic; verificarea statutului este separată de crearea unui cont și poate dura câteva zile sau mai mult. Nu așteptați aprobarea pentru a parcurge exercițiile din atelier.
+GitHub oferă beneficii pentru mediul academic; verificarea statutului academic presupune o cerere distinctă de crearea contului și poate dura câteva zile sau mai mult. Nu așteptați aprobarea pentru a parcurge exercițiile din atelier.
 
 - [GitHub Education](https://education.github.com/) — punct de plecare pentru verificare.
-- [Student Developer Pack](https://education.github.com/pack) — oferte pentru studenții eligibili, nu pachetul destinat automat profesorilor.
+- [Student Developer Pack](https://education.github.com/pack) — beneficii destinate studenților eligibili, distincte de cele oferite cadrelor didactice.
 - [GitHub Education pentru cadre didactice](https://github.com/education/teachers) — informații pentru formatori.
-- [Planuri GitHub Copilot](https://github.com/features/copilot/plans) — verificați beneficiile, eligibilitatea și limitele disponibile contului dumneavoastră la momentul activării.
+- [Planuri GitHub Copilot](https://github.com/features/copilot/plans) — verificați beneficiile, eligibilitatea și limitele aplicabile contului dumneavoastră la momentul activării.
 
-Înainte să solicitați verificarea, adăugați și confirmați adresa instituțională în cont. Urmați cerințele afișate pentru statutul dumneavoastră de cadru didactic sau student. Nu încărcați dovezi de statut în repository; trimiteți-le doar prin fluxul oficial de verificare, dacă sunt solicitate.
+Înainte de a solicita verificarea, adăugați și confirmați în cont adresa de e-mail instituțională. Urmați cerințele afișate pentru statutul dumneavoastră de cadru didactic sau student. Nu încărcați documente justificative în repository. Dacă vi se solicită, transmiteți-le numai prin procedura oficială de verificare.
 
-Copilot poate ajuta la redactarea și structurarea unui material, dar verificarea pedagogică, bibliografică și a datelor rămâne responsabilitatea autorului. Creditele și limitele se pot modifica; nu presupunem o alocație identică pentru toate conturile academice.
+Copilot poate ajuta la redactarea și structurarea unui material, dar autorul rămâne responsabil de calitatea pedagogică, verificarea informațiilor și a referințelor bibliografice. Numărul de credite AI și limitele de utilizare se pot modifica și pot diferi între conturile academice.
 
 [Înapoi la început](../README.md)

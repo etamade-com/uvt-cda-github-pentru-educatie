@@ -8,7 +8,7 @@ Exemplu de seminar DPPD · material fictiv
 <!-- notes
 Licență pentru materialul didactic original: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Autor: Adrian Marinescu (ETAMADE). Sursa: https://github.com/etamade-com/uvt-cda-github-pentru-educatie. La reutilizare, indicați modificările; siglele și materialele terților sunt excluse.
 
-Exemplu editabil pentru proiectul P5. Invitați participanții să adapteze obiectivele, situația și activitatea la disciplina lor. Apăsați N pentru notițe și → pentru următorul slide.
+Exemplu editabil pentru proiectul P5. Invitați participanții să adapteze obiectivele, situația și activitatea la disciplina lor. Apăsați N pentru note și → pentru următorul slide.
 -->
 
 ---
@@ -18,8 +18,8 @@ Exemplu editabil pentru proiectul P5. Invitați participanții să adapteze obie
 
 Studenții vor putea formula un feedback care indică:
 
-- ce a realizat elevul; 
-- ce anume trebuie îmbunătățit; 
+- ce a realizat elevul;
+- ce anume trebuie îmbunătățit;
 - un pas concret pentru a continua.
 
 <!-- notes
@@ -37,7 +37,7 @@ Un elev a rezolvat corect exercițiul, dar nu a explicat raționamentul.
 
 > „Foarte bine!”
 
-Ce informație îi lipsește elevului pentru a ști cum să progreseze?
+Ce informație i-ar fi utilă elevului pentru a progresa?
 
 <!-- notes
 Lăsați un minut de gândire individuală. Nu prezentați imediat exemplul următor.
@@ -49,11 +49,11 @@ Lăsați un minut de gândire individuală. Nu prezentați imediat exemplul urm�
 # Lucrăm în perechi
 
 1. Formulați o observație descriptivă.
-2. Propuneți un pas următor, realizabil de către elev.
+2. Propuneți o acțiune concretă, pe care elevul o poate realiza.
 3. Comparați răspunsurile și explicați o diferență.
 
 <!-- notes
-Acordați 5 minute. Un student joacă rolul profesorului, celălalt pe cel al colegului care oferă feedback.
+Acordați 5 minute. Un student joacă rolul profesorului, iar partenerul oferă feedback asupra formulării propuse.
 -->
 
 ---
@@ -72,12 +72,12 @@ Acordați 5 minute. Un student joacă rolul profesorului, celălalt pe cel al co
 <!-- section: Seminar demonstrativ; layout: cards -->
 # Reflecție și revizuire
 
-- Ce ajută elevul să acționeze mai departe?
+- Ce îl ajută pe elev să progreseze?
 - Cum am adapta exemplul pentru disciplina noastră?
 - Ce modificare am consemna în Git și de ce?
 
 **Surse:** [Hattie și Timperley (2007)](https://doi.org/10.3102/003465430298487) · [Black și Wiliam (1998)](https://doi.org/10.1080/0969595980050102)
 
 <!-- notes
-Invitați studenții să modifice materialul în Markdown. După feedback, cereți un commit cu o explicație pedagogică, nu doar „actualizare”.
+Invitați studenții să modifice materialul în Markdown. După discuție, solicitați consemnarea revizuirii printr-un commit al cărui mesaj explică modificarea, nu doar „actualizare”.
 -->

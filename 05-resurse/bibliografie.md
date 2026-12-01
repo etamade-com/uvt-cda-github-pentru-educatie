@@ -1,6 +1,6 @@
 # Repere pedagogice și documentație
 
-GitHub este un instrument. Referințele pedagogice de mai jos ajută la formularea scopurilor atelierului, nu demonstrează prin ele însele eficiența GitHub în formarea profesorilor.
+GitHub este un instrument. Referințele pedagogice de mai jos fundamentează obiectivele atelierului. Ele nu demonstrează în sine eficiența utilizării GitHub în formarea profesorilor.
 
 ## Pedagogie și competențe digitale
 

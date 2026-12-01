@@ -15,11 +15,11 @@ Repository: [etamade-com/uvt-cda-github-pentru-educatie](https://github.com/etam
 | `docs/assets/base.css`, `brand/` | Stiluri și resurse grafice locale. |
 | `tools/export-offline.py` | Export opțional al prezentării într-un singur HTML. |
 
-Site-ul folosește HTML, CSS, JavaScript și Markdown. Nu este necesară instalarea unui generator, a unor biblioteci externe sau compilarea. Nu distribuiți sigle și mărci în afara condițiilor permise de titulari.
+Site-ul folosește HTML, CSS, JavaScript și Markdown. Nu este nevoie să instalați generatoare ori biblioteci externe sau să compilați sursele. Nu distribuiți sigle și mărci în afara condițiilor permise de titulari.
 
 ## Publicare
 
-Repository-ul original este public și servește drept șablon. În **Settings → Pages → Build and deployment**, folosiți **Deploy from a branch**, ramura `main` și directorul `/docs`. Păstrați `docs/.nojekyll`. Publicarea folosește infrastructura GitHub Pages; nu necesită un workflow propriu de compilare.
+Repository-ul original este public și poate fi utilizat drept șablon. În **Settings → Pages → Build and deployment**, folosiți **Deploy from a branch**, ramura `main` și directorul `/docs`. Păstrați `docs/.nojekyll`. Publicarea folosește infrastructura GitHub Pages; nu necesită un workflow propriu de compilare.
 
 Pentru actualizări, editați sursa Markdown în ramura de lucru, verificați rezultatul, apoi deschideți un pull request către `main`. După merge, verificați publicarea din fila Actions și deschideți site-ul.
 
@@ -27,7 +27,7 @@ Dacă publicați o copie pe alt cont, actualizați linkurile explicite din READM
 
 ## Testare locală
 
-Cu Python 3 disponibil, din rădăcina repository-ului:
+Dacă aveți Python 3 instalat, executați următoarea comandă din directorul principal al repository-ului:
 
 ```bash
 python3 -m http.server 8000 --directory docs
@@ -46,12 +46,12 @@ python3 tools/export-offline.py
 python3 tools/export-offline.py --demo seminar-offline.html
 ```
 
-Fișierele rezultate (`prezentare-offline.html`, `seminar-offline.html`) pot fi deschise în browser fără server. Exportul include stilurile, codul, slide-urile și resursele de brand locale. Regenerați-l după modificarea sursei. Pentru alte imagini sau fișiere media adăugate ulterior, folosiți serverul local și verificați disponibilitatea lor offline.
+Fișierele rezultate (`prezentare-offline.html`, `seminar-offline.html`) pot fi deschise în browser fără server. Exportul include stilurile, codul, slide-urile și resursele de brand locale. Regenerați-l după modificarea sursei. Pentru imaginile sau fișierele multimedia adăugate ulterior, utilizați serverul local și verificați dacă pot fi accesate fără internet.
 
 ## Verificări înainte de atelier
 
 - Deschideți prezentarea și exemplul de seminar.
-- Verificați navigarea, cuprinsul, notele separate și editorul Markdown.
+- Verificați navigarea, cuprinsul, fereastra cu note pentru prezentator și editorul Markdown.
 - Testați afișarea pe proiector și pe telefon.
 - Verificați linkurile către resurse și demonstrația Pages.
 - Păstrați copia offline actualizată.

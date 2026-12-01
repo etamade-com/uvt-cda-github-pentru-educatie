@@ -1,19 +1,19 @@
 # Fișă de observare a lecției
 
-*Model orientativ pentru interasistență și practică pedagogică; completați cu observații fictive în atelier.*
+*Model orientativ pentru interasistență și practică pedagogică. În cadrul atelierului, folosiți situații fictive.*
 
 | Aspect urmărit | Întrebare de orientare | Observație / exemplu |
 | --- | --- | --- |
 | Obiective | Elevii înțeleg ce au de realizat? | — |
 | Activități | Sarcinile susțin atingerea obiectivelor? | — |
-| Participare | Există ocazii de implicare pentru toți elevii? | — |
+| Participare | Au toți elevii posibilitatea de a participa activ? | — |
 | Feedback | Elevii știu care este următorul pas? | — |
 | Evaluare | Ce dovezi avem că elevii au învățat? | — |
 
 ## Discuție după lecție
 
-- Un aspect care a funcționat și un exemplu observabil:
+- Un aspect reușit al lecției, susținut de un exemplu concret:
 - O sugestie concretă de îmbunătățire:
-- O întrebare la care viitorul profesor ar putea reflecta:
+- O întrebare care să îl ajute pe viitorul profesor să reflecteze asupra lecției:
 
-Notați observații despre situații, nu etichete despre persoane. Fișa nu este un instrument validat sau o grilă oficială de notare.
+Descrieți situații observate, fără a eticheta persoanele. Fișa nu este un instrument validat sau o grilă oficială de notare.
