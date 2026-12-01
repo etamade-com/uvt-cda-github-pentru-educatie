@@ -12,6 +12,8 @@ Senior Software Engineer și AI Ambassador · Fondator ETAMADE
 > O prezentare care este ea însăși un material didactic versionat.
 
 <!-- notes
+Licență pentru materialul didactic original: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Autor: Adrian Marinescu (ETAMADE). Sursa: https://github.com/etamade-com/uvt-cda-github-pentru-educatie. La reutilizare, indicați modificările; siglele și materialele terților sunt excluse.
+
 Bună dimineața! Eu vin din lumea dezvoltării software, dumneavoastră din lumea formării profesorilor. Nu suntem aici să învățăm programare, ci să vedem ce putem împrumuta din felul în care informaticienii își organizează munca. Spuneți publicului că prezentarea este deschisă în browser, iar spre final veți dezvălui cum este construită și cum o putem modifica.
 
 Surse:
@@ -123,7 +125,7 @@ Două ore și jumătate. Un singur proiect de lucru, pe care îl dezvoltăm pas 
 > Prioritatea: propria copie, un commit și o propunere discutată. Skills rămâne pentru aprofundare.
 
 <!-- notes
-La 12:45 ne dorim ca participanții să înțeleagă un repository, un commit și un pull request. Nu urmărim finalizarea mecanică a trei cursuri. Perechi: cel puțin șase. Pages și editarea prezentării pot fi demonstrate de formator dacă timpul este limitat. Agenda înlocuiește traseul inițial din prezentarea PPTX.
+La 12:45 ne dorim ca participanții să înțeleagă un repository, un commit și un pull request. Nu urmărim finalizarea mecanică a trei cursuri. Perechi: cel puțin șase. Pages și editarea prezentării pot fi demonstrate de formator dacă timpul este limitat.
 
 Surse:
 - https://cda.uvt.ro/conferinta-cda-2026/

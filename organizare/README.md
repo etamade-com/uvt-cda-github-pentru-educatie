@@ -2,10 +2,10 @@
 
 ## Înainte de atelier
 
-1. Creați un repository gol și public, `uvt-cda-github-pentru-educatie`, în organizația `etamade-com`. Copiați conținutul directorului dezarhivat `uvt-cda-github-pentru-educatie` în el (nu directorul exterior). Activați Settings → General → Template repository.
+1. Verificați [repository-ul publicat](https://github.com/etamade-com/uvt-cda-github-pentru-educatie) și opțiunea Settings → General → Template repository, astfel încât participanții să își poată crea propriile copii.
 2. În Settings → General → Features, activați Issues dacă doriți discuții ulterioare. Nu acordați tuturor participanților drept de editare asupra repository-ului original.
-3. Verificați dreptul de a publica prezentarea, inclusiv notele de prezentator, care sunt accesibile în sursa Markdown. Stabiliți o licență potrivită materialelor originale; de exemplu, CC BY 4.0 dacă doriți să permiteți reutilizarea și adaptarea cu atribuire. Arhiva nu atribuie automat o licență în numele autorului.
-4. Configurați Pages: Settings → Pages → Deploy from a branch → `main` → `/docs` → Save. Verificați site-ul înainte de atelier. Păstrați un exemplu deja publicat pentru demonstrație, la `/seminar/`, și testați `/prezentare/` pe proiector. `.nojekyll` permite publicarea statică a fișierelor.
+3. Materialele didactice originale sunt licențiate [CC BY 4.0](../LICENSE-CONTENT.md), iar codul [MIT](../LICENSE). Verificați drepturile de publicare pentru orice material adăugat, inclusiv note și resurse ale terților. Păstrați atribuirea și respectați drepturile asupra siglelor.
+4. Verificați [site-ul atelierului](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/), [ghidul de seminar](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/seminar/) și [prezentarea](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/prezentare/) pe proiector. Configurarea Pages este descrisă în [documentația tehnică](intretinere.md).
 5. Testați traseul **Use this template**, într-un repository separat, apoi ștergeți sau arhivați copia de test dacă nu vă mai trebuie. Efectuați un commit, un PR și un merge. Verificați accesul la pagină și afișarea fișierelor.
 6. Distribuiți linkul repository-ului original și invitați participanții să își creeze/verifice contul GitHub înainte de atelier, dacă pot. Nu condiționați participarea de activarea GitHub Education sau Copilot.
 
@@ -36,7 +36,7 @@ Lucrați în minimum șase perechi. Fiecare își păstrează contul propriu; co
 - La 12:05: arătați un site deja publicat dacă Pages întârzie. Nu așteptați în grup după fiecare publicare.
 - La 12:35: treceți obligatoriu la proiecte, recapitulare și întrebări.
 
-Dacă nu funcționează internetul, deschideți fișa Markdown într-un editor local, comparați oral două variante și folosiți exportul HTML offline sau serverul local indicat în README. Regenerați exportul după schimbările sursei prin `python3 tools/export-offline.py`. Dacă accesul la AI lipsește, exemplul se poate discuta fără apel AI.
+Dacă nu funcționează internetul, deschideți fișa Markdown într-un editor local, comparați oral două variante și folosiți exportul HTML offline sau serverul local indicat în [documentația tehnică](intretinere.md). Regenerați exportul după schimbările sursei prin `python3 tools/export-offline.py`. Dacă accesul la AI lipsește, exemplul se poate discuta fără apel AI.
 
 ## Demonstrația prezentării HTML (în intervalul Pages)
 
@@ -45,17 +45,8 @@ Dacă nu funcționează internetul, deschideți fișa Markdown într-un editor l
 3. Într-un proiect de test, deschideți `docs/prezentare/slide-uri.md` în GitHub și salvați un commit. Arătați istoricul. După publicare, reîncărcați site-ul. Nu promiteți actualizare instantanee.
 4. Dacă nu avem timp, lăsați [proiectul P5](../04-proiecte-acasa/p5-prezentare-html.md) pentru acasă.
 
-## Comenzi opționale de publicare (pentru formator, nu participanți)
+## Întreținerea repository-ului
 
-După dezarhivare, intrați în directorul `uvt-cda-github-pentru-educatie`. Cu Git și GitHub CLI deja instalate și autentificate, puteți crea un repository nou prin:
-
-```bash
-git init -b main
-git add .
-git commit -m "Materiale atelier CDA 2026"
-gh repo create etamade-com/uvt-cda-github-pentru-educatie --public --source=. --remote=origin --push
-```
-
-Dacă repository-ul există deja, nu executați comanda de creare; adaptați publicarea la proiectul existent. Pentru varianta grafică, folosiți New repository → upload files. Activați opțiunea Template repository după publicare.
+Consultați [documentația tehnică](intretinere.md) pentru publicare, testare locală și export offline.
 
 [Înapoi la început](../README.md)

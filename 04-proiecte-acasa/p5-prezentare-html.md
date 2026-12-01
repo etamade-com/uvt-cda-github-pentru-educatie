@@ -13,6 +13,8 @@ Pornind de la propria copie a repository-ului, realizați o prezentare de 5–8 
 - [ ] O revizuire pedagogică argumentată, de preferat în urma unui feedback colegial.
 - [ ] Prezentarea este lizibilă în browser, la dimensiunea unui proiector și pe telefon.
 
+**Atribuire:** dacă adaptați materialele atelierului, respectați [licența CC BY 4.0](../LICENSE-CONTENT.md): creditați autorul, indicați sursa, licența și modificările. Siglele și mărcile sunt excluse; nu le reutilizați fără dreptul necesar.
+
 ## Pașii tehnici
 
 1. Citiți [ghidul de prezentări HTML](../05-resurse/prezentari-html.md).

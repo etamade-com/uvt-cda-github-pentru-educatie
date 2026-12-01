@@ -6,6 +6,8 @@ Exemplu de seminar DPPD · material fictiv
 **Ce poate face elevul mai bine după ce primește feedback?**
 
 <!-- notes
+Licență pentru materialul didactic original: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Autor: Adrian Marinescu (ETAMADE). Sursa: https://github.com/etamade-com/uvt-cda-github-pentru-educatie. La reutilizare, indicați modificările; siglele și materialele terților sunt excluse.
+
 Exemplu editabil pentru proiectul P5. Invitați participanții să adapteze obiectivele, situația și activitatea la disciplina lor. Apăsați N pentru notițe și → pentru următorul slide.
 -->
 
