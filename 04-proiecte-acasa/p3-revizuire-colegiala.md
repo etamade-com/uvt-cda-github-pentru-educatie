@@ -2,12 +2,12 @@
 
 **2–3 ore | în perechi**
 
-Un coleg pornește un repository comun cu [fișa de observare](../03-modele-didactice/fisa-observare.md). Invită al doilea coleg ca colaborator, doar dacă ambii sunt de acord și conținutul este potrivit. Celălalt acceptă invitația înainte de a lucra. Folosiți același repository pentru a putea lucra pe ramuri și PR-uri comune; două copii independente create din șablon nu au istoric comun.
+Unul dintre participanți creează un repository comun, pornind de la [fișa de observare](../03-modele-didactice/fisa-observare.md). Dacă ambii sunt de acord, iar materialul permite lucrul în comun, îi trimite partenerului o invitație de colaborare din **Settings → Collaborators**. Partenerul acceptă invitația înainte de a începe activitatea. Lucrați în același repository: veți putea folosi ramuri de lucru și pull request-uri comune. Două proiecte independente, create din același șablon, nu au un istoric Git comun.
 
-- [ ] Deschideți cel puțin două issues cu sugestii concrete.
-- [ ] Un coleg creează o ramură și modifică fișa; deschide un PR către `main`.
-- [ ] Celălalt citește diferențele și lasă feedback prin Files changed / Conversation.
-- [ ] Integrați o propunere acceptată, explicând decizia; nu acceptați schimbări doar pentru a bifa sarcina.
+- [ ] Înregistrați cel puțin două sugestii concrete în secțiunea **Issues**.
+- [ ] Unul dintre participanți creează o ramură de lucru, modifică fișa și deschide un pull request către `main`.
+- [ ] Partenerul analizează modificările și oferă feedback în fila **Files changed** sau **Conversation**.
+- [ ] Integrați o propunere asupra căreia ați convenit și explicați decizia. Nu aprobați modificări doar pentru a îndeplini formal cerința.
 - [ ] Reflectați asupra modului în care colaborarea ar putea sprijini practica pedagogică.
 
 [Toate proiectele](README.md)

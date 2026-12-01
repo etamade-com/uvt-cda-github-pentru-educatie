@@ -1,6 +1,6 @@
 # Model orientativ de proiect de lecție
 
-*Situație fictivă, propusă pentru exerciții de practică pedagogică. Adaptați la disciplina, clasa și programa școlară reale; nu este un formular oficial UVT.*
+*Situație fictivă, propusă pentru exerciții de practică pedagogică. Adaptați modelul la disciplină, la nivelul clasei și la programa școlară. Acesta nu este un formular oficial al UVT.*
 
 | Element | Propunere |
 | --- | --- |
@@ -29,7 +29,7 @@ La finalul lecției, elevul va putea:
 
 ## Evaluare formativă
 
-Profesorul observă dacă argumentele susțin opinia și oferă o sugestie concretă. Biletul de ieșire cere fiecărui elev să consemneze ce a modificat și de ce.
+Profesorul observă dacă argumentele susțin opinia și oferă o sugestie concretă. Prin biletul de ieșire, fiecare elev consemnează ce a modificat și de ce.
 
 ## Întrebare pentru mentor
 

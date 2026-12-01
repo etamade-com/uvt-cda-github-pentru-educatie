@@ -1,6 +1,6 @@
 # Markdown pe scurt
 
-Markdown este text obișnuit, cu câteva semne pentru structură. GitHub îl afișează într-o formă ușor de citit. În editorul GitHub, **Preview** permite verificarea rezultatului înainte de salvare.
+Markdown este un format de text simplu, în care folosim câteva semne pentru a structura și formata conținutul. GitHub îl afișează într-o formă ușor de citit. În editorul GitHub, **Preview** permite verificarea rezultatului înainte de salvare.
 
 | Ce vrem să scriem | Cum scriem |
 | --- | --- |
@@ -40,6 +40,6 @@ La final, studenții vor putea...
 
 ### Când folosim Markdown și când păstrăm Word/PDF?
 
-Markdown este potrivit pentru conținut bazat pe text, ghiduri, fișe, liste și documente care se revizuiesc frecvent. Word și PDF rămân utile când contează forma exactă, macheta, semnătura, figurile complexe sau distribuirea oficială. Puteți păstra ambele variante. Git poate versiona și fișiere binare, dar diferențele rând cu rând sunt mult mai ușor de urmărit în text simplu.
+Markdown este potrivit pentru materiale predominant textuale: ghiduri, fișe, liste și documente revizuite frecvent. Word și PDF rămân utile când contează forma exactă, macheta, semnătura, figurile complexe sau distribuirea oficială. Puteți păstra ambele variante. Git poate păstra și versiunile fișierelor binare, însă compararea modificărilor, rând cu rând, este mult mai ușoară în fișierele text.
 
 [Documentația GitHub despre Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) · [Înapoi la început](../README.md)

@@ -9,21 +9,21 @@ Licența se aplică prezentărilor și notelor originale, exercițiilor, exemple
 - [Textul juridic al licenței (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode)
 - [Rezumatul în limba română](https://creativecommons.org/licenses/by/4.0/deed.ro)
 
-Puteți copia, distribui, traduce, modifica și utiliza aceste materiale, inclusiv comercial, cu respectarea termenilor licenței. Atribuiți autorul și proiectul, furnizați un link către sursa originală și către licență, păstrați notificările aplicabile și indicați dacă ați modificat materialul. Nu sugerați că autorul sau instituțiile menționate aprobă adaptarea dumneavoastră.
+Puteți copia, distribui, traduce, modifica și utiliza aceste materiale, inclusiv comercial, cu respectarea termenilor licenței. Menționați autorul și proiectul, includeți linkuri către sursa originală și licență, păstrați notificările aplicabile și precizați dacă ați modificat materialul. Nu sugerați că autorul sau instituțiile menționate aprobă adaptarea dumneavoastră.
 
 ### Exemplu de atribuire
 
 > Adrian Marinescu (ETAMADE), „Introducere în utilizarea GitHub pentru educație”, CDA 2026 – UVT. Sursa: [repository-ul atelierului](https://github.com/etamade-com/uvt-cda-github-pentru-educatie). Licență: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Menționați modificările, dacă există.]
 
-Atribuirea poate fi inclusă într-un slide de credite, într-o bibliografie, în subsolul unei pagini sau într-un README, într-o formă rezonabilă pentru mediul folosit.
+Atribuirea poate fi inclusă într-un diapozitiv dedicat surselor și atribuirii, într-o bibliografie, în subsolul unei pagini sau într-un README, într-o formă rezonabilă pentru mediul folosit.
 
 ## Cod — MIT
 
-Licența [MIT](LICENSE) se aplică exclusiv codului software original (HTML, CSS, JavaScript și scripturilor auxiliare Python, precum și documentației tehnice originale aferente), nu materialelor didactice, siglelor sau mărcilor. La redistribuirea codului ori a unor părți substanțiale, păstrați notificarea de copyright și textul licenței MIT. Când redistribuiți un fișier mixt, respectați separat licențele codului și ale conținutului.
+Licența [MIT](LICENSE) se aplică exclusiv codului software original (HTML, CSS, JavaScript și scripturilor auxiliare Python, precum și documentației tehnice originale aferente). Materialele didactice, siglele și mărcile nu intră în sfera acestei licențe. La redistribuirea codului ori a unor părți substanțiale, păstrați notificarea de copyright și textul licenței MIT. Când redistribuiți un fișier mixt, respectați separat licențele codului și ale conținutului.
 
 ## Elemente excluse
 
-Siglele și mărcile ETAMADE, CDA și UVT, resursele grafice din `docs/assets/brand/`, precum și conținutul aparținând terților (inclusiv operele citate sau către care trimit linkurile bibliografice) nu sunt acordate sub MIT ori CC BY 4.0 prin acest repository. Consultați [creditele](CREDITS.md) și drepturile titularilor. În adaptările destinate altor contexte, înlocuiți sau eliminați siglele pentru care nu aveți permisiune de reutilizare. Menționarea autorului și sursei nu necesită păstrarea siglelor.
+Siglele și mărcile ETAMADE, CDA și UVT, resursele grafice din `docs/assets/brand/`, precum și conținutul aparținând terților (inclusiv operele citate sau către care trimit linkurile bibliografice) nu fac obiectul licențelor MIT sau CC BY 4.0 acordate prin acest repository. Consultați [creditele](CREDITS.md) și drepturile titularilor. În adaptările destinate altor contexte, înlocuiți sau eliminați siglele pentru care nu aveți permisiune de reutilizare. Menționarea autorului și a sursei nu impune păstrarea siglelor.
 
 Nu sunt acordate drepturi asupra datelor personale sau materialelor confidențiale. Licențele nu modifică excepțiile sau limitările legale aplicabile.
 

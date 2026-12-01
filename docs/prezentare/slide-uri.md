@@ -1,7 +1,7 @@
 <!-- section: CDA 2026 · UVT; layout: cover -->
 # Introducere în utilizarea GitHub pentru educație
 
-Cum construim, revizuim și transmitem mai departe materialele didactice?
+Cum elaborăm, revizuim și distribuim materialele didactice?
 
 **Adrian Marinescu**
 
@@ -9,12 +9,12 @@ Senior Software Engineer și AI Ambassador · Fondator ETAMADE
 
 5 decembrie 2026 · 10:15–12:45
 
-> O prezentare care este ea însăși un material didactic versionat.
+> Un material didactic cu propriul istoric al modificărilor.
 
 <!-- notes
 Licență pentru materialul didactic original: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Autor: Adrian Marinescu (ETAMADE). Sursa: https://github.com/etamade-com/uvt-cda-github-pentru-educatie. La reutilizare, indicați modificările; siglele și materialele terților sunt excluse.
 
-Bună dimineața! Eu vin din lumea dezvoltării software, dumneavoastră din lumea formării profesorilor. Nu suntem aici să învățăm programare, ci să vedem ce putem împrumuta din felul în care informaticienii își organizează munca. Spuneți publicului că prezentarea este deschisă în browser, iar spre final veți dezvălui cum este construită și cum o putem modifica.
+Bună dimineața! Eu lucrez în domeniul dezvoltării software, iar dumneavoastră vă ocupați de formarea profesorilor. Nu suntem aici să învățăm programare, ci să vedem ce putem împrumuta din felul în care informaticienii își organizează munca. Spuneți publicului că prezentarea este deschisă în browser, iar spre final veți dezvălui cum este construită și cum o putem modifica.
 
 Surse:
 - https://cda.uvt.ro/conferinta-cda-2026/
@@ -43,7 +43,7 @@ Imaginați-vă că urmăriți proiectul de lecție al unui student aflat în pra
 > Dacă vedem doar rezultatul, ce pierdem din povestea învățării?
 
 <!-- notes
-Ridicați mâna dacă vă sună cunoscut. Cereți un exemplu din practică pedagogică, din elaborarea unei fișe sau a unei lucrări. Nu criticați Word: unele instrumente au deja istoric al versiunilor. Problema apare când fișierele separate împrăștie contextul prin e-mailuri și conversații. Git este deosebit de util când avem un întreg proiect și fișiere text, nu pentru compararea vizuală a fișierelor Word.
+Invitați participanții să ridice mâna dacă recunosc situația. Cereți un exemplu din practică pedagogică, din elaborarea unei fișe sau a unei lucrări. Nu criticați Word: unele instrumente oferă deja un istoric al versiunilor. Problema apare când versiunile și explicațiile modificărilor se pierd printre e-mailuri și conversații. Git este deosebit de util când avem un întreg proiect și fișiere text, nu pentru compararea vizuală a fișierelor Word.
 -->
 
 ---
@@ -57,7 +57,7 @@ De la prima idee la lecția predată, studentul revine asupra alegerilor sale.
 Formulează obiectivele și alege activitățile.
 
 ## Primește feedback
-Mentorul observă ce nu se leagă încă.
+Mentorul identifică aspectele care necesită îmbunătățiri.
 
 ## Revizuiește
 Studentul schimbă materialul și explică de ce.
@@ -68,7 +68,7 @@ După lecție, notează ce ar face diferit.
 > Cum putem păstra urmele fiecărei etape, fără zeci de fișiere?
 
 <!-- notes
-Acesta este firul roșu al atelierului. Întrebați cine folosește jurnalul reflexiv, portofoliul și feedbackul mentorului. Conectați cu DigCompEdu: 1.3, practica reflexivă, și 4.3, feedback și planificare. Nu schimbăm pedagogia printr-o aplicație, ci facem loc pentru documentarea revizuirilor.
+Acesta este firul roșu al atelierului. Întrebați cine folosește jurnalul reflexiv, portofoliul și feedbackul mentorului. Faceți legătura cu DigCompEdu: 1.3, practica reflexivă, și 4.3, feedback și planificare. Nu schimbăm pedagogia printr-o aplicație, ci facilităm documentarea revizuirilor.
 
 Surse:
 - https://uvt.ro/educatie/studii-la-uvt/formarea-cadrelor-didactice/
@@ -95,7 +95,7 @@ Adaptăm materiale împreună cu alți profesori, pentru contexte diferite.
 > Astăzi încercăm toate acestea direct în browser, fără programare.
 
 <!-- notes
-Conectați cu formarea psihopedagogică UVT: proiectarea, organizarea și evaluarea activităților instructiv-educative, utilizarea tehnologiilor digitale și diferențierea. Exemplele sunt propuneri didactice, nu cerințe DPPD. Legați de CDA: AI poate crea materiale, evaluarea și etica le validează, iar Git ajută la urmărirea dezvoltării lor.
+Faceți legătura cu formarea psihopedagogică la UVT: proiectarea, organizarea și evaluarea activităților instructiv-educative, utilizarea tehnologiilor digitale și diferențierea. Exemplele sunt propuneri didactice, nu cerințe DPPD. Faceți legătura cu tema conferinței CDA: AI poate genera materiale, profesorul le verifică din perspectivă pedagogică și etică, iar Git permite urmărirea revizuirilor.
 
 Surse:
 - https://cda.uvt.ro/conferinta-cda-2026/
@@ -122,10 +122,10 @@ Două ore și jumătate. Un singur proiect de lucru, pe care îl dezvoltăm pas 
 | 12:25–12:35 | Rezervă / mini-proiect cu AI |
 | 12:35–12:45 | Proiecte pentru acasă, concluzii |
 
-> Prioritatea: propria copie, un commit și o propunere discutată. Skills rămâne pentru aprofundare.
+> Prioritatea: propria copie, un commit și o propunere discutată. GitHub Skills rămâne o resursă pentru aprofundare.
 
 <!-- notes
-La 12:45 ne dorim ca participanții să înțeleagă un repository, un commit și un pull request. Nu urmărim finalizarea mecanică a trei cursuri. Perechi: cel puțin șase. Pages și editarea prezentării pot fi demonstrate de formator dacă timpul este limitat.
+La 12:45 ne dorim ca participanții să înțeleagă un repository, un commit și un pull request. Accentul cade pe înțelegerea conceptelor, nu pe finalizarea formală a trei cursuri. Organizați participanții în cel puțin șase perechi. Pages și editarea prezentării pot fi demonstrate de formator dacă timpul este limitat.
 
 Surse:
 - https://cda.uvt.ro/conferinta-cda-2026/
@@ -139,7 +139,7 @@ Surse:
 <!-- section: 02 / Istoria Git; layout: steps -->
 # Cum a apărut Git?
 
-Linus Torvalds avea nevoie de un mod rapid de a reuni contribuțiile la Linux.
+Linus Torvalds avea nevoie de o metodă rapidă de integrare a contribuțiilor la Linux.
 
 ## 1991–2002
 **Modificări prin e-mail**
@@ -159,7 +159,7 @@ Torvalds începe să dezvolte o soluție proprie, rapidă și distribuită.
 > Mai mulți oameni pot lucra separat, fără să piardă istoricul comun.
 
 <!-- notes
-Linux este nucleul unui sistem de operare, iar Torvalds este inițiatorul lui. Git nu este primul sistem de control al versiunilor. Când utilizarea gratuită a BitKeeper a fost retrasă pentru comunitatea Linux, proiectul a avut nevoie de o alternativă. Un exemplu apropiat: zece mentori care propun modificări la aceeași rubrică de practică.
+Linux este nucleul unui sistem de operare, iar Torvalds este inițiatorul lui. Git nu este primul sistem de control al versiunilor. Când comunitatea Linux a pierdut accesul gratuit la BitKeeper, proiectul a avut nevoie de o alternativă. Un exemplu din educație: zece mentori care propun modificări la aceeași rubrică de practică.
 
 Surse:
 - https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git.html
@@ -181,7 +181,7 @@ Găzduiește proiecte Git și ne oferă un loc comun pentru colaborare, feedback
 > GitLab, Bitbucket și Codeberg folosesc aceeași tehnologie Git. Alegem GitHub pentru Education, Skills și Pages.
 
 <!-- notes
-Git este open source; GitHub este un serviciu online. Nu confundați tehnologia cu platforma. Word și Google Docs au propriile funcții de istoric. Git oferă istoric pentru un întreg proiect, ramuri și un proces de revizuire pentru mai multe fișiere.
+Git este open source; GitHub este un serviciu online. Nu confundați tehnologia cu platforma. Word și Google Docs au propriile funcții de istoric. Git păstrează istoricul întregului proiect și permite lucrul pe ramuri și revizuirea mai multor fișiere.
 
 Surse:
 - https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
@@ -216,7 +216,7 @@ Nu mai salvăm câte un dosar nou de fiecare dată când schimbăm ceva.
 > Git păstrează starea proiectului, mesajul modificării și legătura cu versiunea anterioară.
 
 <!-- notes
-Un commit este o stare coerentă a proiectului. Git identifică obiectele prin hash-uri și reutilizează conținutul identic. Un repository poate conține Word sau PowerPoint, însă diferențele textuale în Markdown sunt mult mai ușor de inspectat.
+Un commit consemnează o versiune a proiectului. Git identifică obiectele prin hash-uri și reutilizează conținutul identic. Un repository poate conține documente Word sau prezentări PowerPoint, dar modificările din fișierele Markdown sunt mult mai ușor de analizat.
 
 Surse:
 - https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
@@ -242,7 +242,7 @@ Ce putem observa? Cum verificăm învățarea?
 > Nu evaluăm doar textul nou. Ne interesează raționamentul pedagogic din spatele lui.
 
 <!-- notes
-Exemplul este fictiv. Întrebați ce s-a schimbat pedagogic. Prima variantă este vagă, a doua precizează comportamentul și criteriul. Următorul pas: o activitate de sortare și evaluare printr-o sarcină similară. Biggs (1996): alinierea constructivă. Git face modificarea vizibilă, nu judecă automat calitatea obiectivului.
+Exemplul este fictiv. Întrebați ce s-a îmbunătățit din perspectivă pedagogică. Prima variantă este vagă; a doua precizează comportamentul observabil și criteriul de reușită. Următorul pas: o activitate de sortare și evaluare printr-o sarcină similară. Biggs (1996): alinierea constructivă. Git face modificarea vizibilă, nu judecă automat calitatea obiectivului.
 
 Surse:
 - https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
@@ -272,10 +272,10 @@ O propunere de revizuire.
 ## Merge
 Integrarea propunerii.
 
-> Issue = o observație, o întrebare sau o sarcină de rezolvat. Putem testa o schimbare fără să stricăm varianta de bază.
+> Issue = o observație, o întrebare sau o sarcină de rezolvat. Putem testa o schimbare fără a afecta versiunea de bază.
 
 <!-- notes
-Păstrați termenii englezi pentru ca participanții să îi recunoască în interfață. Branch este o ramură de lucru; main este ramura principală. PR propune integrarea și permite comentarii pe modificări. Merge integrează. Issue este un subiect de lucru separat. Un conflict trebuie rezolvat de oameni, nu prin aprobare automată.
+Păstrați termenii englezi pentru ca participanții să îi recunoască în interfață. Branch este o ramură de lucru; main este ramura principală. Un pull request propune integrarea unei modificări și permite comentarii asupra acesteia. Operațiunea merge integrează modificările. Un issue consemnează o observație sau o sarcină distinctă. Un conflict trebuie rezolvat de oameni, nu prin aprobare automată.
 
 Surse:
 - https://github.com/skills/introduction-to-github
@@ -298,10 +298,10 @@ Versionăm date, cod și modele pentru a documenta experimentele. Exemplu: [Hugg
 ## Blockchain
 Blocurile sunt legate prin hash-uri; consensul validează registrul în sisteme precum Bitcoin.
 
-> Git nu este blockchain și nu stă la baza algoritmilor AI. Istoricul Git poate fi și rescris.
+> Git nu este un blockchain și nu stă la baza algoritmilor AI. Istoricul Git poate fi și rescris.
 
 <!-- notes
-Explicați principiile comune fără a sugera o filiație istorică sau tehnică falsă. Hugging Face Hub utilizează repository-uri bazate pe Git pentru modele și date. În Git nu avem consens blockchain. Exemplu universitar: păstrăm versiunea unei fișe generate cu AI și pe cea verificată de profesor.
+Explicați principiile comune fără a sugera o filiație istorică sau tehnică falsă. Hugging Face Hub utilizează repository-uri bazate pe Git pentru modele și date. Git nu utilizează mecanismele de consens specifice unui blockchain. Exemplu universitar: păstrăm versiunea unei fișe generate cu AI și pe cea verificată de profesor.
 
 Surse:
 - https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
@@ -329,7 +329,7 @@ Ce a propus, ce feedback a primit, ce a revizuit și de ce.
 > Numărul de commit-uri nu măsoară calitatea învățării și nu dovedește autoratul.
 
 <!-- notes
-UVT prevede portofoliul didactic la absolvirea programului de formare psihopedagogică. GitHub nu este obligatoriu și nu înlocuiește regulamentele. Propuneți-l pentru componente textuale, demonstrative sau private, doar cu acordul instituției. Git nu dovedește identitatea, autenticitatea, calitatea predării sau absența AI. Combinați portofoliul cu reflecție, dialog și observare.
+UVT prevede portofoliul didactic la absolvirea programului de formare psihopedagogică. GitHub nu este obligatoriu și nu înlocuiește regulamentele. Propuneți utilizarea GitHub pentru componente textuale ale portofoliului, cu exemple fictive sau în spații cu acces restricționat, numai cu acordul instituției. Git nu dovedește identitatea, autenticitatea, calitatea predării sau absența AI. Combinați portofoliul cu reflecție, dialog și observare.
 
 Surse:
 - https://uvt.ro/educatie/studii-la-uvt/formarea-cadrelor-didactice/
@@ -342,7 +342,7 @@ Surse:
 <!-- section: 03 / GitHub Education; layout: compare -->
 # Ce avantaje avem cu un cont academic?
 
-Profesorii și studenții se pot verifica prin GitHub Education, pe trasee distincte.
+Cadrele didactice și studenții își pot confirma statutul academic prin GitHub Education, urmând proceduri distincte.
 
 ## Cadre didactice
 Adăugați adresa instituțională și solicitați verificarea. Profesorii eligibili pot primi Copilot Pro gratuit.
@@ -350,14 +350,14 @@ Adăugați adresa instituțională și solicitați verificarea. Profesorii eligi
 [Solicitați beneficiile academice](https://github.com/settings/education/benefits)
 
 ## Studenți
-Studenții verificați au acces la oferte pentru educație și la Copilot Student.
+Studenții cu statut academic confirmat au acces la beneficii educaționale și la Copilot Student.
 
 [Student Developer Pack](https://education.github.com/pack)
 
 > Verificarea poate dura câteva zile. Astăzi lucrăm și cu un cont gratuit.
 
 <!-- notes
-Solicitați verificarea după atelier, ca profesor, nu student. GitHub poate cere documente de afiliere. Nu promiteți aprobarea doar pentru că există un e-mail academic și nu colectați acte de la participanți. Student Developer Pack este destinat studenților eligibili.
+Solicitați verificarea statutului de cadru didactic după atelier. GitHub poate cere documente justificative privind afilierea la instituție. Explicați că adresa de e-mail instituțională nu garantează aprobarea cererii și nu colectați acte de la participanți. Student Developer Pack este destinat studenților eligibili.
 
 Surse:
 - https://docs.github.com/en/education/about-github-education/github-education-for-teachers/apply-to-github-education-as-a-teacher
@@ -375,24 +375,25 @@ Surse:
 Un asistent AI care poate propune texte, explica Markdown și ajuta la construirea unei pagini web.
 
 ## Copilot Pro
-**1.000**
+**1.500**
 
-credite AI de bază / lună
+credite AI / lună (1.000 de bază + 500 suplimentare)
 
-## Copilot Max
-**10.000**
+## Exemplu UVT
+**1.500**
 
-credite AI de bază / lună
+credite AI / lună, observate în contul unui cadru didactic
 
-> 10.000 nu reprezintă un beneficiu academic garantat. Verificați limita din cont. [Planurile Copilot](https://docs.github.com/en/copilot/get-started/plans), reper: 1 decembrie 2026.
+> Cadrele didactice eligibile pot beneficia gratuit de Copilot Pro. Verificați numărul de credite din propriul cont. [Planurile Copilot](https://docs.github.com/en/copilot/get-started/plans), reper: 1 decembrie 2026.
 
 <!-- notes
-Profesorii verificați eligibili pot activa Copilot Pro gratuit. Studenții au Copilot Student, cu condiții proprii. Valorile sunt alocațiile de bază din documentația consultată pentru prezentarea inițială, la 1 decembrie 2026; planurile și alocațiile pot varia. Nu faceți activarea obligatorie pentru exerciții.
+Cadrele didactice eligibile, cu statut academic confirmat, pot activa Copilot Pro gratuit. Studenții au Copilot Student, cu condiții proprii. Documentația GitHub consultată la 1 decembrie 2026 indică pentru planul Copilot Pro 1.000 de credite de bază și 500 de credite suplimentare (flex allotment), în total 1.500 pe lună. Aceeași valoare a fost observată de formator în contul unui cadru didactic UVT. Componenta suplimentară poate varia, iar eligibilitatea academică și numărul de credite trebuie verificate în cont. Pentru comparație, planurile comerciale Pro+ și Max includ la această dată 7.000, respectiv 20.000 de credite lunare. Activarea Copilot nu este obligatorie pentru exerciții.
 
 Surse:
 - https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers
 - https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students
 - https://docs.github.com/en/copilot/get-started/plans
+- https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing
 -->
 
 ---
@@ -406,10 +407,10 @@ Exemplu: pregătim o activitate pentru seminarul de pedagogie despre evaluarea f
 Ce ar trebui să învețe studenții?
 
 ## Cerem o propunere
-O situație de clasă și sarcini de analiză.
+O situație din activitatea la clasă și sarcini de analiză.
 
 ## Verificăm
-Este relevantă, corectă și potrivită nivelului?
+Este corectă și adecvată obiectivului și nivelului de pregătire?
 
 ## Revizuim
 Adaptăm textul și consemnăm ce am schimbat.
@@ -417,7 +418,7 @@ Adaptăm textul și consemnăm ce am schimbat.
 > Nu introducem date despre elevi sau studenți în instrumente AI neautorizate.
 
 <!-- notes
-Conectați cu temele CDA despre GenAI, evaluare și etică. Comparați versiunea generată și cea revizuită. Este un exemplu de transparență, nu un detector de AI. Profesorul verifică sursele, obiectivul și activitatea.
+Faceți legătura cu temele CDA privind inteligența artificială generativă, evaluarea și etica. Comparați versiunea generată și cea revizuită. Istoricul documentează revizuirea, fără a constitui o metodă de detectare a utilizării AI. Profesorul verifică sursele, obiectivul și activitatea.
 
 Surse:
 - https://cda.uvt.ro/conferinta-cda-2026/
@@ -430,7 +431,7 @@ Surse:
 <!-- section: 04 / Lucru practic · 10:45–11:00; layout: activity -->
 # Să trecem la treabă!
 
-Avem nevoie doar de browser și de un cont GitHub.
+Avem nevoie doar de un browser și de un cont GitHub.
 
 ## Pregătire
 1. Intrați pe [github.com](https://github.com/) și autentificați-vă.
@@ -442,10 +443,10 @@ Avem nevoie doar de browser și de un cont GitHub.
 - Nu partajăm parole.
 - Dacă ne blocăm, urmărim demonstrația colegului.
 
-> Contul Education și Copilot nu sunt necesare pentru acest atelier.
+> Nu este nevoie de aprobarea cererii GitHub Education sau de acces la Copilot.
 
 <!-- notes
-10:45–11:00. Acordați timp pentru autentificare și 2FA dacă este necesar. Verificarea Education rămâne după atelier. Explicați public/privat. Dacă cineva nu poate intra, urmărește ecranul colegului și încearcă ulterior din contul propriu.
+10:45–11:00. Acordați timp pentru autentificare și 2FA dacă este necesar. Verificarea statutului academic poate avea loc după atelier. Explicați diferența dintre un repository public și unul privat. Participanții care nu reușesc să se autentifice pot urmări demonstrația unui coleg și relua exercițiul ulterior.
 -->
 
 ---
@@ -456,12 +457,12 @@ Avem nevoie doar de browser și de un cont GitHub.
 Pornim de la același șablon, dar modificările fiecăruia rămân în proiectul propriu.
 
 ## Ce facem acum
-1. Pe repository-ul atelierului: **Use this template**.
-2. **Create a new repository** și alegeți contul propriu.
+1. În repository-ul atelierului, selectați **Use this template**.
+2. Selectați **Create a new repository**, apoi contul propriu.
 3. Nume: `atelier-github-educatie`.
 4. Alegeți vizibilitatea și creați proiectul.
 
-## Punct de control
+## Verificăm rezultatul
 - [ ] Vă vedeți numele lângă proiect.
 - [ ] Găsiți `README.md` și directoarele cu exerciții.
 - [ ] Știți că nu modificați originalul.
@@ -469,7 +470,7 @@ Pornim de la același șablon, dar modificările fiecăruia rămân în proiectu
 > [Exercițiul 0: pregătim spațiul de lucru](../../02-exercitii/00-pregatire.md). Publicăm doar date fictive.
 
 <!-- notes
-Demonstrați opțiunea Template repository pe proiectul formatorului. Participanții nu trebuie să creeze fork. Recomandați proiect public doar dacă sunt confortabili cu vizibilitatea activității și folosesc exemple fictive. În privat, primele exerciții funcționează, însă Pages gratuit poate să nu fie disponibil. Sursa: https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template
+Demonstrați crearea unui proiect din șablon, folosind repository-ul atelierului. Participanții nu trebuie să creeze un fork. Recomandați un repository public numai celor care acceptă vizibilitatea activității și folosesc exemple fictive. Primele exerciții pot fi realizate și într-un repository privat, însă publicarea prin Pages poate să nu fie disponibilă în planul gratuit. Sursa: https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template
 -->
 
 ---
@@ -477,7 +478,7 @@ Demonstrați opțiunea Template repository pe proiectul formatorului. Participan
 <!-- section: 05 / Markdown; layout: code -->
 # Cum scriem un material ușor de revizuit?
 
-Markdown este un format text simplu. Marcăm titlurile, listele și linkurile; browserul le afișează.
+Markdown este un format de text simplu. Marcăm titlurile, listele și linkurile, iar browserul afișează conținutul formatat.
 
 ```markdown
 # Practică pedagogică
@@ -498,7 +499,7 @@ Markdown este un format text simplu. Marcăm titlurile, listele și linkurile; b
 > Vedem exact ce s-a modificat în text. [Markdown pe scurt](../../05-resurse/markdown-pe-scurt.md).
 
 <!-- notes
-11:00. Arătați Preview în editorul GitHub. Markdown nu înlocuiește Word pentru tabele complexe sau proiecte de lecție cu aspect fix. Este potrivit pentru instrucțiuni, fișe scurte, resurse web, reflecții și comentarii. Folosiți titluri ierarhice, linkuri descriptive și text alternativ.
+11:00. Demonstrați funcția **Preview** din editorul GitHub. Markdown nu înlocuiește Word pentru tabele complexe sau proiecte de lecție cu aspect fix. Este potrivit pentru instrucțiuni, fișe scurte, resurse web, reflecții și comentarii. Folosiți titluri ierarhice, linkuri descriptive și text alternativ.
 
 Surse:
 - https://github.com/skills/communicate-using-markdown
@@ -510,16 +511,16 @@ Surse:
 <!-- section: 05 / Exercițiul 1 · 11:00–11:20; layout: activity -->
 # Prima modificare: o fișă de seminar
 
-Lucrăm pe o fișă de evaluare formativă, nu pe un fișier tehnic.
+Lucrăm cu o fișă de seminar despre evaluarea formativă, nu pe un fișier tehnic.
 
 ## Pașii
 1. Deschideți `03-modele-didactice/fisa-seminar.md`.
-2. Apăsați creionul și reformulați obiectivul.
+2. Selectați pictograma de editare și reformulați obiectivul.
 3. Adăugați o sarcină sau un criteriu de reușită.
 4. Verificați prin **Preview**.
-5. **Commit changes** și explicați modificarea.
+5. Selectați **Commit changes** și explicați modificarea.
 
-## Punct de control
+## Verificăm rezultatul
 - [ ] Un fișier Markdown modificat.
 - [ ] Un commit cu mesaj clar.
 - [ ] Ați deschis **History** și ați văzut diferențele.
@@ -527,7 +528,7 @@ Lucrăm pe o fișă de evaluare formativă, nu pe un fișier tehnic.
 > [Urmați instrucțiunile exercițiului 1](../../02-exercitii/01-prima-modificare.md).
 
 <!-- notes
-5 minute demonstrație, 10 minute individual, 5 minute verificare. Modelul este fictiv. Sugestia de obiectiv din exercițiu este observabilă, dar participanții o pot adapta. Arătați exact unde găsesc istoricul, fără a le cere să învețe comenzi Git.
+Alocați 5 minute demonstrației, 10 minute lucrului individual și 5 minute verificării. Modelul este fictiv. Obiectivul sugerat în exercițiu este formulat în termeni observabili. Participanții îl pot adapta. Arătați exact unde găsesc istoricul, fără a le cere să învețe comenzi Git.
 -->
 
 ---
@@ -545,12 +546,12 @@ Ce s-a actualizat? De ce? Nu putem afla din mesaj.
 ## Mesaj clar
 `Adaugă un criteriu de evaluare`
 
-Spune ce s-a schimbat și ne trimite la o decizie didactică.
+Precizează modificarea și oferă un reper pentru înțelegerea deciziei didactice.
 
 > Cum ați descrie modificarea unei fișe de lucru pentru elevi cu ritmuri diferite?
 
 <!-- notes
-Folosiți slide-ul în momentul primului commit. Exemple: Reformulează obiectivul lecției; Adaugă o variantă cu sprijin vizual; Actualizează bibliografia. Nu impuneți convenții de commit din software.
+Folosiți slide-ul în momentul primului commit. Exemple: Reformulează obiectivul lecției; Adaugă o variantă cu sprijin vizual; Actualizează bibliografia. Nu impuneți convențiile de redactare a mesajelor de commit din dezvoltarea software.
 -->
 
 ---
@@ -563,7 +564,7 @@ Un exemplu de fișă pentru seminarul de pedagogie, în spiritul alinierii const
 ```markdown
 # Evaluarea formativă
 ## Obiectiv
-- Studenții formulează feedback aplicabil.
+- Studenții formulează sugestii concrete de îmbunătățire.
 ## Activitate
 1. Analizați un caz fictiv.
 2. Rescrieți feedbackul în perechi.
@@ -572,12 +573,12 @@ Un exemplu de fișă pentru seminarul de pedagogie, în spiritul alinierii const
 ```
 
 ## Ce verificăm?
-Obiectivul descrie ce va face studentul. Activitatea îl pregătește pentru asta. Evaluarea cere o dovadă relevantă.
+Obiectivul descrie ce va face studentul. Activitatea îl pregătește pentru această sarcină. Evaluarea urmărește dovezi ale învățării.
 
 > Biggs (1996) — alinierea constructivă.
 
 <!-- notes
-Structura tehnică nu este scopul în sine. Cereți să propună o activitate sau un criteriu potrivit. Legați rezultatul așteptat, experiența de învățare și evaluarea.
+Structura tehnică nu este scopul în sine. Invitați participanții să propună o activitate sau un criteriu adecvat. Evidențiați legătura dintre rezultatul așteptat, experiența de învățare și evaluare.
 
 Surse:
 - https://doi.org/10.1007/BF00138871
@@ -598,21 +599,21 @@ Testăm o îmbunătățire într-o ramură de lucru, apoi o discutăm.
 4. Deschideți **Compare & pull request**.
 5. Explicați propunerea; integrați-o prin **Merge** după discuție.
 
-## Punct de control
+## Verificăm rezultatul
 - [ ] O propunere vizibilă în pull request.
 - [ ] O observație de la coleg.
 - [ ] O decizie argumentată: acceptare sau revizuire.
 
-> [Exercițiul 2: revizuire colegială](../../02-exercitii/02-revizuire-colegiala.md). Dacă timpul nu permite, rămânem la PR.
+> [Exercițiul 2: revizuire colegială](../../02-exercitii/02-revizuire-colegiala.md). Dacă timpul este limitat, ne oprim la deschiderea pull request-ului.
 
 <!-- notes
-Demonstrați crearea ramurii și diferențele înainte de merge. Perechile pot discuta oral dacă accesul privat nu permite comentarii. Pentru repository public, comentați doar exemple fictive. Nu cereți să se acorde drepturi de scriere tuturor. Folosiți slide-ul următor pentru criteriile feedbackului.
+Demonstrați crearea ramurii și compararea versiunilor înainte de integrare. Participanții pot discuta direct dacă accesul la repository-ul privat nu permite comentarii. În repository-urile publice, discutați numai exemple fictive. Nu cereți să se acorde drepturi de scriere tuturor. Folosiți slide-ul următor pentru criteriile feedbackului.
 -->
 
 ---
 
 <!-- section: 06 / Lucru în perechi; layout: compare -->
-# Feedbackul trebuie să poată fi folosit.
+# Feedbackul trebuie să indice o direcție de îmbunătățire.
 
 Un coleg prezintă, celălalt oferă o sugestie. Apoi schimbăm rolurile.
 
@@ -624,12 +625,12 @@ Explicați ce ați vrut să obțineți și ce întrebare aveți.
 ## Colegul
 Oferiți o sugestie concretă.
 
-Ce este deja clar? Ce ați schimba? Comentați în PR, într-un issue sau oral.
+Ce este deja clar? Ce ați schimba? Oferiți feedback în pull request, într-un issue sau direct, în discuție.
 
 > Fiecare primește o sugestie și decide cum o folosește. Black & Wiliam (1998); Hattie & Timperley (2007).
 
 <!-- notes
-Formați cel puțin șase perechi. Folosiți trei întrebări: unde vreau să ajung, cum progresez, care este următorul pas? Feedbackul vizează sarcina și criteriile, nu persoana. În proiect privat sau dacă accesul este blocat, discutați oral, apoi autorul consemnează sugestia.
+Formați cel puțin șase perechi. Folosiți trei întrebări: unde vreau să ajung, cum progresez, care este următorul pas? Feedbackul vizează sarcina și criteriile, nu persoana. Dacă nu aveți acces la proiectul privat, discutați oral, apoi autorul consemnează sugestia.
 
 Surse:
 - https://docs.github.com/en/pull-requests/reference/pull-request-reviews
@@ -643,7 +644,7 @@ Surse:
 <!-- section: 06 / Pauză · 11:45–11:50; layout: quote -->
 # Ne revedem în cinci minute.
 
-Ce avem până aici?
+Ce am realizat până acum?
 
 - Propriul proiect.
 - O versiune salvată.
@@ -652,7 +653,7 @@ Ce avem până aici?
 > Urmează două utilizări concrete: pregătim texte pentru AI și publicăm materiale pe web.
 
 <!-- notes
-Pauză. Ajutați participanții care doresc sprijin. Dacă grupul este în urmă, scurtați bonusul AI și demonstrați Pages doar pe proiectul formatorului.
+Pauză. Ajutați participanții care doresc sprijin. Dacă grupul este în urmă, scurtați demonstrația privind AI și prezentați GitHub Pages numai în proiectul formatorului.
 -->
 
 ---
@@ -677,7 +678,7 @@ Dacă folosim același articol în mai multe conversații, merită să păstrăm
 > Putem reduce procesarea imaginilor și consumul de tokeni; economia de credite depinde de serviciul AI.
 
 <!-- notes
-OCR = recunoașterea optică a caracterelor din imagini. PDF-urile cu text selectabil se pot extrage direct. Exemplu pentru DPPD: un articol scanat despre evaluarea formativă, utilizat pentru seminar, studiu de caz și fișă. OpenAI Responses API poate include text și imagini de pagină PDF. În Copilot costurile depind de model și de tokenii de intrare, ieșire și cache. Nu toate serviciile repetă OCR și nu promitem un procent de economie. Markdown consumă în continuare tokeni.
+OCR = recunoașterea optică a caracterelor din imagini. Textul selectabil din PDF-uri poate fi extras direct. Exemplu pentru DPPD: un articol scanat despre evaluarea formativă, utilizat pentru seminar, studiu de caz și fișă. OpenAI Responses API poate procesa atât textul, cât și imaginile paginilor din PDF. În Copilot, costurile depind de model și de tokenii procesați la intrare, la ieșire și prin mecanismele de cache. Nu toate serviciile repetă OCR și nu putem garanta un anumit procent de reducere a consumului. Markdown consumă în continuare tokeni.
 
 Surse:
 - https://developers.openai.com/api/docs/guides/file-inputs
@@ -703,7 +704,7 @@ Transcrie documentul în Markdown. Nu rezuma și nu inventa text. Păstrează ti
 > [Ghidul și promptul complet](../../05-resurse/pdf-markdown-ai.md). Alternativă locală: [Docling](https://docling-project.github.io/docling/). Păstrăm PDF-ul pentru citare și figuri.
 
 <!-- notes
-Comparați fragmentul demonstrativ din repository cu o sursă fictivă. AI poate omite sau inventa pasaje, iar un document lung poate necesita conversie pe bucăți. Docling poate rula local, dar necesită instalare. Pentru analiza diagramelor trimitem pagina relevantă. Nu publicați conținut protejat fără drepturi sau date sensibile.
+Prezentați fragmentul fictiv din repository drept exemplu de text transcris. AI poate omite sau inventa pasaje, iar un document lung poate necesita conversie pe secțiuni. Docling poate rula local, dar necesită instalare. Pentru analiza diagramelor trimitem pagina relevantă. Nu publicați materiale protejate fără drept de utilizare și nici date sensibile.
 
 Surse:
 - https://docling-project.github.io/docling/
@@ -730,7 +731,7 @@ O adresă `github.io` pe care o putem distribui studenților.
 > Un site Pages este, de regulă, public. Nu îl folosim pentru note, prezențe sau date personale.
 
 <!-- notes
-12:05. GitHub Pages publică site-uri statice, de exemplu HTML, CSS, JS sau Markdown cu un generator ori un renderer. Acest proiect folosește .nojekyll și un renderer local pentru a păstra Markdown ca sursă. Un repository privat nu garantează că site-ul este privat. Arătați site-ul demonstrativ deja publicat, dacă este disponibil.
+12:05. GitHub Pages publică site-uri statice, de exemplu HTML, CSS, JS sau Markdown folosind un generator sau un script de afișare. Acest proiect folosește .nojekyll și un script local care afișează conținutul Markdown. Un repository privat nu garantează că site-ul este privat. Prezentați site-ul demonstrativ publicat.
 
 Surse:
 - https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
@@ -756,16 +757,16 @@ Modificăm un fișier Markdown și îl deschidem ca pagină web.
 - [ ] Pagina apare la `/seminar/`.
 - [ ] Nicio informație confidențială.
 
-> [Exercițiul 3](../../02-exercitii/03-publicare-site.md) · [Ghid demonstrativ](../seminar/). Publicarea poate dura; nu așteptăm după fiecare proiect.
+> [Exercițiul 3](../../02-exercitii/03-publicare-site.md) · [Ghid demonstrativ](../seminar/). Publicarea poate dura. Între timp, continuăm activitatea.
 
 <!-- notes
-Demonstrație prioritară, lucru individual dacă avem timp. În proiectul propriu, linkul seminarului este adresa Pages urmată de /seminar/. Dacă nu este posibilă publicarea, continuați cu editarea și previzualizarea pe GitHub. Nu faceți public un proiect real. Sursa: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+Acordați prioritate demonstrației. Dacă timpul permite, participanții pot publica propriul proiect. În proiectul propriu, linkul seminarului este adresa Pages urmată de /seminar/. Dacă nu este posibilă publicarea, continuați cu editarea și previzualizarea pe GitHub. Nu publicați proiecte care conțin date confidențiale sau materiale neautorizate. Sursa: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 -->
 
 ---
 
 <!-- section: 08 / Prezentări ca resurse didactice; layout: quote -->
-# Chiar prezentarea pe care o vedeți este un exemplu.
+# Prezentarea de față este un exemplu practic.
 
 Nu am nevoie de câte un PowerPoint nou la fiecare ediție a atelierului.
 
@@ -776,7 +777,7 @@ Scriu conținutul ca text, Git păstrează versiunile, iar browserul îl afișea
 > Studenții primesc același link. Eu pot corecta materialul și pot explica ce am schimbat.
 
 <!-- notes
-Opriți-vă și dezvăluiți metoda. Deschideți butonul Sursă din prezentare, arătați textul Markdown al slide-ului curent, apoi explicați că aspectul este stabilit separat de HTML/CSS/JavaScript. Precizați că PPTX rămâne util când aspectul trebuie controlat foarte precis sau când folosim multe elemente vizuale complexe. Aceasta este o metodă complementară, nu o obligație.
+Prezentați acum metoda de realizare a slide-urilor. Selectați butonul **Sursă** din prezentare, arătați textul Markdown al slide-ului curent, apoi explicați că aspectul este stabilit separat de HTML/CSS/JavaScript. Precizați că PPTX rămâne util când aspectul trebuie controlat foarte precis sau când folosim multe elemente vizuale complexe. Aceasta este o metodă complementară, nu o obligație.
 -->
 
 ---
@@ -804,7 +805,7 @@ Aceeași adresă afișează noua versiune după publicare.
 > Încercați butonul **Sursă**: modificați local un exemplu, previzualizați-l, apoi salvați sursa în GitHub dacă doriți.
 
 <!-- notes
-Arătați întâi previzualizarea temporară (nu modifică repository-ul). Într-o copie de test, editați docs/prezentare/slide-uri.md în GitHub și salvați un commit. Deschideți History și arătați diferența. După redeploy, reîncărcați site-ul. Nu promiteți actualizare instantanee. Pentru o resursă utilizată la evaluare, puteți păstra o versiune prin tag/release și link către commit; linkul Pages curent nu reprezintă automat o versiune fixă. Notes din Markdown sunt publice dacă Pages este public.
+Arătați întâi previzualizarea temporară (nu modifică repository-ul). Într-o copie de test, editați docs/prezentare/slide-uri.md în GitHub și salvați un commit. Deschideți History și arătați diferența. După publicarea noii versiuni, reîncărcați site-ul. Explicați că actualizarea nu este instantanee. Pentru o resursă utilizată la evaluare, puteți păstra o versiune prin tag/release și link către commit; adresa curentă a site-ului nu garantează accesul la o versiune fixă. Notele din Markdown sunt accesibile publicului dacă site-ul este public.
 -->
 
 ---
@@ -815,7 +816,7 @@ Arătați întâi previzualizarea temporară (nu modifică repository-ul). Într
 GitHub Pages completează un LMS precum Moodle; nu îl înlocuiește.
 
 ## Pentru studenți
-Ghiduri de practică, instrucțiuni, fișe goale și prezentări de curs.
+Ghiduri de practică, instrucțiuni, modele de fișe necompletate și prezentări de curs.
 
 ## Pentru mentori
 Proiecte de lecție fictive, rubrici și modele adaptabile.
@@ -826,7 +827,7 @@ Activități diferențiate, idei de predare și resurse cu licență deschisă.
 > Notele, datele elevilor și portofoliile individuale rămân în sisteme instituționale autorizate.
 
 <!-- notes
-Conectați cu Moodle. Moodle gestionează activități, evaluare și acces, Pages este potrivit pentru resurse deschise. O resursă publică nu este automat OER: contează domeniul public sau licența deschisă care permite utilizarea, adaptarea și redistribuirea. Nu publicați lucrări ale studenților fără drepturi și acorduri corespunzătoare.
+Explicați rolul complementar față de Moodle. Moodle gestionează activitățile, evaluarea și accesul participanților; Pages este potrivit pentru distribuirea resurselor deschise. O resursă publică nu este automat OER: contează domeniul public sau licența deschisă care permite utilizarea, adaptarea și redistribuirea. Nu publicați lucrări ale studenților fără drepturi și acorduri corespunzătoare.
 
 Surse:
 - https://www.unesco.org/en/legal-affairs/recommendation-open-educational-resources-oer
@@ -842,7 +843,7 @@ Surse:
 Dacă avem timp, folosim AI. Putem lucra și fără el.
 
 ## O cerere posibilă pentru AI
-Propune o activitate de 15 minute pentru un seminar DPPD despre evaluarea formativă. Studenții vor analiza un caz fictiv și vor formula feedback util. Include sarcina, criterii de reușită și o întrebare de reflecție. Nu inventa surse.
+Propune o activitate de 15 minute pentru un seminar DPPD despre evaluarea formativă. Studenții vor analiza un caz fictiv și vor formula feedback util. Include sarcina, criteriile de reușită și o întrebare de reflecție. Nu inventa surse.
 
 ## Ce facem noi
 1. Alegem obiectivul.
@@ -850,10 +851,10 @@ Propune o activitate de 15 minute pentru un seminar DPPD despre evaluarea format
 3. Verificăm și adaptăm.
 4. Salvăm modificarea.
 
-> Schimbați tema cu una potrivită disciplinei dumneavoastră.
+> Adaptați tema la disciplina dumneavoastră.
 
 <!-- notes
-2 min obiectiv, 3 min propunere, 3 min verificare, 2 min commit și notă de transparență. Copilot dacă este activ sau un instrument aprobat instituțional. Nu folosiți cazuri identificabile. Dacă grupul este în urmă, folosiți aceste zece minute pentru exercițiul 2.
+Alocați 2 minute formulării obiectivului, 3 minute propunerii, 3 minute verificării și 2 minute consemnării modificărilor și a contribuției AI. Folosiți Copilot, dacă este activat, sau un instrument aprobat de instituție. Nu utilizați situații care permit identificarea persoanelor implicate. Dacă grupul este în urmă, folosiți aceste zece minute pentru exercițiul 2.
 
 Surse:
 - https://doi.org/10.1007/BF00138871
@@ -913,7 +914,7 @@ O propunere verificată și adaptată pedagogic.
 > [Proiecte pentru acasă](../../04-proiecte-acasa/README.md) · Bonus P5: o prezentare HTML proprie. Lucrați în ritmul dumneavoastră.
 
 <!-- notes
-Proiectele sunt propuneri, nu obligații oficiale ale CDA sau DPPD. Puteți acorda 7–14 zile, dacă doriți un termen informal. Nu cereți portofolii publice cu date reale.
+Proiectele sunt activități opționale de aprofundare, nu cerințe oficiale ale CDA sau DPPD. Puteți acorda 7–14 zile, dacă doriți un termen informal. Nu cereți portofolii publice cu date reale.
 -->
 
 ---
@@ -926,14 +927,14 @@ Proiecte individuale, pornind de la activitatea didactică obișnuită.
 ## P1 · [Portofoliu](../../04-proiecte-acasa/p1-portofoliu.md)
 **2–3 ore**
 
-Un README, un proiect de lecție, o fișă și o reflecție. Minimum trei commit-uri motivate și o sugestie de revizuire.
+Un README, un proiect de lecție, o fișă și o reflecție. Cel puțin trei commit-uri cu mesaje explicative și o sugestie de revizuire.
 
 ## P2 · [Ghid online](../../04-proiecte-acasa/p2-ghid-online.md)
 **2–4 ore**
 
-Un ghid public cu obiectivele practicii, două resurse sau modele goale, linkuri verificate și cel puțin o revizuire.
+Un ghid public cu obiectivele practicii, două resurse sau modele necompletate, linkuri verificate și cel puțin o revizuire.
 
-> Rezultat: linkul autorizat al proiectului, eventual adresa site-ului și o scurtă reflecție.
+> Rezultat: linkul proiectului, cu acces adecvat, eventual adresa site-ului și o scurtă reflecție.
 
 <!-- notes
 P1: date fictive și materiale autorizate; proiect privat dacă este necesar. P2: site public, conținut destinat oricui. Întrebare: ce schimbare a fost importantă pedagogic și de ce?
@@ -949,17 +950,17 @@ Un exercițiu de colaborare sau de utilizare responsabilă a inteligenței artif
 ## P3 · [Colaborare](../../04-proiecte-acasa/p3-revizuire-colegiala.md)
 **2–3 ore**
 
-Doi colegi propun minimum două observații și revizuiesc un pull request. Explică ce au acceptat și de ce.
+Doi colegi formulează cel puțin două sugestii și analizează un pull request. Explică ce au acceptat și de ce.
 
 ## P4 · [AI](../../04-proiecte-acasa/p4-activitate-ai.md)
 **2–4 ore**
 
-Păstrați prima variantă, apoi versiunea verificată. Notați contribuția AI, sursele și justificarea schimbărilor.
+Păstrați prima variantă, apoi versiunea verificată. Consemnați contribuția AI, sursele și motivele modificărilor.
 
 > Rezultat: exemple de revizuire și cinci propoziții despre ce ați învățat.
 
 <!-- notes
-P3: rubrică fictivă, feedbackul vizează sarcina. P4: păstrați promptul numai dacă nu este confidențial. Menționați unde a greșit AI și ce ați corectat. Dacă AI nu este autorizat, alegeți P1, P2, P3 sau P5.
+P3: rubrică fictivă, feedbackul vizează sarcina. P4: păstrați promptul numai dacă nu este confidențial. Indicați eventualele erori ale instrumentului AI și corecturile efectuate. Dacă AI nu este autorizat, alegeți P1, P2, P3 sau P5.
 
 Surse:
 - https://doi.org/10.1080/0969595980050102
@@ -980,7 +981,7 @@ Folosiți chiar acest proiect ca șablon pentru o prezentare de 5–8 slide-uri.
 3. O întrebare de reflecție și surse verificate.
 4. Cel puțin o revizuire argumentată în Git.
 
-## Ce predăm
+## Ce prezentăm la final
 - Linkul site-ului, dacă poate fi publicat.
 - Linkul versiunii din Git.
 - O scurtă explicație a modificării.
@@ -988,7 +989,7 @@ Folosiți chiar acest proiect ca șablon pentru o prezentare de 5–8 slide-uri.
 > [Proiect P5: prezentare HTML](../../04-proiecte-acasa/p5-prezentare-html.md). Nu este nevoie de programare.
 
 <!-- notes
-Prezentați P5 ca proiect opțional. Participanții pot porni de la un fișier Markdown scurt, copia exemplele și schimba conținutul. Cereți să păstreze sursele și să verifice pe ecran mic. O resursă cu prea mult text pe slide nu devine mai bună doar pentru că este HTML.
+Prezentați P5 ca proiect opțional. Participanții pot folosi un fișier Markdown scurt, preluând și adaptând exemplele. Solicitați păstrarea surselor și verificarea lizibilității pe ecrane mici. O resursă cu prea mult text pe slide nu devine mai bună doar pentru că este HTML.
 -->
 
 ---
@@ -1009,7 +1010,7 @@ Grilă orientativă de autoevaluare, nu o notă oficială.
 > Respectarea confidențialității și a drepturilor este o condiție de publicare.
 
 <!-- notes
-Ponderile sunt orientative. Nu punctați mecanic numărul de commit-uri. Întrebați dacă materialul are valoare pedagogică și dacă revizuirile sunt justificate. Nu solicitați partajarea proiectelor private pe canale neaprobate.
+Ponderile sunt orientative. Nu evaluați proiectul exclusiv în funcție de numărul de commit-uri. Întrebați dacă materialul are valoare pedagogică și dacă revizuirile sunt justificate. Nu solicitați partajarea proiectelor private pe canale neaprobate.
 
 Surse:
 - https://www.tudublin.ie/explore/about-the-university/academic-affairs/teaching-and-learning/guidance/curriculum-design/constructive-alignment/
@@ -1036,7 +1037,7 @@ O pagină web și un blog demonstrativ.
 > [Catalogul GitHub Skills](https://learn.github.com/skills) · [GitHub Education](https://github.com/settings/education/benefits) · [Bibliografia atelierului](../../05-resurse/bibliografie.md).
 
 <!-- notes
-Fiecare Skills are propriul proiect și indicații automate. Urmați README-ul oficial; verificați Actions dacă nu apare următorul pas. Nu este necesar abonamentul Copilot. Am prioritizat exercițiile noastre în sală pentru a reduce timpul de configurare.
+Fiecare exercițiu GitHub Skills are un proiect propriu și instrucțiuni automate. Urmați README-ul oficial; verificați Actions dacă nu apare următorul pas. Nu este necesar abonamentul Copilot. Am acordat prioritate exercițiilor atelierului pentru a reduce timpul de configurare.
 
 Surse:
 - https://learn.github.com/skills
@@ -1065,7 +1066,7 @@ AI ne poate ajuta să scriem mai repede.
 Adrian Marinescu · ETAMADE · [adrian@etamade.com](mailto:adrian@etamade.com)
 
 <!-- notes
-12:43–12:45. Cereți un exit ticket: un lucru învățat, o utilizare concretă și o întrebare rămasă. Mulțumiți publicului și organizatorilor. Dacă doriți să reveniți la materiale, folosiți linkul site-ului sau repository-ul.
+12:43–12:45. Solicitați un bilet de ieșire (exit ticket): un lucru învățat, o utilizare concretă și o întrebare rămasă. Mulțumiți publicului și organizatorilor. Reamintiți participanților că pot consulta ulterior materialele pe site sau în repository.
 
 Surse:
 - https://cda.uvt.ro/conferinta-cda-2026/
@@ -1111,18 +1112,18 @@ Surse:
 ---
 
 <!-- section: Anexă / Formator; layout: cards -->
-# Dacă ne împiedică tehnologia
+# Dacă întâmpinăm dificultăți tehnice
 
-Plan de rezervă: înțelegem procesul, nu urmărim finalizarea mecanică a tuturor pașilor.
+Plan de rezervă: acordăm prioritate înțelegerii procesului.
 
 ## Cont / autentificare
 Lucrați alături de un coleg, fără să partajați parola.
 
 ## GitHub / PR
-Demonstrați în proiectul formatorului; discutați feedbackul oral.
+Urmăriți demonstrația formatorului și discutați feedbackul direct.
 
 ## Pages
-Arătați un site deja publicat. Continuați cu editarea.
+Consultați un site deja publicat și continuați editarea materialelor.
 
 ## Internet indisponibil
 Deschideți varianta locală a prezentării și comparați fișiere Markdown.

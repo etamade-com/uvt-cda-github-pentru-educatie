@@ -7,20 +7,20 @@
 Fiecare participant are propriul dosar digital, pe care îl poate modifica fără să afecteze materialele colegilor sau ale formatorului.
 
 1. Intrați pe [github.com](https://github.com/) și autentificați-vă. Dacă nu aveți un cont, creați unul și verificați adresa de e-mail.
-2. Reveniți la [pagina principală a repository-ului atelierului](../README.md) (în copia originală oferită de formator).
-3. Apăsați **Use this template → Create a new repository**. Alegeți contul dumneavoastră la **Owner**.
+2. Deschideți [repository-ul original al atelierului](https://github.com/etamade-com/uvt-cda-github-pentru-educatie).
+3. Apăsați **Use this template → Create a new repository**. În câmpul **Owner**, selectați contul dumneavoastră.
 4. La **Repository name**, scrieți `atelier-github-educatie` sau un nume scurt, fără spații.
-5. Alegeți **Public** doar dacă sunteți de acord ca exemplele fictive și activitatea dumneavoastră să fie vizibile public. Alternativ, alegeți **Private**; veți putea lucra la primele două exerciții, dar publicarea gratuită cu Pages poate să nu fie disponibilă.
+5. Alegeți **Public** numai dacă sunteți de acord să faceți vizibile tuturor exemplele fictive și activitatea dumneavoastră. Puteți alege și **Private**: primele două exerciții vor funcționa, însă publicarea prin GitHub Pages poate să nu fie disponibilă în planul gratuit.
 6. Apăsați **Create repository from template**. De acum înainte lucrați în copia dumneavoastră, nu în cea a formatorului.
 
-> Nu găsiți butonul? Verificați că sunteți autentificat și că ați deschis repository-ul original. Formatorul trebuie să fi activat opțiunea Template repository. Nu este nevoie să creați un fork.
+> Nu găsiți butonul? Verificați dacă v-ați autentificat și dacă ați deschis repository-ul original. Formatorul trebuie să fi activat opțiunea Template repository. Nu este nevoie să creați un fork.
 
-## Punct de control
+## Verificați dacă ați reușit
 
 - [ ] Vă vedeți numele de utilizator lângă numele proiectului.
 - [ ] Aveți fișierul `README.md` și directoarele cu exerciții.
 - [ ] Știți că modificările făcute aici nu schimbă originalul.
 
-**Dacă vă blocați:** urmăriți demonstrația unui coleg sau a formatorului. Nu partajați parola și nu întârziați restul atelierului.
+**Dacă vă blocați:** urmăriți demonstrația unui coleg sau a formatorului. Nu comunicați parola altor persoane. Puteți relua exercițiul mai târziu.
 
 [Următorul pas: prima modificare](01-prima-modificare.md) · [Înapoi la început](../README.md)

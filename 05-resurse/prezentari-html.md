@@ -4,12 +4,12 @@ Prezentarea atelierului este chiar o demonstrație a acestei metode. În loc să
 
 ## De ce merită încercat în educație?
 
-- **Actualizare:** putem corecta o cerință, o bibliografie sau o explicație; după publicare, studenții folosesc aceeași adresă.
+- **Actualizare:** putem corecta o cerință, o referință bibliografică sau o explicație; după publicare, studenții folosesc aceeași adresă.
 - **Revizuire colegială:** diferențele dintre două ediții sunt vizibile rând cu rând. Un coleg poate propune o adaptare prin pull request.
-- **Reutilizare:** conținutul text poate fi preluat într-o fișă, într-un ghid sau într-o conversație cu AI, dacă drepturile și regulile instituției permit.
-- **Trasabilitate:** mesajul commit-ului și istoricul ne ajută să reconstruim modificările. Pentru o ediție stabilă, păstrăm un tag/release sau link la commit; site-ul public curent se poate schimba.
+- **Reutilizare:** conținutul textual poate fi preluat într-o fișă, într-un ghid sau într-o conversație cu AI, dacă drepturile și regulile instituției permit.
+- **Trasabilitate:** mesajul commit-ului și istoricul ne ajută să reconstruim modificările. Pentru o ediție stabilă, păstrăm o versiune marcată printr-un tag ori un release sau un link către commit-ul respectiv. Conținutul site-ului se poate modifica ulterior.
 
-Nu este o metodă de predare în sine care garantează învățarea, ci o tehnică de elaborare, colaborare și publicare a suportului didactic. PowerPoint rămâne potrivit pentru prezentări cu elemente vizuale complexe și aspect fix.
+Nu este o metodă de predare în sine care garantează învățarea, ci o tehnică de elaborare, colaborare și publicare a suportului didactic. PowerPoint rămâne potrivit pentru prezentări cu elemente vizuale complexe și o structură vizuală fixă.
 
 ## Cum este construită prezentarea noastră?
 
@@ -21,11 +21,11 @@ Nu este o metodă de predare în sine care garantează învățarea, ci o tehnic
 | `docs/assets/deck.js` și `site.js` | Navigarea și afișarea Markdown |
 | `docs/.nojekyll` | Permite publicarea fișierelor statice fără conversia implicită Jekyll |
 
-Nu există un pas de compilare obligatoriu, CDN sau server de aplicație. Siglele și stilurile se găsesc local în `docs/assets/brand/` și în CSS. Exemplul de șase slide-uri din [seminar-exemplu.md](../docs/prezentare/seminar-exemplu.md) folosește același renderer. Browserul citește fișierul Markdown publicat în același site și îl afișează ca slide-uri. Acest exemplu are un renderer local pentru o **submulțime documentată** a sintaxei Markdown, nu întreaga specificație CommonMark/GFM. Sunt acceptate titluri, paragrafe, liste simple, liste numerotate, căsuțe de bifat, text aldin/cursiv, linkuri, imagini cu text alternativ și URL permis, tabele simple, citate, cod între backticks și blocuri de cod. Evitați listele imbricate, HTML brut, tabelele cu caractere `|` în celule și formatarea avansată. Pentru imagini, folosiți URL-uri relative explicite, de exemplu `../assets/imagine.png`, ori adrese HTTPS autorizate.
+Nu este nevoie de compilare, de o rețea de distribuire a conținutului (CDN) sau de un server de aplicații. Siglele și stilurile se găsesc local în `docs/assets/brand/` și în CSS. Exemplul de șase slide-uri din [seminar-exemplu.md](../docs/prezentare/seminar-exemplu.md) folosește același mecanism de afișare. Browserul citește fișierul Markdown publicat în același site și îl afișează ca slide-uri. Scriptul local interpretează **o parte a sintaxei Markdown**, descrisă mai jos, nu întreaga specificație CommonMark/GFM. Sunt acceptate titluri, paragrafe, liste simple, liste numerotate, căsuțe de bifat, text aldin și cursiv, linkuri, imagini cu text alternativ și adrese URL acceptate, tabele simple, citate, cod între backticks și blocuri de cod. Evitați listele pe mai multe niveluri, codul HTML introdus direct, tabelele cu caractere `|` în celule și formatarea avansată. Pentru imagini, folosiți URL-uri relative explicite, de exemplu `../assets/imagine.png`, ori adrese HTTPS autorizate.
 
 ## Mini-exercițiu: schimbăm un slide
 
-1. Deschideți prezentarea din site și alegeți **Sursă**. Puteți modifica temporar textul slide-ului curent, apoi apăsați **Previzualizează**. Aceasta nu modifică repository-ul și se pierde la reîncărcare.
+1. Deschideți prezentarea din site și alegeți **Sursă**. Puteți modifica temporar textul slide-ului curent, apoi apăsați **Previzualizează**. Previzualizarea nu modifică repository-ul. Modificările temporare se pierd la reîncărcarea paginii.
 2. În copia proprie a repository-ului, deschideți `docs/prezentare/slide-uri.md` și editați un exemplu, de pildă slide-ul „Ce a schimbat studentul după feedback?”. Folosiți un exemplu fictiv din disciplina dumneavoastră. Din site, butonul **Editează pe GitHub** deschide editorul fișierului din ramura `main` (trebuie să aveți permisiune de scriere).
 3. Salvați un commit cu mesajul `Adaptez exemplul de obiectiv pentru seminarul meu`. Pentru o revizuire în echipă, lucrați pe o ramură și deschideți un pull request.
 4. Deschideți **History** și observați diferențele. Dacă Pages este activ, așteptați publicarea și reîncărcați site-ul; nu este necesar să modificați fișierele HTML sau JavaScript.
@@ -33,7 +33,7 @@ Nu există un pas de compilare obligatoriu, CDN sau server de aplicație. Siglel
 
 ## Cum adăugăm un slide nou?
 
-Deschideți sursa completă și adăugați un separator `---` pe un rând propriu între diapozitive. Începeți fiecare diapozitiv cu un titlu `#`. Primul paragraf este subtitlul; titlurile `##` delimitează casete de conținut. Comentariul opțional `section` stabilește secțiunea, iar `layout` alege aspectul. Un exemplu:
+Deschideți fișierul-sursă complet și separați diapozitivele prin `---`, pe un rând distinct. Începeți fiecare diapozitiv cu un titlu `#`. Primul paragraf este subtitlul; titlurile `##` delimitează casete de conținut. Comentariul opțional `section` stabilește secțiunea, iar `layout` alege aspectul. Un exemplu:
 
 ```markdown
 <!-- section: Seminar 4; layout: cards -->
@@ -54,15 +54,15 @@ Ce informație ar trebui să primească elevul?
 -->
 ```
 
-Aspecte disponibile: `cover`, `quote`, `cards`, `steps`, `compare`, `files`, `numbers`, `table`, `code`, `activity`. Recomandăm cel mult 3–4 casete pe slide și propoziții scurte. Notele rămân ascunse în prezentarea obișnuită, dar sunt publice în fișierul Markdown. Dacă o prezentare conține conținut nepublic, nu o publicați prin acest site.
+Aspecte disponibile: `cover`, `quote`, `cards`, `steps`, `compare`, `files`, `numbers`, `table`, `code`, `activity`. Recomandăm cel mult 3–4 casete pe slide și propoziții scurte. Notele rămân ascunse în prezentarea obișnuită, dar sunt publice în fișierul Markdown. Dacă o prezentare conține informații care nu sunt destinate publicului, nu o publicați prin acest site.
 
 ## Reutilizarea prezentărilor
 
-Materialele didactice originale sunt disponibile sub [CC BY 4.0](../LICENSE-CONTENT.md), iar codul sub [MIT](../LICENSE). Păstrați atribuirea autorului, linkul către sursă și licență și menționați modificările. Siglele și mărcile nu sunt incluse în licență; înlocuiți-le sau eliminați-le în adaptările pentru care nu aveți dreptul de reutilizare.
+Materialele didactice originale sunt disponibile sub [CC BY 4.0](../LICENSE-CONTENT.md), iar codul sub [MIT](../LICENSE). Menționați autorul și modificările efectuate și includeți linkuri către sursă și licență. Siglele și mărcile nu sunt incluse în licență; înlocuiți-le sau eliminați-le în adaptările pentru care nu aveți dreptul de reutilizare.
 
 ## De reținut
 
-O prezentare pe web poate fi actualizată după curs. Dacă studenții trebuie să lucreze după o ediție precisă, indicați data/versiunea și conservați copia de la momentul respectiv. Verificați întotdeauna lizibilitatea pe proiector și pe telefon.
+O prezentare pe web poate fi actualizată după curs. Dacă studenții trebuie să lucreze după o ediție precisă, indicați data sau versiunea și păstrați o copie a materialului distribuit la momentul respectiv. Verificați întotdeauna lizibilitatea pe proiector și pe telefon.
 
 Pentru testare locală și export offline, consultați [documentația tehnică](../organizare/intretinere.md).
 

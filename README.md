@@ -4,22 +4,22 @@
 
 5 decembrie 2026 · 10:15–12:45 · Adrian Marinescu, ETAMADE
 
-[**Deschideți prezentarea**](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/prezentare/) · [**Accesați site-ul atelierului**](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/) · [**Creați propria copie a repository-ului**](https://github.com/etamade-com/uvt-cda-github-pentru-educatie/generate)
+[**Deschideți prezentarea**](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/prezentare/) · [**Accesați site-ul atelierului**](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/) · [**Creați o copie a proiectului**](https://github.com/etamade-com/uvt-cda-github-pentru-educatie/generate)
 
-Bine ați venit! Nu trebuie să știți să programați. Pornim de la un material de seminar și învățăm cum să îl revizuim, să păstrăm istoricul modificărilor și să colaborăm cu un coleg, direct în browser.
+Bine ați venit! Nu trebuie să știți să programați. Pornim de la o fișă de seminar și învățăm să o revizuim, să urmărim istoricul modificărilor și să lucrăm împreună, direct în browser.
 
 ## Începeți aici
 
 | Pas | Ce facem | Timp orientativ |
 | --- | --- | --- |
-| [0. Pregătim spațiul de lucru](02-exercitii/00-pregatire.md) | Creăm propria copie a proiectului. | 15 min |
+| [0. Pregătim spațiul de lucru](02-exercitii/00-pregatire.md) | Creăm o copie a proiectului în contul propriu. | 15 min |
 | [1. Modificăm o fișă didactică](02-exercitii/01-prima-modificare.md) | Markdown, primul commit și istoricul. | 20 min |
 | [2. Revizuim un material împreună](02-exercitii/02-revizuire-colegiala.md) | Propunem, discutăm și integrăm o modificare. | 25 min |
-| [Bonus: PDF → Markdown → AI](05-resurse/pdf-markdown-ai.md) | Pregătim o dată un text pentru a-l refolosi. | 15 min |
+| [Bonus: PDF → Markdown → AI](05-resurse/pdf-markdown-ai.md) | Convertim documentul o singură dată, apoi reutilizăm textul. | 15 min |
 | [3. Publicăm o pagină web](02-exercitii/03-publicare-site.md) | Transformăm un material Markdown într-un site. | 20 min, dacă timpul permite |
 | [Demonstrație: prezentări HTML versionate](05-resurse/prezentari-html.md) | Vedem cum este construită prezentarea atelierului. | În cadrul demonstrației Pages |
 
-**Prioritatea este să parcurgem pașii 0–2.** Restul poate fi continuat acasă. Nu este necesară aprobarea unui cont GitHub Education sau accesul la Copilot.
+**Prioritatea este să parcurgem pașii 0–2.** Restul poate fi continuat acasă. Pentru exerciții nu este nevoie de aprobarea cererii GitHub Education și nici de acces la Copilot.
 
 ## Materiale și exemple
 
@@ -41,7 +41,7 @@ Bine ați venit! Nu trebuie să știți să programați. Pornim de la un materia
 
 ## Reutilizarea materialelor și protecția datelor
 
-Materialele didactice originale sunt disponibile sub licența [Creative Commons Atribuire 4.0 Internațional (CC BY 4.0)](LICENSE-CONTENT.md). Le puteți distribui și adapta, inclusiv în scop comercial, cu atribuirea autorului, trimitere la sursă și la licență și menționarea modificărilor.
+Materialele didactice originale sunt disponibile sub licența [Creative Commons Atribuire 4.0 Internațional (CC BY 4.0)](LICENSE-CONTENT.md). Le puteți distribui și adapta, inclusiv în scop comercial, cu menționarea autorului, a sursei, a licenței și a eventualelor modificări.
 
 Codul original este disponibil sub [licența MIT](LICENSE). Siglele, mărcile și materialele terților nu sunt incluse în aceste licențe. Consultați [condițiile de reutilizare](LICENSE-CONTENT.md) și [creditele](CREDITS.md).
 
