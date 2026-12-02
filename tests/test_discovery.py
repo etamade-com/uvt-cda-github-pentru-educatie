@@ -110,9 +110,33 @@ class DiscoveryTests(unittest.TestCase):
         full = self.read("llms-full.txt")
         self.assertIn(self.build.base, llms)
         self.assertIn("Ce pregătim înainte de seminar", full)
-        self.assertNotIn("<!-- notes", full)
+        # Literal Markdown examples are part of the teaching material, not
+        # actual speaker notes. Check only content outside fenced code blocks.
+        fenced = False
+        for line in full.splitlines():
+            if line.lstrip().startswith(discovery.FENCE):
+                fenced = not fenced
+                continue
+            if not fenced:
+                self.assertNotIn("<!-- notes", line)
+        self.assertIn("<!-- notes\nÎntrebați participanții ce ar schimba în exemplu.\n-->", full)
+        self.assertNotIn("Bună dimineața! Eu lucrez în domeniul dezvoltării software", full)
         self.assertNotIn("/preview/", llms)
         self.assertNotIn("AGENTS.md", llms)
+
+    def test_clean_markdown_distinguishes_notes_from_examples(self):
+        fence = discovery.FENCE
+        example = "<!-- notes\nExample for learners.\n-->"
+        real_notes = "<!-- notes\nFacilitator-only note.\n-->"
+        source = "\n".join(["# Slide", "", "Visible content.", "", real_notes,
+                            "", fence + "markdown", example, fence, "",
+                            "<!-- section: Demo; layout: cards -->", "More content."])
+        cleaned = discovery.clean_markdown(source)
+        self.assertNotIn("Facilitator-only note.", cleaned)
+        self.assertNotIn("<!-- section:", cleaned)
+        self.assertIn(f"{fence}markdown\n{example}\n{fence}", cleaned)
+        self.assertIn("Visible content.", cleaned)
+        self.assertIn("More content.", cleaned)
 
     def test_safe_render(self):
         rendered = self.build.markdown(

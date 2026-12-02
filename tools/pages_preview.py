@@ -253,7 +253,7 @@ def notify():
                 f"- [Prezentarea]({url}prezentare/)\n"
                 f"- [Prezentarea demonstrativă]({url}prezentare/seminar-exemplu.html)\n"
                 f"- [Ghidul de seminar]({url}seminar/)\n\n"
-                f"Versiune PR: \`{entry['sha'][:12]}\`. "
+                f"Versiune PR: `{entry['sha'][:12]}`. "
                 "Sunt previzualizate textele Markdown, cu interfața aprobată din ramura implicită. "
                 "Pagina este publică și va fi eliminată la închiderea PR-ului."
             )
