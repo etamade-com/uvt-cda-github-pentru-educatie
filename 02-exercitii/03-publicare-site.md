@@ -2,7 +2,7 @@
 
 **20 de minute | opțional | demonstrație sau lucru individual**
 
-Veți publica un ghid demonstrativ pentru studenți, fără funcții de catalog sau de administrare a activității din Moodle. Fișierul este deja pregătit în format Markdown. Nu este nevoie să scrieți cod HTML ori să instalați programe suplimentare.
+Vom transforma un ghid de seminar într-o pagină pe care studenții o pot deschide printr-un link. Nu trebuie să programați sau să instalați nimic. Modelul este deja pregătit.
 
 ## Pasul 1 — Personalizăm pagina
 
@@ -30,7 +30,7 @@ Folosiți un repository public cu date fictive (în planul gratuit, publicarea d
 
 **Alternativă fără preview-uri:** dacă nu doriți automatizarea, dezactivați workflow-ul Pages și selectați **Deploy from a branch**, ramura implicită / `/docs`. Puteți continua revizuirea în **Files changed** și publica după merge.
 
-**Consum și durată:** publicarea prin workflow personalizat nu intră sub limita flexibilă de 10 build-uri/oră, dar deployment-ul Pages are timeout de 10 minute. Runner-ele standard sunt gratuite în repository-uri publice. Grupați corecturile și consultați [limitele și exemplele de calcul](../organizare/pages-preview.md#limite-durată-și-costuri).
+**Cât durează?** Publicarea poate necesita câteva minute. În proiectele publice, instrumentele standard de publicare sunt gratuite. Este bine să adunați mai multe corecturi înainte de a le publica. Pentru detalii, consultați [limitele și exemplele de calcul](../organizare/pages-preview.md#limite-durată-și-costuri).
 
 ## Verificați dacă ați reușit
 
