@@ -6,6 +6,10 @@ Acest document completează [AGENTS.md](../AGENTS.md). Este destinat persoanelor
 
 Structura descrisă mai jos reflectă implementarea actuală, nu o restricție permanentă asupra tehnologiilor utilizate. Administratorul fiecărei copii poate opta pentru alte biblioteci, generatoare de prezentări sau mecanisme de publicare. Pentru o astfel de schimbare, analizați impactul asupra accesibilității, utilizării în browser, exportului offline, securității și întreținerii. Actualizați instrucțiunile și testele odată cu implementarea aleasă.
 
+## Identitate vizuală și adaptări
+
+Consultați [DESIGN.md](../DESIGN.md) pentru paleta, tipografia, componentele și regulile vizuale ale ediției originale. Într-un fork, într-o copie creată din șablon sau într-un proiect derivat, acestea sunt doar o referință opțională. Administratorul poate alege o identitate vizuală complet diferită și poate înlocui documentul DESIGN.md cu propriile reguli. Păstrați atribuirea legală a materialelor reutilizate, fără a confunda atribuirea cu obligativitatea păstrării siglelor. Verificați drepturile de utilizare și evitați sugerarea unei afilieri inexistente.
+
 ## Harta proiectului
 
 | Loc | Responsabilitate |
