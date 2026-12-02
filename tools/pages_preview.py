@@ -17,6 +17,11 @@ import urllib.parse
 import urllib.error
 import urllib.request
 
+if __package__:
+    from . import discovery
+else:
+    import discovery
+
 ROOT = Path(__file__).resolve().parents[1]
 # Only these existing Markdown documents are rendered by the trusted site.
 PREVIEW_FILES = (
@@ -179,6 +184,7 @@ def build(output):
         raise ValueError("Output must not exist")
     repository_context()
     copy_production(output)
+    discovery.render_production(output, REPO, DEFAULT_BRANCH, root=ROOT, server=SERVER_URL)
     annotate_site(output)
     manifest = []
     preview_root = output / "preview"
