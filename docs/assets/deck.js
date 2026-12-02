@@ -1,6 +1,6 @@
 (() => {
 'use strict';
-const {el,inline,blocks,repo,setupLinks}=window.CDA;
+const {el,inline,blocks,repoUrl,preview,loadMarkdown,setupLinks}=window.CDA;
 const $=id=>document.getElementById(id);
 const sourceFile=document.body.dataset.source||'slide-uri.md';
 const demo=document.body.dataset.deck==='seminar';
@@ -90,7 +90,7 @@ function openDrawer(mode){
     const preview=el('button','primary small','Previzualizează');preview.addEventListener('click',()=>{try{const p=splitDeck(input.value);if(p.length!==1)throw new Error('Aici puteți edita un singur slide. Pentru a adăuga slide-uri, folosiți fișierul-sursă complet.');parse(p[0]);rawSlides[index]=p[0];if(rawSlides[index]!==originals[index])dirty.add(index);else dirty.delete(index);dialog.close();go(index)}catch(err){status.textContent=err.message}});
     const reset=el('button','small','Revino la original');reset.addEventListener('click',()=>{rawSlides[index]=originals[index];dirty.delete(index);input.value=originals[index];status.textContent='Versiunea inițială a fost restaurată.';go(index)});
     const dl=el('button','small','Descarcă toate slide-urile (.md)');dl.addEventListener('click',()=>{try{const p=splitDeck(input.value);if(p.length!==1)throw new Error('Sursa trebuie să conțină un singur slide.');parse(p[0]);rawSlides[index]=p[0];if(rawSlides[index]!==originals[index])dirty.add(index);else dirty.delete(index);downloadSource();go(index);status.textContent='Fișierul descărcat include și modificarea din editor.';}catch(err){status.textContent=err.message;}});
-    const link=el('a','button small','Editează pe GitHub');link.href=repo+'/edit/main/docs/prezentare/'+sourceFile;link.target='_blank';link.rel='noopener noreferrer';actions.append(preview,reset,dl,link);c.append(actions,status);
+    const link=el('a','button small',preview?'Consultă versiunea PR pe GitHub':'Editează pe GitHub');link.href=repoUrl('/edit/main/docs/prezentare/'+sourceFile);link.target='_blank';link.rel='noopener noreferrer';actions.append(preview,reset,dl,link);c.append(actions,status);
     c.append(el('p','notice','Un titlu marcat cu # începe slide-ul; ## delimitează o secțiune, iar --- separă slide-urile. Comentariul notes conține notele prezentatorului.'));
   }
   if(!dialog.open)dialog.showModal();
@@ -111,5 +111,5 @@ document.addEventListener('keydown',e=>{if(dialog.open||e.altKey||e.ctrlKey||e.m
 window.addEventListener('hashchange',()=>go(fromHash(),false));window.addEventListener('resize',()=>requestAnimationFrame(fit));document.addEventListener('fullscreenchange',()=>requestAnimationFrame(fit));
 let swipeStart=null;stage.addEventListener('touchstart',e=>{swipeStart=e.touches[0].clientX},{passive:true});stage.addEventListener('touchend',e=>{if(swipeStart===null)return;const d=e.changedTouches[0].clientX-swipeStart;if(Math.abs(d)>70)go(index+(d<0?1:-1));swipeStart=null;},{passive:true});
 window.addEventListener('beforeprint',()=>{document.querySelector('.print-all')?.remove();const all=el('div','print-all');rawSlides.forEach((raw,i)=>{const p=el('div','print-stage');p.append(toSlide(parse(raw),i,rawSlides.length));all.append(p)});document.body.append(all)});window.addEventListener('afterprint',()=>document.querySelector('.print-all')?.remove());
-(async()=>{setupLinks();try{let text=window.CDA_EMBEDDED_MARKDOWN;if(!text){const response=await fetch(sourceFile,{cache:'no-cache'});if(!response.ok)throw new Error('Sursa Markdown nu a putut fi încărcată.');text=await response.text();}rawSlides=splitDeck(text);if(!rawSlides.length)throw new Error('Nu am găsit niciun slide.');rawSlides.forEach(parse);originals=rawSlides.slice();go(fromHash(),false);}catch(err){showError(err.message+' Pentru afișare locală, consultați documentația tehnică din organizare/intretinere.md sau utilizați exportul HTML offline.');}})();
+(async()=>{setupLinks();try{let text=window.CDA_EMBEDDED_MARKDOWN;if(!text){text=await loadMarkdown(sourceFile);}rawSlides=splitDeck(text);if(!rawSlides.length)throw new Error('Nu am găsit niciun slide.');rawSlides.forEach(parse);originals=rawSlides.slice();go(fromHash(),false);}catch(err){showError(err.message+' Pentru afișare locală, consultați documentația tehnică din organizare/intretinere.md sau utilizați exportul HTML offline.');}})();
 })();

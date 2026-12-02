@@ -20,7 +20,7 @@ Pornind de la copia dumneavoastră a repository-ului, realizați o prezentare de
 1. Citiți [ghidul de prezentări HTML](../05-resurse/prezentari-html.md).
 2. În proiectul propriu, adaptați `docs/prezentare/slide-uri.md` sau porniți de la [exemplul de șase slide-uri](../docs/prezentare/seminar-exemplu.md). Pagina web a exemplului este `prezentare/seminar-exemplu.html`. Păstrați 5–8 slide-uri, separați-le prin `---` și utilizați `#`, `##`, liste sau un exemplu de cod.
 3. Salvați prima versiune, apoi revizuiți-o. Deschideți istoricul sau folosiți o ramură și un pull request.
-4. Dacă materialul este destinat publicului, activați Pages din `main` / `docs` și deschideți adresa care se termină în `/prezentare/`. Nu faceți public un repository care conține date private. Dacă este necesar, prezentați materialul local.
+4. Dacă materialul este destinat publicului, activați Pages prin GitHub Actions conform [ghidului](../organizare/pages-preview.md). Deschideți prezentarea oficială și, pentru revizuire, creați un PR dintr-o ramură de lucru. Consultați preview-ul din comentariul automat, apoi integrați propunerea după feedback. Alternativ, utilizați publicarea simplă din ramura implicită / `docs`, fără preview-uri. Nu faceți public un repository care conține date private. Dacă este necesar, prezentați materialul local.
 
 **Rezultat:** adresa site-ului sau o demonstrație locală, un link către versiunea din Git, accesibil numai persoanelor autorizate și o scurtă reflecție: ce schimbare a fost importantă pedagogic și de ce?
 

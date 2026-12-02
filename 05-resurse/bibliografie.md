@@ -19,6 +19,10 @@ GitHub este un instrument. Referințele pedagogice de mai jos fundamentează obi
 - [GitHub Docs: revizuirea unui pull request](https://docs.github.com/en/pull-requests/get-started/reviewing-pull-requests-quickstart).
 - [GitHub Docs: publicare statică și `.nojekyll`](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
 - [GitHub Docs: GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+- [GitHub Docs: limitele Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
+- [GitHub Docs: facturarea Actions](https://docs.github.com/en/billing/concepts/product-billing/github-actions).
+- [GitHub Docs: tarifele runnerelor](https://docs.github.com/en/billing/reference/actions-runner-pricing).
+- [GitHub Docs: limitele Actions](https://docs.github.com/en/actions/reference/limits).
 - [Docling](https://docling-project.github.io/docling/) — conversia locală a documentelor.
 - [Hugging Face Hub](https://huggingface.co/docs/hub/index) — exemple de repository-uri pentru modele și seturi de date AI.
 

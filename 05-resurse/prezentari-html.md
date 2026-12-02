@@ -28,8 +28,21 @@ Nu este nevoie de compilare, de o rețea de distribuire a conținutului (CDN) sa
 1. Deschideți prezentarea din site și alegeți **Sursă**. Puteți modifica temporar textul slide-ului curent, apoi apăsați **Previzualizează**. Previzualizarea nu modifică repository-ul. Modificările temporare se pierd la reîncărcarea paginii.
 2. În copia proprie a repository-ului, deschideți `docs/prezentare/slide-uri.md` și editați un exemplu, de pildă slide-ul „Ce a schimbat studentul după feedback?”. Folosiți un exemplu fictiv din disciplina dumneavoastră. Din site, butonul **Editează pe GitHub** deschide editorul fișierului din ramura `main` (trebuie să aveți permisiune de scriere).
 3. Salvați un commit cu mesajul `Adaptez exemplul de obiectiv pentru seminarul meu`. Pentru o revizuire în echipă, lucrați pe o ramură și deschideți un pull request.
-4. Deschideți **History** și observați diferențele. Dacă Pages este activ, așteptați publicarea și reîncărcați site-ul; nu este necesar să modificați fișierele HTML sau JavaScript.
+4. Analizați diferențele în **Files changed**. Dacă ați activat Pages prin GitHub Actions, deschideți preview-ul din comentariul PR-ului și comparați-l cu prezentarea oficială. Discutați, corectați și integrați propunerea; după publicare, reîncărcați site-ul oficial. Nu este necesar să modificați fișierele HTML sau JavaScript.
 5. Dacă ați previzualizat mai multe schimbări în editorul site-ului, opțiunea **Descarcă toate slide-urile (.md)** include și modificările temporare; înlocuiți sursa din copia proprie și salvați-o în GitHub. Nu este o sincronizare automată cu contul GitHub.
+
+## Două tipuri de previzualizare
+
+| Funcție | Unde se vede | Ce se întâmplă cu versiunea oficială |
+| --- | --- | --- |
+| Sursă → Previzualizează | Numai în browserul dumneavoastră | Rămâne neschimbată; editarea este temporară. |
+| Pull request → preview | Adresă publică `/preview/pr-N/prezentare/` | Rămâne neschimbată până la merge și publicare. |
+
+Fluxul propus este **ramură → commit → pull request → preview → feedback → revizuire → aprobare → merge → publicare**. GitHub Actions automatizează publicarea, nu evaluarea pedagogică. Preview-ul este disponibil pentru cele trei surse Markdown afișate de site, în PR-uri non-draft din același repository. Modificările de cod sau design nu sunt afișate în preview. [Activare și detalii](../organizare/pages-preview.md).
+
+### Limite și consum
+
+Runner-ele standard sunt gratuite în repository-uri publice. Workflow-ul personalizat nu este supus limitei flexibile de 10 build-uri/oră a publicării convenționale, însă deployment-ul are timeout de 10 minute și site-ul complet nu poate depăși 1 GB. Pentru estimări de durată și buget în funcție de plan, consultați [limitele și exemplele de calcul](../organizare/pages-preview.md#limite-durată-și-costuri). Folosiți editorul local pentru corecturi repetate și publicați propunerile când sunt pregătite pentru feedback.
 
 ## Cum adăugăm un slide nou?
 

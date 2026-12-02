@@ -10,4 +10,6 @@ Unul dintre participanți creează un repository comun, pornind de la [fișa de 
 - [ ] Integrați o propunere asupra căreia ați convenit și explicați decizia. Nu aprobați modificări doar pentru a îndeplini formal cerința.
 - [ ] Reflectați asupra modului în care colaborarea ar putea sprijini practica pedagogică.
 
+**Extensie opțională:** pentru a verifica și rezultatul vizual pe web, aplicați același proces ghidului `docs/seminar/ghid.md` și consultați [fluxul PR preview](../organizare/pages-preview.md). Fișa de observare din acest proiect se revizuiește în GitHub, nu este afișată automat pe site.
+
 [Toate proiectele](README.md)

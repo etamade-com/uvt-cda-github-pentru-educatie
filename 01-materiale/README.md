@@ -8,6 +8,8 @@ Prezentarea este o resursă web interactivă. Fiecare prezentare are un fișier-
 
 **Comenzi:** săgeți stânga/dreapta, Space, Page Up/Down; Home/End; F pentru ecran complet; O pentru cuprins; N pentru note; S pentru sursă. Pe telefon, folosiți butoanele de navigare sau glisați spre stânga ori spre dreapta. Din panoul Note puteți deschide o fereastră separată, sincronizată cu slide-ul curent, pentru al doilea monitor. Notele sunt publice odată cu sursa; nu introduceți informații confidențiale.
 
+Pentru revizuirea în echipă, șablonul include [previzualizări ale pull request-urilor](../organizare/pages-preview.md), după activarea GitHub Pages prin Actions. Acestea sunt distincte de previzualizarea temporară din editorul **Sursă**.
+
 Materialele didactice originale sunt licențiate [CC BY 4.0](../LICENSE-CONTENT.md). Menționați autorul, sursa, licența și modificările efectuate. Siglele și materialele terților sunt excluse din licență.
 
 [Înapoi la început](../README.md)

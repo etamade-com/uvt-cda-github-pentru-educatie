@@ -6,7 +6,7 @@
 2. În Settings → General → Features, activați Issues dacă doriți discuții ulterioare. Nu acordați tuturor participanților drept de editare asupra repository-ului original.
 3. Materialele didactice originale sunt licențiate [CC BY 4.0](../LICENSE-CONTENT.md), iar codul [MIT](../LICENSE). Verificați dreptul de publicare pentru toate materialele adăugate, inclusiv notele și resursele terților. Menționați autorul și sursa și respectați drepturile asupra siglelor.
 4. Verificați [site-ul atelierului](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/), [ghidul de seminar](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/seminar/) și [prezentarea](https://etamade-com.github.io/uvt-cda-github-pentru-educatie/prezentare/) pe proiector. Configurarea Pages este descrisă în [documentația tehnică](intretinere.md).
-5. Testați crearea unui proiect prin **Use this template** într-un repository separat. Ulterior, puteți șterge sau arhiva copia de test. Creați un commit, deschideți un pull request și integrați modificarea prin merge. Verificați accesul la pagină și afișarea fișierelor.
+5. Testați crearea unui proiect prin **Use this template** într-un repository separat. Ulterior, puteți șterge sau arhiva copia de test. Creați un commit, deschideți un pull request și integrați modificarea prin merge. Activați Pages prin GitHub Actions în copia de test. Pregătiți din timp un PR cu o modificare în `docs/prezentare/slide-uri.md`, verificați comentariul automat, deschideți preview-ul și comparați-l cu versiunea oficială. Verificați actualizarea la commit și retragerea după închidere. Consultați [ghidul de preview-uri](pages-preview.md).
 6. Distribuiți linkul repository-ului original și invitați participanții să își creeze și să își verifice contul GitHub înainte de atelier, în măsura posibilităților. Nu condiționați participarea de activarea GitHub Education sau Copilot.
 
 ## Agenda flexibilă (150 de minute)
@@ -19,11 +19,11 @@
 | 11:20–11:45 | Exercițiul 2 | Branch, PR, feedback, merge |
 | 11:45–11:50 | Pauză | Pauză și sprijin individual |
 | 11:50–12:05 | Bonus PDF–Markdown–AI | Conversie și verificare; opțional |
-| 12:05–12:25 | GitHub Pages + prezentarea HTML | Demonstrație: ghidul seminarului și sursa Markdown a slide-urilor |
+| 12:05–12:25 | GitHub Pages + prezentarea HTML | Demonstrație: ghidul, sursa slide-urilor și preview-ul PR |
 | 12:25–12:35 | Rezervă / miniproiect cu AI / întrebări | Recuperăm pașii rămași |
 | 12:35–12:45 | Proiecte pentru acasă și concluzii | Transfer în activitatea didactică |
 
-**Notă:** prezentarea HTML are 42 de slide-uri și urmărește această agendă. Slide-urile 29–30 dezvăluie tehnica de construire și versionare a prezentărilor web. Dacă timpul este limitat, folosiți butonul **Cuprins** pentru a omite exemplele opționale. Anexele 41–42 sunt pentru aprofundare.
+**Notă:** prezentarea HTML are 44 de slide-uri și urmărește această agendă. Slide-urile 29–32 prezintă construirea, versionarea, revizuirea prin preview și limitele de publicare. Dacă timpul este limitat, folosiți butonul **Cuprins** pentru a omite exemplele opționale. Anexele 43–44 sunt pentru aprofundare.
 
 ## Organizarea activităților pentru cel puțin 12 participanți
 
@@ -42,7 +42,7 @@ Dacă nu funcționează internetul, deschideți fișa Markdown într-un editor l
 
 1. Porniți prezentarea din browser. Folosiți **F** pentru ecran complet, **N** pentru note și **O** pentru cuprins. Notele apar într-un dialog; opțiunea **Deschide notele într-o fereastră separată** permite mutarea lor pe al doilea monitor. Fereastra se sincronizează cu slide-ul curent. Dacă browserul blochează ferestrele pop-up, utilizați dialogul.
 2. La slide-ul 29, apăsați **Sursă**; modificați temporar o propoziție, apoi **Previzualizează**. Arătați că nu s-a modificat repository-ul.
-3. Într-un proiect de test, deschideți `docs/prezentare/slide-uri.md` în GitHub și salvați un commit. Arătați istoricul. După publicare, reîncărcați site-ul. Explicați că actualizarea site-ului nu este instantanee.
+3. Alocați aproximativ 5 minute pentru prezentarea site-ului și configurarea Pages, 5 minute pentru editorul local și sursa Markdown, 8 minute pentru fluxul PR preview, inclusiv limitele de la slide-ul 32, și 2 minute pentru întrebări. La slide-ul 31, deschideți PR-ul pregătit din timp, analizați Files changed și comparați preview-ul cu versiunea oficială. Adăugați un commit sau demonstrați unul deja publicat. După merge, arătați versiunea oficială actualizată și retragerea preview-ului, dacă publicarea s-a finalizat. Nu întrerupeți atelierul pentru a aștepta finalizarea unui deployment.
 4. Dacă timpul nu permite, lăsați [proiectul P5](../04-proiecte-acasa/p5-prezentare-html.md) pentru acasă.
 
 ## Întreținerea repository-ului

@@ -32,6 +32,10 @@ Model de feedback: „Întrebarea invită la reflecție. Aș cere și un exemplu
 
 Schimbați rolurile. Dacă timpul permite, autorul poate actualiza textul în ramura `revizuire-seminar`; noul commit va apărea în PR.
 
+### Opțional — verificarea rezultatului vizual
+
+Pentru această fișă, folosiți **Files changed** și afișarea Markdown din GitHub: fișa nu este una dintre sursele afișate pe site. În [exercițiul 3](03-publicare-site.md) veți putea încerca un preview publicat pentru `docs/seminar/ghid.md`, înainte de merge. Funcția nu este necesară pentru exercițiul de revizuire colegială.
+
 ## Pasul 4 — Decidem și integrăm
 
 Autorul explică pe scurt ce sugestii acceptă și motivează decizia. Dacă propunerea este potrivită, apăsați **Merge pull request → Confirm merge**. Reveniți în `main` și verificați dacă întrebarea apare în fișă. Nu este obligatoriu să ștergeți ramura după integrare.
