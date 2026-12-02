@@ -17,6 +17,9 @@ This is a reusable, browser-first GitHub education workshop, originally prepared
 - Use fictional examples only. Do not introduce personal student data, credentials, secrets or copyrighted materials without authorization. Preserve MIT for original code and CC BY 4.0 for original teaching content, including attribution and brand exclusions. See LICENSE, LICENSE-CONTENT.md and CREDITS.md.
 - Verify changing platform facts (plans, credits, quotas, UI steps, policy) against current official documentation. Distinguish observed examples from entitlements, estimates from measurements, and product limits from guarantees.
 
+## Discovery and static publishing
+- Read [organizare/discovery.md](organizare/discovery.md). Keep metadata, schema and AI discovery configuration in `config/discovery/`; generate public HTML and indexes from trusted Markdown at build time, not by committing generated pages. Maintain static reading links and avoid indexing PR previews. Fork/template owners must explicitly configure their own identity and opt into indexing.
+
 ## Security and deployment
 - Never weaken Pages authorization: external fork PRs must not allocate Pages runners, publish previews, or receive automated preview comments. Keep ignored events isolated from authorized deployment concurrency.
 - Internal previews are restricted to eligible PRs targeting the default branch, with actual write permissions checked by the existing script. Keep fail-closed behavior; association alone is not permission. Reconcile previews on authorized events, including closed PRs and revoked access.
