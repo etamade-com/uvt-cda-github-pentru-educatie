@@ -56,4 +56,4 @@ Autorul explică pe scurt ce sugestii acceptă și motivează decizia. Dacă pro
 
 În fila **Issues → New issue**, înregistrați o sarcină cu titlul `Revizuirea criteriilor de evaluare`, cu o descriere concretă. Dacă fila Issues nu este disponibilă, activați-o din Settings → General → Features → Issues, în proiectul propriu.
 
-[Bonus PDF și AI](../05-resurse/pdf-markdown-ai.md) · [Exercițiul 3 (opțional)](03-publicare-site.md) · [Înapoi la început](../README.md)
+[Exercițiul 2b: rezolvarea conflictelor](02b-rezolvare-conflicte.md) · [Bonus PDF și AI](../05-resurse/pdf-markdown-ai.md) · [Exercițiul 3 (opțional)](03-publicare-site.md) · [Înapoi la început](../README.md)

@@ -117,8 +117,9 @@ Două ore și jumătate. Un singur proiect de lucru, pe care îl dezvoltăm pas 
 | 11:00–11:20 | Modificăm o fișă și păstrăm versiunea |
 | 11:20–11:45 | Revizuim o fișă împreună |
 | 11:45–11:50 | Pauză |
-| 11:50–12:05 | Bonus: PDF → Markdown → AI |
-| 12:05–12:25 | Publicăm și verificăm materiale pe web |
+| 11:50–12:00 | Bonus: PDF → Markdown → AI |
+| 12:00–12:10 | Rezolvăm un conflict între două propuneri |
+| 12:10–12:25 | Publicăm și verificăm materiale pe web |
 | 12:25–12:35 | Rezervă / activitate cu AI |
 | 12:35–12:45 | Proiecte pentru acasă, concluzii |
 
@@ -658,7 +659,7 @@ Pauză. Ajutați participanții care doresc sprijin. Dacă grupul este în urmă
 
 ---
 
-<!-- section: 07 / Bonus · PDF și AI · 11:50–12:05; layout: compare -->
+<!-- section: 07 / Bonus · PDF și AI · 11:50–12:00; layout: compare -->
 # Un PDF scanat? Convertiți-l o singură dată.
 
 Dacă folosim același articol în mai multe conversații, merită să păstrăm și o copie Markdown.
@@ -714,7 +715,74 @@ Surse:
 
 ---
 
-<!-- section: 08 / GitHub Pages · 12:05–12:25; layout: steps -->
+<!-- section: 07b / Conflicte · 12:00–12:10; layout: compare -->
+# Ce se întâmplă dacă doi colegi schimbă aceeași cerință?
+
+Pornim de la textul „Formulați un mesaj de feedback pentru un elev.”
+
+## Prima propunere
+Formulați un mesaj de feedback care evidențiază o reușită a elevului.
+
+## A doua propunere
+Formulați un mesaj de feedback care indică următorul pas al elevului.
+
+> După acceptarea primei propuneri, GitHub nu poate alege singur ce să păstreze. Apare un conflict.
+
+<!-- notes
+Explicați că un conflict nu este o greșeală a autorilor. Git poate integra automat multe modificări, dar două schimbări incompatibile ale aceluiași rând necesită o decizie. Ambele ramuri trebuie create din aceeași versiune, înainte de primul merge. Folosiți fișa cerinta-conflict.md, separată de exercițiile anterioare. Exemplul funcționează și când cei doi autori sunt colaboratori autorizați.
+Sursa: https://docs.github.com/en/pull-requests/reference/merge-conflicts
+-->
+
+---
+
+<!-- section: 07b / Conflicte · exercițiu; layout: activity -->
+# Să provocăm un conflict, în mod intenționat
+
+Lucrăm într-o copie proprie, cu două propuneri pentru aceeași fișă.
+
+## Pașii
+1. Deschidem [fișa de lucru](../../03-modele-didactice/cerinta-conflict.md) din main.
+2. Schimbăm cerința și deschidem primul PR.
+3. Revenim în main și deschidem al doilea PR, cu altă formulare.
+4. Acceptăm primul PR și revenim la al doilea.
+
+## Ce observăm?
+GitHub ne cere să rezolvăm conflictul înainte de integrare.
+
+> [Exercițiul 2b: pașii compleți](../../02-exercitii/02b-rezolvare-conflicte.md).
+
+<!-- notes
+Alocați aproximativ 2 minute explicației, 4 minute creării celor două propuneri și 4 minute rezolvării. Dacă participanții sunt în urmă, folosiți două PR-uri pregătite în copia demonstrativă. Nu acordați acces de scriere tuturor și nu modificați regulile de protecție pentru a grăbi exercițiul. În cazul unui fork, autorul actualizează propria ramură dacă administratorul nu are drept de editare. Nu este necesar Pages.
+-->
+
+---
+
+<!-- section: 07b / Conflicte · rezolvare în browser; layout: code -->
+# Cum rezolvăm conflictul în pull request?
+
+Apăsăm **Resolve conflicts** și alegem ce va rămâne în material.
+
+```text
+<<<<<<< conflict-pas-urmator
+Formulați un mesaj de feedback care indică următorul pas al elevului.
+=======
+Formulați un mesaj de feedback care evidențiază o reușită a elevului.
+>>>>>>> main
+```
+
+## O formulare care păstrează ambele idei
+Formulați un mesaj de feedback care evidențiază o reușită a elevului și îi indică următorul pas.
+
+> Mark as resolved → Commit merge → verificăm textul → Merge pull request.
+
+<!-- notes
+Etichetele ramurilor din editor pot diferi. Eliminăm toate marcajele și înlocuim fragmentul cu formularea aleasă. Mark as resolved și Commit merge salvează rezolvarea în ramura propunerii, aducând și ramura de bază în aceasta. Nu modifică încă main. Verificați Files changed și aprobările necesare înainte de integrarea finală. Dacă Resolve conflicts este dezactivat, pot fi necesare drepturi suplimentare asupra ramurii sau un client Git local pentru conflicte complexe. Nu ocoliți protecțiile. Git nu decide calitatea pedagogică.
+Sursa: https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/resolving-a-merge-conflict-on-github
+-->
+
+---
+
+<!-- section: 08 / GitHub Pages · 12:10–12:25; layout: steps -->
 # Dintr-un dosar de lucru, o pagină web
 
 Resursele pe care vrem să le facem publice pot deveni un site simplu.
@@ -731,7 +799,7 @@ Studenții deschid materialele printr-un link, fără cont GitHub.
 > Un site Pages este, de regulă, public. Nu îl folosim pentru note, prezențe sau date personale.
 
 <!-- notes
-12:05. GitHub Pages publică site-uri statice, de exemplu HTML, CSS, JS sau Markdown folosind un generator sau un script de afișare. Acest proiect folosește .nojekyll și un script local care afișează conținutul Markdown. Un repository privat nu garantează că site-ul este privat. Prezentați site-ul demonstrativ publicat.
+12:10. GitHub Pages publică site-uri statice, de exemplu HTML, CSS, JS sau Markdown folosind un generator sau un script de afișare. Acest proiect folosește .nojekyll și un script local care afișează conținutul Markdown. Un repository privat nu garantează că site-ul este privat. Prezentați site-ul demonstrativ publicat.
 
 Surse:
 - https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
