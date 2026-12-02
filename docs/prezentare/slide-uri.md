@@ -841,6 +841,36 @@ Surse:
 
 ---
 
+<!-- section: 08 / GitHub Pages și limite; layout: numbers -->
+# Câte previzualizări putem publica?
+
+GitHub Pages și GitHub Actions au limite diferite.
+
+## 10 minute
+**Timeout deployment Pages**
+
+## 1 GB
+**Site publicat, inclusiv preview-uri**
+
+## 100 GB
+**Trafic lunar (limită flexibilă)**
+
+> Runner-ele standard sunt gratuite în repository-uri publice. Workflow-ul personalizat este exceptat de la limita de 10 build-uri/oră. [Limite și exemple](../../organizare/pages-preview.md).
+
+<!-- notes
+Documentație consultată la 2 decembrie 2026. GitHub menționează gratuitatea runnerelor standard în repository-uri publice și pentru GitHub Pages. Pentru execuții facturabile în repository-uri private, bugetul de calcul inclus este 12 USD/lună (Free personal sau organizație), 18 USD (Pro/Team) și 300 USD (Enterprise Cloud). La 0,006 USD/minut Linux standard, echivalentul este 2.000, 3.000 și 50.000 minute. La 5 minute facturabile pe execuție: aproximativ 400, 600 și 10.000 execuții, presupunând întregul buget disponibil. Acestea nu sunt cote de publicări Pages; Free nu permite Pages din repository privat. Runner-ele mai mari pot fi facturate inclusiv în proiecte publice.
+
+Exemplu ipotetic: build 90 s, deploy 90 s, notify 30 s = 5 minute rotunjite separat, dacă toate joburile sunt facturabile. Un PR deschis, două corecturi și merge pot declanșa până la cinci execuții, înainte de comasare. În repository-ul public al atelierului, runner-ele standard nu consumă bugetul lunar de calcul. Duratele nu sunt măsurate; verificați fila Actions și Usage. Folosiți previzualizarea locală pentru schimbări mici și grupați corecturile. Nu așteptați publicarea fiecărui participant.
+
+Surse:
+- https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+- https://docs.github.com/en/billing/concepts/product-billing/github-actions
+- https://docs.github.com/en/billing/reference/actions-runner-pricing
+- https://docs.github.com/en/actions/how-tos/monitor-workflows/view-job-execution-time
+-->
+
+---
+
 <!-- section: 08 / Resurse educaționale; layout: cards -->
 # Ce ați pune pe un asemenea site?
 

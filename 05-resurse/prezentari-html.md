@@ -40,6 +40,10 @@ Nu este nevoie de compilare, de o rețea de distribuire a conținutului (CDN) sa
 
 Fluxul propus este **ramură → commit → pull request → preview → feedback → revizuire → aprobare → merge → publicare**. GitHub Actions automatizează publicarea, nu evaluarea pedagogică. Preview-ul este disponibil pentru cele trei surse Markdown afișate de site, în PR-uri non-draft din același repository. Modificările de cod sau design nu sunt afișate în preview. [Activare și detalii](../organizare/pages-preview.md).
 
+### Limite și consum
+
+Runner-ele standard sunt gratuite în repository-uri publice. Workflow-ul personalizat nu este supus limitei flexibile de 10 build-uri/oră a publicării convenționale, însă deployment-ul are timeout de 10 minute și site-ul complet nu poate depăși 1 GB. Pentru estimări de durată și buget în funcție de plan, consultați [limitele și exemplele de calcul](../organizare/pages-preview.md#limite-durată-și-costuri). Folosiți editorul local pentru corecturi repetate și publicați propunerile când sunt pregătite pentru feedback.
+
 ## Cum adăugăm un slide nou?
 
 Deschideți fișierul-sursă complet și separați diapozitivele prin `---`, pe un rând distinct. Începeți fiecare diapozitiv cu un titlu `#`. Primul paragraf este subtitlul; titlurile `##` delimitează casete de conținut. Comentariul opțional `section` stabilește secțiunea, iar `layout` alege aspectul. Un exemplu:

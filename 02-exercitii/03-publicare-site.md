@@ -30,6 +30,8 @@ Folosiți un repository public cu date fictive (în planul gratuit, publicarea d
 
 **Alternativă fără preview-uri:** dacă nu doriți automatizarea, dezactivați workflow-ul Pages și selectați **Deploy from a branch**, ramura implicită / `/docs`. Puteți continua revizuirea în **Files changed** și publica după merge.
 
+**Consum și durată:** publicarea prin workflow personalizat nu intră sub limita flexibilă de 10 build-uri/oră, dar deployment-ul Pages are timeout de 10 minute. Runner-ele standard sunt gratuite în repository-uri publice. Grupați corecturile și consultați [limitele și exemplele de calcul](../organizare/pages-preview.md#limite-durată-și-costuri).
+
 ## Verificați dacă ați reușit
 
 - [ ] Am adaptat pagina Markdown și am salvat-o.

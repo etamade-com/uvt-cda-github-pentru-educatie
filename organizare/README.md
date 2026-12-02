@@ -23,7 +23,7 @@
 | 12:25–12:35 | Rezervă / miniproiect cu AI / întrebări | Recuperăm pașii rămași |
 | 12:35–12:45 | Proiecte pentru acasă și concluzii | Transfer în activitatea didactică |
 
-**Notă:** prezentarea HTML are 43 de slide-uri și urmărește această agendă. Slide-urile 29–31 prezintă construirea, versionarea și revizuirea prin preview a prezentărilor web. Dacă timpul este limitat, folosiți butonul **Cuprins** pentru a omite exemplele opționale. Anexele 42–43 sunt pentru aprofundare.
+**Notă:** prezentarea HTML are 44 de slide-uri și urmărește această agendă. Slide-urile 29–32 prezintă construirea, versionarea, revizuirea prin preview și limitele de publicare. Dacă timpul este limitat, folosiți butonul **Cuprins** pentru a omite exemplele opționale. Anexele 43–44 sunt pentru aprofundare.
 
 ## Organizarea activităților pentru cel puțin 12 participanți
 
@@ -42,7 +42,7 @@ Dacă nu funcționează internetul, deschideți fișa Markdown într-un editor l
 
 1. Porniți prezentarea din browser. Folosiți **F** pentru ecran complet, **N** pentru note și **O** pentru cuprins. Notele apar într-un dialog; opțiunea **Deschide notele într-o fereastră separată** permite mutarea lor pe al doilea monitor. Fereastra se sincronizează cu slide-ul curent. Dacă browserul blochează ferestrele pop-up, utilizați dialogul.
 2. La slide-ul 29, apăsați **Sursă**; modificați temporar o propoziție, apoi **Previzualizează**. Arătați că nu s-a modificat repository-ul.
-3. Alocați aproximativ 5 minute pentru prezentarea site-ului și configurarea Pages, 5 minute pentru editorul local și sursa Markdown, 8 minute pentru fluxul PR preview și 2 minute pentru întrebări. La slide-ul 31, deschideți PR-ul pregătit din timp, analizați Files changed și comparați preview-ul cu versiunea oficială. Adăugați un commit sau demonstrați unul deja publicat. După merge, arătați versiunea oficială actualizată și retragerea preview-ului, dacă publicarea s-a finalizat. Nu întrerupeți atelierul pentru a aștepta finalizarea unui deployment.
+3. Alocați aproximativ 5 minute pentru prezentarea site-ului și configurarea Pages, 5 minute pentru editorul local și sursa Markdown, 8 minute pentru fluxul PR preview, inclusiv limitele de la slide-ul 32, și 2 minute pentru întrebări. La slide-ul 31, deschideți PR-ul pregătit din timp, analizați Files changed și comparați preview-ul cu versiunea oficială. Adăugați un commit sau demonstrați unul deja publicat. După merge, arătați versiunea oficială actualizată și retragerea preview-ului, dacă publicarea s-a finalizat. Nu întrerupeți atelierul pentru a aștepta finalizarea unui deployment.
 4. Dacă timpul nu permite, lăsați [proiectul P5](../04-proiecte-acasa/p5-prezentare-html.md) pentru acasă.
 
 ## Întreținerea repository-ului
