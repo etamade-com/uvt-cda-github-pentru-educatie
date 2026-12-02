@@ -12,7 +12,7 @@ Legal attribution for reused code and teaching materials remains separate from v
 
 ## 2. Design direction of the original
 
-The original combines ETAMADE's restrained, Apple-inspired website aesthetic with blue and gold accents inspired by CDA–UVT. The result is a light, accessible educational interface: clear hierarchy, generous whitespace, simple cards, subtle borders, limited decoration and a strong emphasis on reading and projection. These are implementation choices, not an official CDA or UVT brand manual.
+The original combines ETAMADE's restrained, minimalist website aesthetic with blue and gold accents inspired by CDA–UVT. The result is a light, accessible educational interface: clear hierarchy, generous whitespace, simple cards, subtle borders, limited decoration and a strong emphasis on reading and projection. These are implementation choices, not an official CDA or UVT brand manual.
 
 Prioritize educational comprehension over visual novelty. A slide should communicate one main idea, with notes and linked guides carrying additional detail. The interface should feel consistent across the portal, seminar guide, slide deck and dialogs.
 
@@ -38,8 +38,8 @@ The portal's primary button uses blue; gold is an accent for progress, section m
 
 ## 4. Typography and spacing
 
-- Native system sans-serif stack: `-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif`. No font files are distributed.
-- Monospace stack: `ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace`, for code, filenames and technical examples.
+- Native system sans-serif typography, with platform-specific fallback fonts defined in `docs/assets/base.css`. No font files are distributed.
+- Native system monospace typography, with fallback fonts defined in `docs/assets/base.css`, for code, filenames and technical examples.
 - Portal: responsive headings using clamp(), with a prominent hero title and readable body text. The main container is limited to 1120px; the seminar article to 800px.
 - Portal cards use a 25px radius, the hero and article 28px. Pill-shaped ordinary action buttons are appropriate in the original theme, but not for dense lists or multiline navigation items.
 - Slides use container-relative typography (cqw) and spacing so the deck scales with the stage. Normal slide titles are 3.73cqw; body text 2.05cqw; cover titles 5.25cqw. Branded slide padding is 2.05cqw 4.15cqw 1.9cqw.
