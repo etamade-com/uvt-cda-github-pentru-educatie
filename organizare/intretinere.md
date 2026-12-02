@@ -25,6 +25,10 @@ Pentru actualizări, editați sursa Markdown în ramura de lucru, verificați re
 
 Workflow-ul identifică automat repository-ul și ramura implicită, inclusiv pentru site-uri cu domeniu personalizat. Linkurile explicite din README pot fi adaptate pentru copia dumneavoastră. Pentru publicare fără workflow sau afișare locală, rămâne disponibil mecanismul de identificare din adresa GitHub Pages și valoarea fallbackRepository.
 
+## Acces și protejarea materialelor
+
+Înainte de a invita colaboratori sau de a activa publicarea automată, consultați [ghidul de acces și colaborare](../05-resurse/acces-si-colaborare.md). Permiteți publicarea în mediul `github-pages` numai din ramura implicită și protejați acea ramură prin reguli adecvate echipei. Setările de acces, regulile și mediile nu sunt copiate automat din șablon.
+
 ## Testare locală
 
 Dacă aveți Python 3 instalat, executați următoarea comandă din directorul principal al repository-ului:
