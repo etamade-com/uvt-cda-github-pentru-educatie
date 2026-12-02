@@ -1,0 +1,32 @@
+# Repository instructions for AI coding agents
+
+## Mission and audience
+This is a reusable, browser-first GitHub education workshop, originally prepared for CDA 2026 at Universitatea de Vest din Timișoara (UVT), primarily for DPPD educators without programming experience. The original workshop lasts 150 minutes. Preserve its educational purpose: teachers learn to create, revise, discuss, version and publish teaching materials, not to become software developers. The repository is also a GitHub template; changes must work in independent copies.
+
+## Start here
+- Read [README.md](README.md) for the participant journey and [organizare/README.md](organizare/README.md) for the current agenda and slide references.
+- Read [organizare/intretinere.md](organizare/intretinere.md) for local operation and export, [organizare/pages-preview.md](organizare/pages-preview.md) for deployment, and [05-resurse/acces-si-colaborare.md](05-resurse/acces-si-colaborare.md) for permissions.
+- For architecture, editing constraints and regression checks, read [organizare/dezvoltare-ai.md](organizare/dezvoltare-ai.md) when relevant. Inspect actual files and current Git history before making assumptions. The working tree and current main branch are authoritative; do not rely on an old conversation or hardcoded slide count.
+
+## Non-negotiable project conventions
+- Keep the site static: native HTML, CSS, JavaScript, Markdown, Python standard-library utilities. No mandatory package installation, bundler, server application, CDN or new runtime dependency without explicit maintainer approval. Do not reintroduce MkSlides, Reveal.js or HOGENT dependencies.
+- Edit Markdown sources rather than generated presentations. Preserve normal site URLs, relative navigation, offline export and template portability.
+- User-facing text is natural professional Romanian with diacritics, addressed respectfully to educators. Introduce the practical situation before technical terminology; retain exact English GitHub button labels. Keep projected slides concise; put detailed configuration, limitations and citations in speaker notes or guides.
+- Maintain accessibility, keyboard navigation, responsive layouts, speaker notes, local source editing, table of contents and the existing ETAMADE/CDA visual identity. Do not redistribute third-party marks beyond their permissions.
+- Use fictional examples only. Do not introduce personal student data, credentials, secrets or copyrighted materials without authorization. Preserve MIT for original code and CC BY 4.0 for original teaching content, including attribution and brand exclusions. See LICENSE, LICENSE-CONTENT.md and CREDITS.md.
+- Verify changing platform facts (plans, credits, quotas, UI steps, policy) against current official documentation. Distinguish observed examples from entitlements, estimates from measurements, and product limits from guarantees.
+
+## Security and deployment
+- Never weaken Pages authorization: external fork PRs must not allocate Pages runners, publish previews, or receive automated preview comments. Keep ignored events isolated from authorized deployment concurrency.
+- Internal previews are restricted to eligible PRs targeting the default branch, with actual write permissions checked by the existing script. Keep fail-closed behavior; association alone is not permission. Reconcile previews on authorized events, including closed PRs and revoked access.
+- The privileged workflow executes only trusted default-branch code. Never checkout or execute PR code in a privileged context, interpolate untrusted event fields into shell commands, or publish PR HTML/JS/CSS/SVG. Only the three approved Markdown sources are taken from the PR revision as data. Keep DOM rendering safe and URL validation intact.
+- Use repository context and least-privilege GITHUB_TOKEN; no organization-specific access requirements, PATs, hardcoded owners, or broad permissions. GitHub settings and environment protections are separate from repository files. Do not change permissions or deployment settings without explicit authorization.
+
+## Working process
+1. Inspect status, branch, relevant files and open changes. Preserve unrelated work. Prefer a small focused branch and PR; never merge, force-push, publish manually or change repository settings unless requested.
+2. Update related teaching materials together: agenda, slide numbering and notes, exercise instructions, portal links, bibliography and facilitator guide as appropriate. Do not silently change the original workshop duration.
+3. Run relevant checks. For Python: `python3 -m unittest discover -s tests`. For JavaScript (if Node is available): `node --check docs/assets/site.js` and `node --check docs/assets/deck.js`. For site: `python3 -m http.server 8000 --directory docs`. For offline exports: `python3 tools/export-offline.py` and `python3 tools/export-offline.py --demo seminar-offline.html`.
+4. Check rendered slides and links, especially after inserting slides. Verify affected behavior rather than claiming success from syntax alone. Do not commit generated offline exports or caches.
+5. Report changed files, tests actually run and their results, remaining limitations and any decisions not specified by the maintainer. If using a connector without shell/browser access, explicitly distinguish source inspection from executed tests.
+
+Keep this file short and stable. Update detailed guidance when the architecture changes; do not create duplicate independent policies for each AI client.
