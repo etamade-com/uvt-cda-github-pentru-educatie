@@ -17,6 +17,11 @@ import urllib.parse
 import urllib.error
 import urllib.request
 
+if __package__:
+    from . import discovery
+else:
+    import discovery
+
 ROOT = Path(__file__).resolve().parents[1]
 # Only these existing Markdown documents are rendered by the trusted site.
 PREVIEW_FILES = (
@@ -179,6 +184,7 @@ def build(output):
         raise ValueError("Output must not exist")
     repository_context()
     copy_production(output)
+    discovery.render_production(output, REPO, DEFAULT_BRANCH, root=ROOT, server=SERVER_URL)
     annotate_site(output)
     manifest = []
     preview_root = output / "preview"
@@ -247,7 +253,7 @@ def notify():
                 f"- [Prezentarea]({url}prezentare/)\n"
                 f"- [Prezentarea demonstrativă]({url}prezentare/seminar-exemplu.html)\n"
                 f"- [Ghidul de seminar]({url}seminar/)\n\n"
-                f"Versiune PR: \`{entry['sha'][:12]}\`. "
+                f"Versiune PR: `{entry['sha'][:12]}`. "
                 "Sunt previzualizate textele Markdown, cu interfața aprobată din ramura implicită. "
                 "Pagina este publică și va fi eliminată la închiderea PR-ului."
             )
