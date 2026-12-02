@@ -2,6 +2,10 @@
 
 Acest document completează [AGENTS.md](../AGENTS.md). Este destinat persoanelor care întrețin proiectul și agenților de programare, nu participanților la atelier. Instrucțiunile sunt valabile și pentru copiile independente ale șablonului; datele conferinței descriu ediția originală, nu o cerință pentru toate adaptările.
 
+## Alegerea arhitecturii
+
+Structura descrisă mai jos reflectă implementarea actuală, nu o restricție permanentă asupra tehnologiilor utilizate. Administratorul fiecărei copii poate opta pentru alte biblioteci, generatoare de prezentări sau mecanisme de publicare. Pentru o astfel de schimbare, analizați impactul asupra accesibilității, utilizării în browser, exportului offline, securității și întreținerii. Actualizați instrucțiunile și testele odată cu implementarea aleasă.
+
 ## Harta proiectului
 
 | Loc | Responsabilitate |
