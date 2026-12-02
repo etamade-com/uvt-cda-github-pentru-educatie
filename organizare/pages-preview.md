@@ -2,7 +2,7 @@
 
 ## Pe scurt, pentru cadrele didactice
 
-Imaginați-vă că un coleg propune o schimbare la suportul de seminar. Înainte de a o distribui studenților, deschideți un link separat, citiți materialul așa cum va apărea pe site și discutați ce mai trebuie îmbunătățit. Când propunerea este acceptată, site-ul oficial se actualizează. Dacă o respingeți, site-ul oficial nu se schimbă.
+Imaginați-vă că un coleg căruia i-ați acordat drept de editare propune o schimbare la suportul de seminar. Înainte de a o distribui studenților, puteți deschide un link separat pentru a vedea cum arată materialul. Discutați propunerea și acceptați-o numai după verificare. Cititorii din exterior pot trimite sugestii din propriile copii (fork-uri), dar nu pot modifica proiectul nostru și nu declanșează publicarea automată. [Cine poate modifica materialele?](../05-resurse/acces-si-colaborare.md)
 
 Funcția este pregătită în șablon. Nu trebuie să programați. Pentru proiectele publice, publicarea cu instrumentele standard GitHub este gratuită. Detaliile tehnice și estimările pentru conturile plătite sunt pentru aprofundare.
 
@@ -10,7 +10,7 @@ Funcția este pregătită în șablon. Nu trebuie să programați. Pentru proiec
 
 1. Creați un repository din șablon folosind **Use this template** sau integrați workflow-ul într-un proiect existent.
 2. În Settings → Pages → Build and deployment, selectați **GitHub Actions**.
-3. În Settings → Environments → github-pages, permiteți deployment-uri din ramura implicită. Nu este necesar un PAT sau o cheie de acces suplimentară.
+3. În Settings → Environments → github-pages, permiteți publicarea numai din ramura implicită. Verificați [drepturile de acces și regulile proiectului](../05-resurse/acces-si-colaborare.md). Nu este necesar un PAT sau o cheie de acces suplimentară.
 4. În Actions, selectați workflow-ul **GitHub Pages — production and PR previews** și porniți-l manual din ramura implicită.
 
 Versiunea oficială păstrează adresa existentă. Un PR #12 eligibil are preview la `/preview/pr-12/`, inclusiv `prezentare/` și `seminar/`. Fiecare publicare reconstruiește site-ul complet; nu este necesară ramura gh-pages. Aceasta ar dubla stocarea fără a oferi un avantaj în cazul unui deployment prin artefactul Pages.
@@ -18,13 +18,18 @@ Versiunea oficială păstrează adresa existentă. Un PR #12 eligibil are previe
 ## Comportament
 
 - Push în ramura implicită: publicarea versiunii oficiale și regenerarea preview-urilor active.
-- Deschiderea, actualizarea sau redeschiderea unui PR din repository, fără statut de draft: preview actualizat.
+- Deschiderea, actualizarea sau redeschiderea unui PR intern, fără statut de draft, de către o persoană cu drept de scriere: previzualizare actualizată.
+- PR-urile din fork-uri externe: sarcinile Pages sunt ignorate înainte de alocarea unui runner; nu se publică preview și nu se postează comentarii automate.
 - Închiderea, integrarea ori transformarea în draft: eliminarea preview-ului.
 - Comentariu unic, actualizat de bot după publicarea reușită, cu linkuri și SHA.
 - Linkurile de previzualizare către sursele GitHub indică SHA-ul PR-ului; editorul GitHub devine link de consultare a acelei versiuni.
 - Previzualizările au noindex, nofollow și noarchive. Aceste metadate nu sunt control de acces.
 
 ## Limite de securitate
+
+Workflow-ul exclude evenimentele din fork-uri și cele care vizează alte ramuri decât cea implicită înainte de alocarea unui runner. Evenimentele ignorate au un grup de concurență separat, astfel încât nu anulează o publicare autorizată aflată în așteptare. Pentru PR-uri interne, o verificare suplimentară consultă dreptul actual de scriere al persoanei care a declanșat evenimentul (inclusiv la reluarea execuției) și al autorului fiecărei propuneri. Dacă permisiunea nu poate fi confirmată, nu se publică. Un eveniment intern care trece filtrul inițial poate aloca un runner pentru verificarea permisiunilor, chiar dacă ulterior publicarea este refuzată. O propunere al cărei autor și-a pierdut accesul este retrasă la următoarea publicare autorizată.
+
+**Politica GitHub pentru `pull_request_target`:** documentația oficială descrie blocarea implicită în anumite repository-uri publice, cu aplicarea politicii anunțată pentru 2 decembrie 2026 în proiectele afectate. Dacă Actions indică un eveniment blocat de politică, administratorul trebuie să evalueze [regulile GitHub](https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target) și, numai dacă este permis și necesar, să autorizeze explicit acest eveniment printr-o politică aplicabilă proiectului. Nu dezactivați protecțiile pentru checkout sau alte repository-uri. Dacă politica nu permite evenimentul, folosiți Run workflow din ramura implicită pentru actualizarea manuală a previzualizărilor interne; publicarea la push în ramura implicită rămâne disponibilă.
 
 GitHub Pages servește preview-urile de pe aceeași origine cu producția. De aceea, workflow-ul folosește pull_request_target, dar execută exclusiv codul aprobat din ramura implicită. Nu face checkout al ramurii PR și nu execută comenzi din contribuții. Numai cele trei surse Markdown afișate pe site sunt preluate din SHA-ul PR-ului, ca date JSON, și interpretate de rendererul aprobat. HTML, CSS, JS, SVG, imagini și alte fișiere ale PR-ului nu sunt publicate. PR-urile din fork-uri și draft-urile nu primesc preview. Pentru modificări ale interfeței sau ale codului, folosiți testarea locală ori un mediu separat, cu altă origine web.
 
@@ -87,6 +92,8 @@ Fiecare execuție reconstruiește versiunea oficială și toate preview-urile el
 - Adăugați un commit într-un PR; verificați actualizarea aceluiași comentariu și a preview-ului.
 - Închideți un PR; verificați dispariția directorului și păstrarea celuilalt preview.
 - Integrați un PR; verificați publicarea conținutului oficial și retragerea preview-ului.
-- Verificați că un PR cu modificări JS/HTML nu poate publica acele fișiere și că un PR din fork nu primește preview.
+- Verificați că un PR cu modificări JS/HTML nu poate publica acele fișiere.
+- Deschideți un PR din fork; verificați că joburile Pages apar ca Skipped sau că evenimentul este blocat de politică, fără runner, publicare ori comentariu automat. Verificați că o publicare internă în așteptare nu este anulată.
+- Verificați un PR intern al cărui autor nu mai are drept de scriere; la următoarea publicare autorizată acesta nu trebuie să mai aibă preview.
 
 Dacă publicarea eșuează, consultați Actions. Ultima versiune publicată rămâne disponibilă până la o publicare reușită. Pentru revenire la publicarea simplă, dezactivați workflow-ul și selectați Deploy from a branch, ramura implicită / docs.

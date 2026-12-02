@@ -467,10 +467,10 @@ Pornim de la același șablon, dar modificările fiecăruia rămân în proiectu
 - [ ] Găsiți `README.md` și directoarele cu exerciții.
 - [ ] Lucrați în copia proprie, nu în proiectul atelierului.
 
-> [Exercițiul 0: pregătim spațiul de lucru](../../02-exercitii/00-pregatire.md). Publicăm doar date fictive.
+> [Exercițiul 0: pregătim spațiul de lucru](../../02-exercitii/00-pregatire.md). Un proiect public poate fi citit de oricine, dar modificat numai de persoane autorizate.
 
 <!-- notes
-Demonstrați crearea unui proiect din șablon, folosind repository-ul atelierului. Participanții nu trebuie să creeze un fork. Recomandați un repository public numai celor care acceptă vizibilitatea activității și folosesc exemple fictive. Primele exerciții pot fi realizate și într-un repository privat, însă publicarea prin Pages poate să nu fie disponibilă în planul gratuit. Sursa: https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template
+Demonstrați crearea unui proiect din șablon, folosind repository-ul atelierului. Participanții nu trebuie să creeze un fork. Explicați că un cititor poate face o copie în contul său (fork) și propune o modificare, fără drept de scriere în proiectul original. Nu invitați cititori doar pentru a consulta materiale publice. Consultați 05-resurse/acces-si-colaborare.md. Recomandați un repository public numai celor care acceptă vizibilitatea activității și folosesc exemple fictive. Primele exerciții pot fi realizate și într-un repository privat, însă publicarea prin Pages poate să nu fie disponibilă în planul gratuit. Sursa: https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template
 -->
 
 ---
@@ -597,7 +597,7 @@ Propunem o modificare fără să schimbăm fișa originală.
 2. Salvați într-o ramură nouă: `revizuire-seminar`.
 3. Deschideți propunerea (**Pull request**).
 4. Cereți părerea unui coleg.
-5. Dacă sunteți de acord, acceptați modificarea (**Merge**).
+5. Dacă sunteți de acord și aveți dreptul necesar, acceptați modificarea (**Merge**).
 
 ## Verificăm rezultatul
 - [ ] O propunere vizibilă în pull request.
@@ -607,7 +607,7 @@ Propunem o modificare fără să schimbăm fișa originală.
 > [Exercițiul 2: revizuire colegială](../../02-exercitii/02-revizuire-colegiala.md). Dacă timpul este limitat, ne oprim la deschiderea pull request-ului.
 
 <!-- notes
-Demonstrați crearea ramurii și compararea versiunilor înainte de integrare. Participanții pot discuta direct dacă accesul la repository-ul privat nu permite comentarii. În repository-urile publice, discutați numai exemple fictive. Nu cereți să se acorde drepturi de scriere tuturor. Folosiți slide-ul următor pentru criteriile feedbackului. Fișa din acest exercițiu nu este afișată pe site: analizați diferențele în Files changed. Demonstrația preview-urilor are loc în secțiunea GitHub Pages, cu o sursă Markdown publicată.
+Demonstrați crearea ramurii și compararea versiunilor înainte de integrare. Participanții pot discuta direct dacă accesul la repository-ul privat nu permite comentarii. În repository-urile publice, discutați numai exemple fictive. Nu cereți să se acorde drepturi de scriere tuturor. Un cititor poate comenta o propunere publică sau trimite o sugestie dintr-un fork, dar nu poate salva modificări în proiectul original. Pentru proiectele de echipă, explicați protejarea ramurii principale și aprobarea colegială; în proiectele individuale nu impuneți o aprobare imposibil de obținut. Folosiți slide-ul următor pentru criteriile feedbackului. Fișa din acest exercițiu nu este afișată pe site: analizați diferențele în Files changed. Demonstrația preview-urilor are loc în secțiunea GitHub Pages, cu o sursă Markdown publicată.
 -->
 
 ---
@@ -755,12 +755,12 @@ Modificăm un fișier Markdown și îl deschidem ca pagină web.
 ## Verificăm
 - [ ] O modificare salvată.
 - [ ] Putem deschide ghidul pe site.
-- [ ] Nicio informație confidențială.
+- [ ] Numai materiale destinate publicului.
 
 > [Exercițiul 3](../../02-exercitii/03-publicare-site.md) · [Ghid demonstrativ](../seminar/). Publicarea poate dura. Între timp, continuăm activitatea.
 
 <!-- notes
-Acordați prioritate demonstrației. Șablonul include workflow-ul de publicare și preview-uri. Activați GitHub Actions ca sursă Pages o singură dată. În Actions, alegeți GitHub Pages — production and PR previews și Run workflow din ramura implicită. Dacă nu doriți preview-uri, alternativa este Deploy from a branch, main / docs. Disponibilitatea Pages depinde de plan și de vizibilitate. Dacă timpul permite, participanții pot publica propriul proiect. În proiectul propriu, linkul seminarului este adresa Pages urmată de /seminar/. Dacă nu este posibilă publicarea, continuați cu editarea și previzualizarea pe GitHub. Nu publicați proiecte care conțin date confidențiale sau materiale neautorizate. Sursa: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+Acordați prioritate demonstrației. Șablonul include workflow-ul de publicare și preview-uri. Activați GitHub Actions ca sursă Pages o singură dată. În Settings → Environments → github-pages, permiteți publicarea numai din ramura implicită. Verificați drepturile de editare conform ghidului 05-resurse/acces-si-colaborare.md. Propunerile externe nu declanșează sarcinile de publicare. În Actions, alegeți GitHub Pages — production and PR previews și Run workflow din ramura implicită. Dacă nu doriți preview-uri, alternativa este Deploy from a branch, main / docs. Disponibilitatea Pages depinde de plan și de vizibilitate. Dacă timpul permite, participanții pot publica propriul proiect. În proiectul propriu, linkul seminarului este adresa Pages urmată de /seminar/. Dacă nu este posibilă publicarea, continuați cu editarea și previzualizarea pe GitHub. Nu publicați proiecte care conțin date confidențiale sau materiale neautorizate. Sursa: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 -->
 
 ---
@@ -795,7 +795,7 @@ Titluri, liste și exemple în Markdown.
 ## Revizuim
 Propunem o modificare
 
-Un coleg poate citi propunerea și vedea cum arată prezentarea.
+Un coleg poate citi propunerea; pentru modificările interne eligibile există și o pagină de previzualizare.
 
 ## Publicăm
 Acceptăm modificarea
@@ -813,13 +813,13 @@ Arătați întâi previzualizarea temporară (nu modifică repository-ul). Într
 <!-- section: 08 / Previzualizare și revizuire; layout: steps -->
 # Cum verificăm o schimbare înainte de publicare?
 
-Un coleg propune o întrebare nouă pentru seminar. Cum o verificăm înainte să ajungă la studenți?
+Un coleg care are drept de editare propune o întrebare nouă pentru seminar.
 
 ## Propunem
 Salvăm o propunere separat (pull request).
 
 ## Previzualizăm
-GitHub creează un link către varianta propusă.
+Pentru propunerile interne eligibile, GitHub pregătește un link separat.
 
 ## Revizuim
 Cititorii oferă observații, iar autorul revizuiește.
@@ -827,12 +827,12 @@ Cititorii oferă observații, iar autorul revizuiește.
 ## Publicăm
 După acord, acceptăm și publicăm modificarea.
 
-> Studenții văd versiunea oficială până la acceptarea și publicarea schimbării. [Ghid de configurare](../../organizare/pages-preview.md).
+> Cititorii externi pot propune schimbări, dar nu pornesc publicarea automată. [Cine poate modifica materialele?](../../05-resurse/acces-si-colaborare.md).
 
 <!-- notes
 Exemplu de CI/CD aplicat materialelor educaționale: GitHub Actions pregătește automat site-ul oficial din ramura implicită și versiunile de lucru din PR-uri eligibile. Arătați două file de browser: /prezentare/ și /preview/pr-12/prezentare/ (numărul 12 este ilustrativ; folosiți numărul real al PR-ului). Comentariul automat oferă linkurile după publicare. Modificați o propoziție din slide-uri, cereți feedback, salvați un nou commit și verificați actualizarea aceluiași URL. După merge, versiunea oficială se actualizează și preview-ul este retras. Dacă închideți fără merge, propunerea nu intră în versiunea oficială.
 
-Funcția este inclusă în șablon; proprietarul activează GitHub Actions ca sursă Pages o singură dată. Previzualizările sunt publice, chiar dacă nu sunt destinate indexării. Sunt acceptate doar PR-uri non-draft din același repository și cele trei surse Markdown afișate pe site: prezentarea principală, exemplul de seminar și ghidul de seminar. Codul și designul provin din ramura implicită. Pentru alte fișiere folosiți Files changed; pentru modificări HTML/CSS/JS, testare locală. Nu publicați date personale ori materiale confidențiale. Nu confundați preview-ul publicat al PR-ului cu previzualizarea temporară din butonul Sursă. CI/CD este un exemplu de automatizare a fluxului editorial, nu de aprobare pedagogică automată.
+Funcția este inclusă în șablon; proprietarul activează GitHub Actions ca sursă Pages o singură dată. Previzualizările sunt publice, chiar dacă nu sunt destinate indexării. Pentru preview sunt acceptate numai propuneri interne (PR-uri fără statut de draft, către ramura implicită) ale autorilor cu drept de scriere; se verifică și dreptul persoanei care declanșează evenimentul. Propunerile din fork-uri sunt excluse înainte de alocarea unui runner. Se afișează numai cele trei surse Markdown prevăzute: prezentarea principală, exemplul de seminar și ghidul de seminar. Codul și designul provin din ramura implicită. Pentru alte fișiere folosiți Files changed; pentru modificări HTML/CSS/JS, testare locală. Nu publicați date personale ori materiale confidențiale. Nu confundați preview-ul publicat al PR-ului cu previzualizarea temporară din butonul Sursă. CI/CD este un exemplu de automatizare a fluxului editorial, nu de aprobare pedagogică automată. Dacă politica GitHub blochează evenimentul automat, administratorul autorizat poate folosi Run workflow din ramura implicită, conform ghidului de publicare. Nu dezactivați protecțiile pentru a demonstra funcția.
 
 Surse:
 - https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
@@ -1185,7 +1185,7 @@ Lucrați alături de un coleg, fără să partajați parola.
 Urmăriți demonstrația formatorului și discutați feedbackul direct.
 
 ## Pages
-Consultați un site deja publicat și continuați editarea materialelor.
+Consultați un site deja publicat. Dacă previzualizarea nu pornește, verificați propunerea în GitHub.
 
 ## Internet indisponibil
 Deschideți varianta locală a prezentării și comparați fișiere Markdown.

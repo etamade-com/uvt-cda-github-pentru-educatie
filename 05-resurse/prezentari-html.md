@@ -38,7 +38,7 @@ Pentru a adapta materialul nu trebuie să instalați programe sau să scrieți c
 | Sursă → Previzualizează | Numai în browserul dumneavoastră | Rămâne neschimbată; editarea este temporară. |
 | Pull request → preview | Adresă publică `/preview/pr-N/prezentare/` | Rămâne neschimbată până la merge și publicare. |
 
-Propunem o modificare, o vedem pe o pagină separată, discutăm cu un coleg și o corectăm. Numai după ce suntem mulțumiți o acceptăm și o publicăm. GitHub se ocupă de partea tehnică; decizia privind materialul ne aparține. Preview-ul este disponibil pentru cele trei surse Markdown afișate de site, în PR-uri non-draft din același repository. Modificările de cod sau design nu sunt afișate în preview. [Activare și detalii](../organizare/pages-preview.md).
+Propunem o modificare, o vedem pe o pagină separată, discutăm cu un coleg și o corectăm. Numai după ce suntem mulțumiți o acceptăm și o publicăm. GitHub se ocupă de partea tehnică; decizia privind materialul ne aparține. Previzualizarea publicată este disponibilă pentru cele trei materiale Markdown afișate pe site, dacă propunerea vine dintr-o ramură a proiectului și este deschisă de un autor cu drept de scriere. Propunerile din fork-uri externe se discută în GitHub, fără publicare automată. [Drepturi de acces](../05-resurse/acces-si-colaborare.md). Modificările de cod sau design nu sunt afișate în preview. [Activare și detalii](../organizare/pages-preview.md).
 
 ### Limite și consum
 

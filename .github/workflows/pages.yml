@@ -11,18 +11,32 @@ permissions: {}
 # Every run rebuilds the entire site from the current default branch and open PRs.
 # Pending runs may be coalesced without losing any preview.
 concurrency:
-  group: pages-aggregate
+  # Ignored events must not cancel pending authorized publications.
+  group: >-
+    ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+    (github.event_name != 'pull_request_target' ||
+      (github.event.pull_request.head.repo.id == github.event.repository.id &&
+       github.event.pull_request.base.ref == github.event.repository.default_branch &&
+       contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.pull_request.author_association))) &&
+      'pages-aggregate' || format('pages-ignored-{0}', github.run_id) }}
   cancel-in-progress: false
 
 jobs:
   build:
-    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    # Evaluate before assigning a runner; a fork never reaches checkout.
+    if: >-
+      ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+      (github.event_name != 'pull_request_target' ||
+        (github.event.pull_request.head.repo.id == github.event.repository.id &&
+         github.event.pull_request.base.ref == github.event.repository.default_branch &&
+         contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.pull_request.author_association))) }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: read
       pull-requests: read
     outputs:
+      authorized: ${{ steps.authorize.outputs.authorized }}
       manifest: ${{ steps.build.outputs.manifest }}
     steps:
       - name: Checkout trusted default branch only
@@ -30,7 +44,14 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
           persist-credentials: false
+      - name: Verify effective write permission
+        id: authorize
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: python3 tools/pages_preview.py authorize
       - name: Assemble production and Markdown previews
+        if: steps.authorize.outputs.authorized == 'true'
         id: build
         env:
           GH_TOKEN: ${{ github.token }}
@@ -38,6 +59,7 @@ jobs:
         run: |
           python3 tools/pages_preview.py build --output "$RUNNER_TEMP/pages-site"
       - name: Upload aggregate site
+        if: steps.authorize.outputs.authorized == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ runner.temp }}/pages-site
@@ -45,6 +67,7 @@ jobs:
 
   deploy:
     needs: build
+    if: needs.build.outputs.authorized == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -62,6 +85,7 @@ jobs:
 
   notify:
     needs: [build, deploy]
+    if: needs.build.outputs.authorized == 'true' && needs.deploy.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

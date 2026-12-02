@@ -32,13 +32,14 @@ Bine ați venit! Nu trebuie să știți să programați. Pornim de la o fișă d
 
 În propria copie, folosiți adresa GitHub Pages afișată în Settings → Pages, dacă ați activat publicarea.
 
-**Revizuire înainte de publicare:** putem vedea cum ar arăta o modificare a prezentării sau a ghidului, fără să schimbăm materialul pe care îl folosesc studenții. GitHub pregătește automat un link pentru fiecare propunere eligibilă, după activarea funcției de publicare. [Configurare și flux de lucru](organizare/pages-preview.md).
+**Revizuire înainte de publicare:** putem vedea cum ar arăta o modificare a prezentării sau a ghidului, fără să schimbăm materialul pe care îl folosesc studenții. După activare, GitHub poate pregăti automat un link pentru propunerile interne ale autorilor cu drept de editare. Cititorii externi pot trimite sugestii, dar nu pot modifica direct proiectul și nu declanșează publicarea automată. [Configurare și flux de lucru](organizare/pages-preview.md).
 
 ## După atelier
 
 - [Proiecte de aprofundare](04-proiecte-acasa/README.md) — alegeți un proiect potrivit disciplinei dumneavoastră.
 - [GitHub Skills: exerciții oficiale](05-resurse/github-skills.md).
 - [GitHub Education și Copilot](05-resurse/github-education.md).
+- [Cine poate modifica materialele?](05-resurse/acces-si-colaborare.md) — colaborare și publicare în siguranță.
 - [Repere pedagogice și bibliografie](05-resurse/bibliografie.md).
 
 ## Reutilizarea materialelor și protecția datelor
