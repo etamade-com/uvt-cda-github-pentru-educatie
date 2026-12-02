@@ -1,5 +1,11 @@
 # Previzualizări pentru pull request-uri
 
+## Pe scurt, pentru cadrele didactice
+
+Imaginați-vă că un coleg căruia i-ați acordat drept de editare propune o schimbare la suportul de seminar. Înainte de a o distribui studenților, puteți deschide un link separat pentru a vedea cum arată materialul. Discutați propunerea și acceptați-o numai după verificare. Cititorii din exterior pot trimite sugestii din propriile copii (fork-uri), dar nu pot modifica proiectul nostru și nu declanșează publicarea automată. [Cine poate modifica materialele?](../05-resurse/acces-si-colaborare.md)
+
+Funcția este pregătită în șablon. Nu trebuie să programați. Pentru proiectele publice, publicarea cu instrumentele standard GitHub este gratuită. Detaliile tehnice și estimările pentru conturile plătite sunt pentru aprofundare.
+
 ## Activare (o singură dată)
 
 1. Creați un repository din șablon folosind **Use this template** sau integrați workflow-ul într-un proiect existent.
@@ -32,6 +38,8 @@ Preview-urile sunt publice. Nu introduceți date personale ori materiale confide
 Workflow-ul este inclus în șablon și funcționează în orice repository creat din acesta. Proprietarul, numele repository-ului și ramura implicită sunt determinate automat din contextul GitHub Actions. Nu este necesară modificarea codului sau configurarea unui PAT. GitHub nu copiază setările Pages odată cu șablonul; fiecare proprietar trebuie să activeze GitHub Actions ca sursă Pages o singură dată. Disponibilitatea Pages depinde de plan și de vizibilitatea repository-ului.
 
 ## Limite, durată și costuri
+
+*Pentru aprofundare și administrarea proiectului; nu este necesar să parcurgeți această secțiune în timpul atelierului.*
 
 Referință: documentația oficială GitHub consultată la 2 decembrie 2026. Condițiile comerciale și limitele pot fi actualizate.
 

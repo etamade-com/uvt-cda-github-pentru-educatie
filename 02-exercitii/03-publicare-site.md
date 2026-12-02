@@ -2,13 +2,13 @@
 
 **20 de minute | opțional | demonstrație sau lucru individual**
 
-Veți publica un ghid demonstrativ pentru studenți, fără funcții de catalog sau de administrare a activității din Moodle. Fișierul este deja pregătit în format Markdown. Nu este nevoie să scrieți cod HTML ori să instalați programe suplimentare.
+Vom transforma un ghid de seminar într-o pagină pe care studenții o pot deschide printr-un link. Nu trebuie să programați sau să instalați nimic. Modelul este deja pregătit.
 
 ## Pasul 1 — Personalizăm pagina
 
 Deschideți [docs/seminar/ghid.md](../docs/seminar/ghid.md) în proiectul propriu, apoi selectați pictograma de editare. Modificați titlul și adăugați o cerință pentru un seminar pe care îl predați.
 
-Salvați direct în `main`, cu mesajul `Adaptez ghidul seminarului`. Pagina HTML `docs/seminar/index.html` afișează automat conținutul fișierului Markdown printr-un script local, fără să modificați codul.
+Salvați modificarea în `main`, cu mesajul `Adaptez ghidul seminarului`, dacă regulile proiectului permit. Dacă ramura principală este protejată, creați o ramură de lucru și acceptați propunerea conform regulilor proiectului. Pagina HTML `docs/seminar/index.html` afișează automat conținutul fișierului Markdown printr-un script local, fără să modificați codul.
 
 ## Pasul 2 — Activăm GitHub Pages
 
@@ -20,19 +20,19 @@ Folosiți un repository public cu date fictive (în planul gratuit, publicarea d
 4. Așteptați publicarea. Dacă procesul durează, continuați celelalte activități. În fila **Actions** puteți urmări stadiul publicării. Adresa site-ului apare în **Settings → Pages**.
 5. Deschideți adresa afișată. De regulă, va fi `https://UTILIZATOR.github.io/NUME-REPOSITORY/` (exemplu de structură, nu link funcțional). Din pagina principală, alegeți **Seminar demonstrativ** sau adăugați `/seminar/` la adresă.
 
-**Înainte de publicare:** verificați cine are drept de scriere în proiect și limitați mediul `github-pages` la ramura implicită. Numai propunerile interne, trimise și actualizate de persoane autorizate, pot porni publicarea automată. Cititorii externi pot trimite sugestii din propriile copii, dar nu pot porni aceste sarcini. [Ghid de acces și colaborare](../05-resurse/acces-si-colaborare.md).
+**Înainte de publicare:** verificați cui i-ați acordat drept de editare. În setările `github-pages`, permiteți publicarea numai din ramura principală. Numai propunerile interne, trimise și actualizate de persoane autorizate, pot porni publicarea automată. Cititorii externi pot trimite sugestii din propriile copii, dar nu pot porni aceste publicarea. [Ghid de acces și colaborare](../05-resurse/acces-si-colaborare.md).
 
 ## Pasul 3 — Propunem o modificare fără a schimba site-ul oficial
 
 1. Editați din nou `docs/seminar/ghid.md`, dar salvați modificarea într-o ramură nouă, de exemplu `revizuire-ghid`.
-2. Deschideți un pull request către ramura implicită a aceluiași repository, fără statut de draft.
-3. După publicarea reușită, consultați linkul din comentariul automat: `/preview/pr-N/seminar/`, unde N este numărul PR-ului. Comparați cu `/seminar/`, versiunea oficială.
+2. Deschideți un pull request către ramura principală a proiectului propriu. Alegeți **Create pull request**, nu **Create draft pull request**.
+3. Dacă publicarea este activată și propunerea este eligibilă, deschideți linkul din comentariul automat: `/preview/pr-N/seminar/`, unde N este numărul PR-ului. Comparați cu `/seminar/`, versiunea oficială.
 4. Discutați propunerea, salvați eventualele corecturi în aceeași ramură și verificați actualizarea preview-ului.
 5. Integrați propunerea după ce ați verificat rezultatul. Versiunea oficială se actualizează, iar preview-ul este retras. Dacă închideți PR-ul fără merge, versiunea oficială nu preia propunerea.
 
 **Alternativă fără preview-uri:** dacă nu doriți automatizarea, dezactivați workflow-ul Pages și selectați **Deploy from a branch**, ramura implicită / `/docs`. Puteți continua revizuirea în **Files changed** și publica după merge.
 
-**Consum și durată:** publicarea prin workflow personalizat nu intră sub limita flexibilă de 10 build-uri/oră, dar deployment-ul Pages are timeout de 10 minute. Runner-ele standard sunt gratuite în repository-uri publice. Grupați corecturile și consultați [limitele și exemplele de calcul](../organizare/pages-preview.md#limite-durată-și-costuri).
+**Cât durează?** Publicarea poate necesita câteva minute. În proiectele publice, instrumentele standard de publicare sunt gratuite. Este bine să adunați mai multe corecturi înainte de a le publica. Pentru detalii, consultați [limitele și exemplele de calcul](../organizare/pages-preview.md#limite-durată-și-costuri).
 
 ## Verificați dacă ați reușit
 
