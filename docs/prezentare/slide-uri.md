@@ -1,5 +1,5 @@
 <!-- section: CDA 2026 · UVT; layout: cover -->
-# Introducere în utilizarea GitHub pentru educație
+# Introducere în utilizarea Gitlab pentru educație
 
 Cum elaborăm, revizuim și distribuim materialele didactice?
 
