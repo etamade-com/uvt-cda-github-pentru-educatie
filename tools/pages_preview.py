@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """Aggregate GitHub Pages production and safe Markdown-only PR previews.
 
-Only main is checked out/executed. PR files are data, fetched through GitHub's
+Only the trusted default branch is checked out/executed. PR files are data, fetched through GitHub's
 contents API at an immutable SHA. Never publish PR HTML, JS, CSS or SVG.
 """
 import argparse
 import base64
+import html
 import json
 import os
 from pathlib import Path
 import re
 import shutil
+import urllib.parse
 import urllib.error
 import urllib.request
 
@@ -24,12 +26,21 @@ PREVIEW_FILES = (
 MARKER = "<!-- cda-pages-preview -->"
 MAX_BYTES = 500_000
 SHA = re.compile(r"[a-f0-9]{40}")
-REPO = "etamade-com/uvt-cda-github-pentru-educatie"
+REPO = os.environ.get("GITHUB_REPOSITORY", "")
+DEFAULT_BRANCH = os.environ.get("DEFAULT_BRANCH", "main")
+API_URL = os.environ.get("GITHUB_API_URL", "https://api.github.com")
+SERVER_URL = os.environ.get("GITHUB_SERVER_URL", "https://github.com")
+
+
+def repository_context():
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", REPO):
+        raise ValueError("GITHUB_REPOSITORY must identify owner/repository")
+    return urllib.parse.quote(DEFAULT_BRANCH, safe="")
 
 
 def api(path, method="GET", payload=None):
     request = urllib.request.Request(
-        "https://api.github.com" + path,
+        API_URL + path,
         data=None if payload is None else json.dumps(payload).encode(),
         headers={
             "Authorization": "Bearer " + os.environ["GH_TOKEN"],
@@ -55,12 +66,12 @@ def pages(path):
 
 
 def open_prs():
-    return list(pages(f"/repos/{REPO}/pulls?state=open&base=main"))
+    return list(pages(f"/repos/{REPO}/pulls?state=open&base={repository_context()}"))
 
 
 def eligible(pr):
     return (
-        (pr.get("head", {}).get("repo") or {}).get("full_name") == REPO
+        (pr.get("head", {}).get("repo") or {}).get("full_name", "").lower() == REPO.lower()
         and not pr.get("draft")
         and bool(SHA.fullmatch(pr["head"]["sha"]))
     )
@@ -88,25 +99,33 @@ def copy_production(destination):
         raise ValueError("docs/preview is reserved for generated PR previews")
 
 
-def annotate_preview(destination, number, sha):
+def annotate_site(destination, number=None, sha=None):
     for path in destination.rglob("*.html"):
         source = path.read_text(encoding="utf-8")
         metadata = (
-            '<meta name="robots" content="noindex, nofollow, noarchive">'
-            f'<meta name="cda-preview-ref" content="{sha}">'
-            f'<meta name="cda-preview-number" content="{number}">'
+            f'<meta name="cda-repository" content="{html.escape(SERVER_URL + "/" + REPO, quote=True)}">'
+            f'<meta name="cda-default-branch" content="{html.escape(DEFAULT_BRANCH, quote=True)}">'
         )
+        if number is not None:
+            metadata += (
+                '<meta name="robots" content="noindex, nofollow, noarchive">'
+                f'<meta name="cda-preview-ref" content="{sha}">'
+                f'<meta name="cda-preview-number" content="{number}">'
+            )
         source, count = re.subn(r"</head>", metadata + "</head>", source, count=1, flags=re.I)
         if count != 1:
             raise ValueError(f"Missing head: {path}")
-        source = re.sub(r"<title>", f"<title>[Preview PR #{number}] ", source, count=1, flags=re.I)
+        if number is not None:
+            source = re.sub(r"<title>", f"<title>[Preview PR #{number}] ", source, count=1, flags=re.I)
         path.write_text(source, encoding="utf-8")
 
 
 def build(output):
     if output.exists():
         raise ValueError("Output must not exist")
+    repository_context()
     copy_production(output)
+    annotate_site(output)
     manifest = []
     preview_root = output / "preview"
     preview_root.mkdir()
@@ -119,7 +138,7 @@ def build(output):
             continue
         target = preview_root / f"pr-{number}"
         try:
-            # Copy only trusted main assets; proposed Markdown is JSON-encoded
+            # Copy only trusted default-branch assets; proposed Markdown is JSON-encoded
             # and consumed as text by the existing safe DOM renderer.
             shutil.copytree(ROOT / "docs", target)
             for path in PREVIEW_FILES:
@@ -129,7 +148,7 @@ def build(output):
                 destination.with_suffix(".json").write_text(
                     json.dumps(text, ensure_ascii=True), encoding="utf-8"
                 )
-            annotate_preview(target, number, sha)
+            annotate_site(target, number, sha)
             entry["status"] = "published"
         except (ValueError, OSError, urllib.error.HTTPError) as error:
             shutil.rmtree(target, ignore_errors=True)
@@ -172,19 +191,19 @@ def notify():
                 f"- [Prezentarea demonstrativă]({url}prezentare/seminar-exemplu.html)\n"
                 f"- [Ghidul de seminar]({url}seminar/)\n\n"
                 f"Versiune PR: \`{entry['sha'][:12]}\`. "
-                "Sunt previzualizate textele Markdown, cu interfața aprobată din main. "
+                "Sunt previzualizate textele Markdown, cu interfața aprobată din ramura implicită. "
                 "Pagina este publică și va fi eliminată la închiderea PR-ului."
             )
         else:
             body = (
                 f"{MARKER}\n### Previzualizare indisponibilă\n\n"
                 "Previzualizarea este disponibilă pentru PR-uri fără statut de draft, "
-                "din ramurile repository-ului original, cu surse Markdown valide. "
+                "din ramurile aceluiași repository, cu surse Markdown valide. "
                 "Verificați jurnalul workflow-ului dacă PR-ul îndeplinește condițiile."
             )
         upsert_comment(number, body)
     # Reconcile old comments too, including closed events coalesced by concurrency.
-    for pr in pages(f"/repos/{REPO}/pulls?state=closed&base=main"):
+    for pr in pages(f"/repos/{REPO}/pulls?state=closed&base={repository_context()}"):
         upsert_comment(
             pr["number"],
             MARKER + "\n### Previzualizare retrasă\n\nPR-ul a fost închis. "

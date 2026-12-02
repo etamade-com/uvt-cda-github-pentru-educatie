@@ -5,17 +5,20 @@
   const fallbackRepository = 'https://github.com/etamade-com/uvt-cda-github-pentru-educatie';
   const match = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
   const parts = location.pathname.split('/').filter(Boolean);
-  const repo = match && parts.length && !['prezentare','seminar','assets','index.html'].includes(parts[0])
+  const detectedRepo = match && parts.length && !['prezentare','seminar','assets','index.html'].includes(parts[0])
     ? `https://github.com/${match[1]}/${encodeURIComponent(parts[0])}` : fallbackRepository;
+  const configuredRepo = document.querySelector('meta[name="cda-repository"]')?.content;
+  const repo = /^https:\/\/[^/]+\/[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(configuredRepo || '') ? configuredRepo : detectedRepo;
+  const defaultBranch = document.querySelector('meta[name="cda-default-branch"]')?.content || 'main';
   const fallbackSite = fallbackRepository.replace('https://github.com/', 'https://').replace(/^(https:\/\/[^/]+)\//, '$1.github.io/');
   // The trusted Pages builder inserts these metadata only in PR previews.
   const previewRef = document.querySelector('meta[name="cda-preview-ref"]')?.content;
   const previewNumber = document.querySelector('meta[name="cda-preview-number"]')?.content;
   const preview = /^[a-f0-9]{40}$/.test(previewRef || '') && /^[1-9][0-9]*$/.test(previewNumber || '');
-  const sourceRef = preview ? previewRef : 'main';
+  const sourceRef = preview ? previewRef : encodeURIComponent(defaultBranch);
   function repoUrl(path) {
     // Previews point to an immutable PR revision, never to the production source.
-    if (preview) path = path.replace(/^\/(blob|tree|edit)\/main(?=\/|$)/, (_, kind) => '/' + (kind === 'edit' ? 'blob' : kind) + '/' + sourceRef);
+    path = path.replace(/^\/(blob|tree|edit)\/main(?=\/|$)/, (_, kind) => '/' + (preview && kind === 'edit' ? 'blob' : kind) + '/' + sourceRef);
     return repo + path;
   }
   const offline = location.protocol === 'file:' || Boolean(window.CDA_OFFLINE);

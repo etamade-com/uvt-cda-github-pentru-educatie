@@ -19,11 +19,11 @@ Site-ul folosește HTML, CSS, JavaScript și Markdown. Nu este nevoie să instal
 
 ## Publicare
 
-Repository-ul original este public și poate fi utilizat drept șablon. În repository-ul original, selectați **Settings → Pages → Build and deployment → Source → GitHub Actions**. Workflow-ul publică directorul `docs/` din `main` și previzualizările PR-urilor într-un singur deployment. Consultați [configurarea preview-urilor](pages-preview.md). Pentru copiile participanților rămâne disponibilă publicarea simplă **Deploy from a branch**, din `main` / `docs`. Păstrați `docs/.nojekyll`.
+Repository-ul original este public și poate fi utilizat drept șablon. În orice repository creat din șablon, selectați **Settings → Pages → Build and deployment → Source → GitHub Actions**. Workflow-ul publică directorul `docs/` din ramura implicită și previzualizările PR-urilor într-un singur deployment. Consultați [configurarea preview-urilor](pages-preview.md). Alternativ, dacă nu doriți preview-uri, puteți utiliza publicarea simplă **Deploy from a branch**, din ramura implicită / `docs`. Păstrați `docs/.nojekyll`.
 
 Pentru actualizări, editați sursa Markdown în ramura de lucru, verificați rezultatul, apoi deschideți un pull request către `main`. După merge, verificați publicarea din fila Actions și deschideți site-ul.
 
-Dacă publicați o copie pe alt cont, actualizați linkurile explicite din README și, dacă utilizați un domeniu personalizat, valoarea `fallbackRepository` din `docs/assets/site.js`. La adresele standard GitHub Pages, site-ul deduce repository-ul din adresă.
+Workflow-ul identifică automat repository-ul și ramura implicită, inclusiv pentru site-uri cu domeniu personalizat. Linkurile explicite din README pot fi adaptate pentru copia dumneavoastră. Pentru publicare fără workflow sau afișare locală, rămâne disponibil mecanismul de identificare din adresa GitHub Pages și valoarea fallbackRepository.
 
 ## Testare locală
 

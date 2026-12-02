@@ -2,15 +2,13 @@ name: GitHub Pages — production and PR previews
 
 on:
   push:
-    branches: [main]
   pull_request_target:
-    branches: [main]
     types: [opened, synchronize, reopened, closed, ready_for_review, converted_to_draft]
   workflow_dispatch:
 
 permissions: {}
 
-# Every run rebuilds the entire site from current main and current open PRs.
+# Every run rebuilds the entire site from the current default branch and open PRs.
 # Pending runs may be coalesced without losing any preview.
 concurrency:
   group: pages-aggregate
@@ -18,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    if: github.repository == 'etamade-com/uvt-cda-github-pentru-educatie' && github.ref == 'refs/heads/main'
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -27,15 +25,16 @@ jobs:
     outputs:
       manifest: ${{ steps.build.outputs.manifest }}
     steps:
-      - name: Checkout trusted main only
+      - name: Checkout trusted default branch only
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.event.repository.default_branch }}
           persist-credentials: false
       - name: Assemble production and Markdown previews
         id: build
         env:
           GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           python3 tools/pages_preview.py build --output "$RUNNER_TEMP/pages-site"
       - name: Upload aggregate site
@@ -73,11 +72,12 @@ jobs:
       - name: Checkout trusted notification script
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.sha }}
+          ref: ${{ github.event.repository.default_branch }}
           persist-credentials: false
       - name: Update one comment per pull request
         env:
           GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           PREVIEW_MANIFEST: ${{ needs.build.outputs.manifest }}
           PAGES_URL: ${{ needs.deploy.outputs.page_url }}
         run: python3 tools/pages_preview.py notify
