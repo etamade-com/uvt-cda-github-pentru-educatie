@@ -13,3 +13,5 @@ Unul dintre participanți creează un repository comun, pornind de la [fișa de 
 **Extensie opțională:** pentru a verifica și rezultatul vizual pe web, aplicați același proces ghidului `docs/seminar/ghid.md` și consultați [fluxul PR preview](../organizare/pages-preview.md). Fișa de observare din acest proiect se revizuiește în GitHub, nu este afișată automat pe site.
 
 [Toate proiectele](README.md)
+
+**Pentru aprofundare:** dacă două propuneri modifică aceeași cerință, urmați [exercițiul de rezolvare a conflictelor](../02-exercitii/02b-rezolvare-conflicte.md).

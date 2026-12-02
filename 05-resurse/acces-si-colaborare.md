@@ -49,6 +49,10 @@ Lucrați într-un proiect demonstrativ, cu un coleg, fără să modificați perm
 
 Nu faceți acest test cu materiale reale ale studenților. Dacă timpul este scurt, discutați situația fără să creați fork-uri sau să invitați utilizatori.
 
+## Când două propuneri se suprapun
+
+Un conflict se rezolvă în ramura PR-ului de către o persoană cu drept de editare asupra acelei ramuri. Pentru un fork, autorul poate rezolva conflictul în propria copie; nu îi acordăm acces la original doar pentru acest lucru. [Exercițiu în browser](../02-exercitii/02b-rezolvare-conflicte.md).
+
 ## Documentație oficială
 
 - [Rolurile unui repository dintr-o organizație](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/repository-roles-for-an-organization)

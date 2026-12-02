@@ -18,12 +18,13 @@
 | 11:00–11:20 | Exercițiul 1 | Markdown, commit și istoric |
 | 11:20–11:45 | Exercițiul 2 | Branch, PR, feedback, merge |
 | 11:45–11:50 | Pauză | Pauză și sprijin individual |
-| 11:50–12:05 | Bonus PDF–Markdown–AI | Conversie și verificare; opțional |
-| 12:05–12:25 | GitHub Pages + prezentarea HTML | Demonstrație: ghidul, sursa slide-urilor și preview-ul PR |
+| 11:50–12:00 | Bonus PDF–Markdown–AI | Conversie și verificare; opțional |
+| 12:00–12:10 | Exercițiul 2b | Două PR-uri și rezolvarea unui conflict în browser |
+| 12:10–12:25 | GitHub Pages + prezentarea HTML | Demonstrație: ghidul, sursa slide-urilor și preview-ul PR |
 | 12:25–12:35 | Rezervă / miniproiect cu AI / întrebări | Recuperăm pașii rămași |
 | 12:35–12:45 | Proiecte pentru acasă și concluzii | Transfer în activitatea didactică |
 
-**Notă:** prezentarea HTML are 44 de slide-uri și urmărește această agendă. Slide-urile 29–32 prezintă construirea, versionarea, revizuirea prin preview și limitele de publicare. Dacă timpul este limitat, folosiți butonul **Cuprins** pentru a omite exemplele opționale. Anexele 43–44 sunt pentru aprofundare.
+**Notă:** prezentarea HTML are 47 de slide-uri și urmărește această agendă. Slide-urile 32–35 prezintă construirea, versionarea, revizuirea prin preview și limitele de publicare. Dacă timpul este limitat, folosiți butonul **Cuprins** pentru a omite exemplele opționale. Anexele 46–47 sunt pentru aprofundare.
 
 ## Organizarea activităților pentru cel puțin 12 participanți
 
@@ -33,16 +34,21 @@ Lucrați în minimum șase perechi. Fiecare își păstrează contul propriu; co
 
 - La 11:20, dacă încă se creează conturi: treceți la o demonstrație a PR-ului în proiectul formatorului; participanții continuă ulterior.
 - La 11:45: prioritizați înțelegerea commit-ului și a PR-ului. Nu este obligatoriu ca fiecare participant să fi integrat deja modificarea.
-- La 12:05: arătați un site deja publicat dacă Pages întârzie. Nu întrerupeți activitatea întregului grup pentru fiecare publicare.
+- La 12:00: dacă timpul este limitat, demonstrați conflictul cu două PR-uri pregătite din timp. Nu așteptați fiecare participant.
+- La 12:10: arătați un site deja publicat dacă Pages întârzie. Nu întrerupeți activitatea întregului grup pentru fiecare publicare.
 - La 12:35: treceți obligatoriu la proiecte, recapitulare și întrebări.
 
 Dacă nu funcționează internetul, deschideți fișa Markdown într-un editor local, comparați oral două variante și folosiți exportul HTML offline sau serverul local indicat în [documentația tehnică](intretinere.md). Regenerați exportul după schimbările sursei prin `python3 tools/export-offline.py`. Dacă nu este disponibil un instrument AI, discutați exemplul fără a-l utiliza.
 
+## Demonstrația unui conflict (12:00–12:10)
+
+Pregătiți în copia demonstrativă cele două PR-uri din [exercițiul 2b](../02-exercitii/02b-rezolvare-conflicte.md), fără să le integrați. La slide-urile 27–29, explicați situația, acceptați prima propunere, apoi rezolvați conflictul în a doua. Dacă este necesar, participanții repetă exercițiul acasă. Păstrați regulile de acces și aprobare. Verificați înainte de atelier dacă editorul Resolve conflicts este disponibil.
+
 ## Demonstrația prezentării HTML (în intervalul Pages)
 
 1. Porniți prezentarea din browser. Folosiți **F** pentru ecran complet, **N** pentru note și **O** pentru cuprins. Notele apar într-un dialog; opțiunea **Deschide notele într-o fereastră separată** permite mutarea lor pe al doilea monitor. Fereastra se sincronizează cu slide-ul curent. Dacă browserul blochează ferestrele pop-up, utilizați dialogul.
-2. La slide-ul 29, apăsați **Sursă**; modificați temporar o propoziție, apoi **Previzualizează**. Arătați că nu s-a modificat repository-ul.
-3. Alocați aproximativ 5 minute pentru prezentarea site-ului și configurarea Pages, 5 minute pentru editorul local și sursa Markdown, 8 minute pentru verificarea unei propuneri înainte de publicare, inclusiv o explicație scurtă despre durată și costuri, și 2 minute pentru întrebări. La slide-ul 31, explicați că un cititor poate propune o schimbare fără să primească drept de editare. Deschideți PR-ul intern pregătit din timp, analizați Files changed și comparați preview-ul cu versiunea oficială. Adăugați un commit sau demonstrați unul deja publicat. După merge, arătați versiunea oficială actualizată și retragerea preview-ului, dacă publicarea s-a finalizat. Nu întrerupeți atelierul pentru a aștepta finalizarea unui deployment.
+2. La slide-ul 32, apăsați **Sursă**; modificați temporar o propoziție, apoi **Previzualizează**. Arătați că nu s-a modificat repository-ul.
+3. Alocați aproximativ 4 minute pentru site și configurarea Pages, 3 minute pentru editorul local și sursa Markdown, 6 minute pentru verificarea unei propuneri înainte de publicare (inclusiv durată și costuri), și 2 minute pentru întrebări. La slide-ul 34, explicați că un cititor poate propune o schimbare fără să primească drept de editare. Deschideți PR-ul intern pregătit din timp, analizați Files changed și comparați preview-ul cu versiunea oficială. Adăugați un commit sau demonstrați unul deja publicat. După merge, arătați versiunea oficială actualizată și retragerea preview-ului, dacă publicarea s-a finalizat. Nu întrerupeți atelierul pentru a aștepta finalizarea unui deployment.
 4. Dacă timpul nu permite, lăsați [proiectul P5](../04-proiecte-acasa/p5-prezentare-html.md) pentru acasă.
 
 ## Întreținerea repository-ului

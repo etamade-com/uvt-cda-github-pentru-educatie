@@ -15,8 +15,9 @@ Bine ați venit! Nu trebuie să știți să programați. Pornim de la o fișă d
 | [0. Pregătim spațiul de lucru](02-exercitii/00-pregatire.md) | Creăm o copie a proiectului în contul propriu. | 15 min |
 | [1. Modificăm o fișă didactică](02-exercitii/01-prima-modificare.md) | Markdown, primul commit și istoricul. | 20 min |
 | [2. Revizuim un material împreună](02-exercitii/02-revizuire-colegiala.md) | Propunem, discutăm și integrăm o modificare. | 25 min |
-| [Bonus: PDF → Markdown → AI](05-resurse/pdf-markdown-ai.md) | Convertim documentul o singură dată, apoi reutilizăm textul. | 15 min |
-| [3. Publicăm o pagină web](02-exercitii/03-publicare-site.md) | Publicăm ghidul și vedem cum verificăm o schimbare înainte de a o accepta. | 20 min, dacă timpul permite |
+| [2b. Rezolvăm un conflict](02-exercitii/02b-rezolvare-conflicte.md) | Două propuneri pentru aceeași cerință; alegem versiunea finală. | 10 min |
+| [Bonus: PDF → Markdown → AI](05-resurse/pdf-markdown-ai.md) | Convertim documentul o singură dată, apoi reutilizăm textul. | 10 min |
+| [3. Publicăm o pagină web](02-exercitii/03-publicare-site.md) | Publicăm ghidul și vedem cum verificăm o schimbare înainte de a o accepta. | 15 min, dacă timpul permite |
 | [Demonstrație: prezentări HTML versionate](05-resurse/prezentari-html.md) | Vedem cum este construită prezentarea atelierului. | În cadrul demonstrației Pages |
 
 **Prioritatea este să parcurgem pașii 0–2.** Restul poate fi continuat acasă. Pentru exerciții nu este nevoie de aprobarea cererii GitHub Education și nici de acces la Copilot.
