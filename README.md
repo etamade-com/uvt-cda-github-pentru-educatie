@@ -16,7 +16,7 @@ Bine ați venit! Nu trebuie să știți să programați. Pornim de la o fișă d
 | [1. Modificăm o fișă didactică](02-exercitii/01-prima-modificare.md) | Markdown, primul commit și istoricul. | 20 min |
 | [2. Revizuim un material împreună](02-exercitii/02-revizuire-colegiala.md) | Propunem, discutăm și integrăm o modificare. | 25 min |
 | [Bonus: PDF → Markdown → AI](05-resurse/pdf-markdown-ai.md) | Convertim documentul o singură dată, apoi reutilizăm textul. | 15 min |
-| [3. Publicăm o pagină web](02-exercitii/03-publicare-site.md) | Transformăm un material Markdown într-un site. | 20 min, dacă timpul permite |
+| [3. Publicăm o pagină web](02-exercitii/03-publicare-site.md) | Publicăm ghidul și demonstrăm preview-ul unui PR. | 20 min, dacă timpul permite |
 | [Demonstrație: prezentări HTML versionate](05-resurse/prezentari-html.md) | Vedem cum este construită prezentarea atelierului. | În cadrul demonstrației Pages |
 
 **Prioritatea este să parcurgem pașii 0–2.** Restul poate fi continuat acasă. Pentru exerciții nu este nevoie de aprobarea cererii GitHub Education și nici de acces la Copilot.
@@ -31,6 +31,8 @@ Bine ați venit! Nu trebuie să știți să programați. Pornim de la o fișă d
 - [Markdown pe scurt](05-resurse/markdown-pe-scurt.md) — ghid de referință.
 
 În propria copie, folosiți adresa GitHub Pages afișată în Settings → Pages, dacă ați activat publicarea.
+
+**Revizuire înainte de publicare:** șablonul include un workflow GitHub Actions pentru preview-uri ale pull request-urilor. După activarea Pages, modificările celor trei surse Markdown ale site-ului pot fi consultate la `/preview/pr-N/`, fără a schimba versiunea oficială. [Configurare și flux de lucru](organizare/pages-preview.md).
 
 ## După atelier
 

@@ -118,7 +118,7 @@ Două ore și jumătate. Un singur proiect de lucru, pe care îl dezvoltăm pas 
 | 11:20–11:45 | Propunere de revizuire, PR și feedback |
 | 11:45–11:50 | Pauză |
 | 11:50–12:05 | Bonus: PDF → Markdown → AI |
-| 12:05–12:25 | GitHub Pages și prezentări HTML (demonstrație) |
+| 12:05–12:25 | GitHub Pages, prezentări HTML și preview-uri |
 | 12:25–12:35 | Rezervă / mini-proiect cu AI |
 | 12:35–12:45 | Proiecte pentru acasă, concluzii |
 
@@ -597,7 +597,7 @@ Testăm o îmbunătățire într-o ramură de lucru, apoi o discutăm.
 2. Modificați o sarcină în fișa de seminar.
 3. Salvați un commit în ramura nouă.
 4. Deschideți **Compare & pull request**.
-5. Explicați propunerea; integrați-o prin **Merge** după discuție.
+5. Discutați propunerea, apoi integrați-o prin **Merge**.
 
 ## Verificăm rezultatul
 - [ ] O propunere vizibilă în pull request.
@@ -607,7 +607,7 @@ Testăm o îmbunătățire într-o ramură de lucru, apoi o discutăm.
 > [Exercițiul 2: revizuire colegială](../../02-exercitii/02-revizuire-colegiala.md). Dacă timpul este limitat, ne oprim la deschiderea pull request-ului.
 
 <!-- notes
-Demonstrați crearea ramurii și compararea versiunilor înainte de integrare. Participanții pot discuta direct dacă accesul la repository-ul privat nu permite comentarii. În repository-urile publice, discutați numai exemple fictive. Nu cereți să se acorde drepturi de scriere tuturor. Folosiți slide-ul următor pentru criteriile feedbackului.
+Demonstrați crearea ramurii și compararea versiunilor înainte de integrare. Participanții pot discuta direct dacă accesul la repository-ul privat nu permite comentarii. În repository-urile publice, discutați numai exemple fictive. Nu cereți să se acorde drepturi de scriere tuturor. Folosiți slide-ul următor pentru criteriile feedbackului. Fișa din acest exercițiu nu este afișată pe site: analizați diferențele în Files changed. Demonstrația preview-urilor are loc în secțiunea GitHub Pages, cu o sursă Markdown publicată.
 -->
 
 ---
@@ -748,8 +748,8 @@ Modificăm un fișier Markdown și îl deschidem ca pagină web.
 ## Pașii
 1. Deschideți `docs/seminar/ghid.md`.
 2. Adaptați o cerință, apoi salvați un commit.
-3. **Settings → Pages → Deploy from a branch**.
-4. Alegeți `main` / `docs`, apoi Save.
+3. **Settings → Pages → GitHub Actions**.
+4. În **Actions**, porniți workflow-ul Pages din `main`.
 5. Deschideți adresa afișată după publicare.
 
 ## Verificăm
@@ -760,7 +760,7 @@ Modificăm un fișier Markdown și îl deschidem ca pagină web.
 > [Exercițiul 3](../../02-exercitii/03-publicare-site.md) · [Ghid demonstrativ](../seminar/). Publicarea poate dura. Între timp, continuăm activitatea.
 
 <!-- notes
-Acordați prioritate demonstrației. Dacă timpul permite, participanții pot publica propriul proiect. În proiectul propriu, linkul seminarului este adresa Pages urmată de /seminar/. Dacă nu este posibilă publicarea, continuați cu editarea și previzualizarea pe GitHub. Nu publicați proiecte care conțin date confidențiale sau materiale neautorizate. Sursa: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+Acordați prioritate demonstrației. Șablonul include workflow-ul de publicare și preview-uri. Activați GitHub Actions ca sursă Pages o singură dată. În Actions, alegeți GitHub Pages — production and PR previews și Run workflow din ramura implicită. Dacă nu doriți preview-uri, alternativa este Deploy from a branch, main / docs. Disponibilitatea Pages depinde de plan și de vizibilitate. Dacă timpul permite, participanții pot publica propriul proiect. În proiectul propriu, linkul seminarului este adresa Pages urmată de /seminar/. Dacă nu este posibilă publicarea, continuați cu editarea și previzualizarea pe GitHub. Nu publicați proiecte care conțin date confidențiale sau materiale neautorizate. Sursa: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 -->
 
 ---
@@ -793,9 +793,9 @@ O demonstrație de revizuire a prezentării: conținutul rămâne separat de asp
 Titluri, liste și exemple în Markdown.
 
 ## Revizuim
-Branch → pull request
+Branch → pull request → preview
 
-Un coleg propune o îmbunătățire și o discutăm.
+Analizăm textul și rezultatul vizual înainte de integrare.
 
 ## Publicăm
 Merge → GitHub Pages
@@ -805,7 +805,38 @@ Aceeași adresă afișează noua versiune după publicare.
 > Încercați butonul **Sursă**: modificați local un exemplu, previzualizați-l, apoi salvați sursa în GitHub dacă doriți.
 
 <!-- notes
-Arătați întâi previzualizarea temporară (nu modifică repository-ul). Într-o copie de test, editați docs/prezentare/slide-uri.md în GitHub și salvați un commit. Deschideți History și arătați diferența. După publicarea noii versiuni, reîncărcați site-ul. Explicați că actualizarea nu este instantanee. Pentru o resursă utilizată la evaluare, puteți păstra o versiune prin tag/release și link către commit; adresa curentă a site-ului nu garantează accesul la o versiune fixă. Notele din Markdown sunt accesibile publicului dacă site-ul este public.
+Arătați întâi previzualizarea temporară (nu modifică repository-ul). Într-o copie de test cu Pages activat prin Actions, editați docs/prezentare/slide-uri.md într-o ramură și deschideți un pull request. Analizați Files changed și deschideți linkul publicat de bot. Comparați preview-ul cu versiunea oficială. După feedback, adăugați un commit în aceeași ramură; apoi integrați propunerea. După publicarea noii versiuni, reîncărcați site-ul oficial. Explicați că actualizarea nu este instantanee. Pentru o resursă utilizată la evaluare, puteți păstra o versiune prin tag/release și link către commit; adresa curentă a site-ului nu garantează accesul la o versiune fixă. Notele din Markdown sunt accesibile publicului dacă site-ul este public.
+-->
+
+---
+
+<!-- section: 08 / Previzualizare și revizuire; layout: steps -->
+# Cum verificăm o schimbare înainte de publicare?
+
+GitHub Actions automatizează publicarea unei versiuni de lucru.
+
+## Propunem
+Branch → commit → pull request
+
+## Previzualizăm
+`/preview/pr-12/prezentare/`
+
+## Revizuim
+Feedback → corecturi → aprobare
+
+## Publicăm
+Merge → site-ul oficial
+
+> Studenții păstrează adresa oficială. Preview-ul dispare la închiderea PR-ului. [Ghid de configurare](../../organizare/pages-preview.md).
+
+<!-- notes
+Exemplu de CI/CD aplicat materialelor educaționale: GitHub Actions pregătește automat site-ul oficial din ramura implicită și versiunile de lucru din PR-uri eligibile. Arătați două file de browser: /prezentare/ și /preview/pr-12/prezentare/ (numărul 12 este ilustrativ; folosiți numărul real al PR-ului). Comentariul automat oferă linkurile după publicare. Modificați o propoziție din slide-uri, cereți feedback, salvați un nou commit și verificați actualizarea aceluiași URL. După merge, versiunea oficială se actualizează și preview-ul este retras. Dacă închideți fără merge, propunerea nu intră în versiunea oficială.
+
+Funcția este inclusă în șablon; proprietarul activează GitHub Actions ca sursă Pages o singură dată. Previzualizările sunt publice, chiar dacă nu sunt destinate indexării. Sunt acceptate doar PR-uri non-draft din același repository și cele trei surse Markdown afișate pe site: prezentarea principală, exemplul de seminar și ghidul de seminar. Codul și designul provin din ramura implicită. Pentru alte fișiere folosiți Files changed; pentru modificări HTML/CSS/JS, testare locală. Nu publicați date personale ori materiale confidențiale. Nu confundați preview-ul publicat al PR-ului cu previzualizarea temporară din butonul Sursă. CI/CD este un exemplu de automatizare a fluxului editorial, nu de aprobare pedagogică automată.
+
+Surse:
+- https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
+- https://docs.github.com/en/actions
 -->
 
 ---
@@ -989,7 +1020,7 @@ Folosiți chiar acest proiect ca șablon pentru o prezentare de 5–8 slide-uri.
 > [Proiect P5: prezentare HTML](../../04-proiecte-acasa/p5-prezentare-html.md). Nu este nevoie de programare.
 
 <!-- notes
-Prezentați P5 ca proiect opțional. Participanții pot folosi un fișier Markdown scurt, preluând și adaptând exemplele. Solicitați păstrarea surselor și verificarea lizibilității pe ecrane mici. O resursă cu prea mult text pe slide nu devine mai bună doar pentru că este HTML.
+Prezentați P5 ca proiect opțional. Participanții pot folosi un fișier Markdown scurt, preluând și adaptând exemplele. Solicitați păstrarea surselor și verificarea lizibilității pe ecrane mici. Dacă Pages este activat prin Actions, participanții pot trimite un pull request pentru a verifica prezentarea înainte de merge. O resursă cu prea mult text pe slide nu devine mai bună doar pentru că este HTML.
 -->
 
 ---
