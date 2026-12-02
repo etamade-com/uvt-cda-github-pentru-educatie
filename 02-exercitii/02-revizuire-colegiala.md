@@ -36,6 +36,10 @@ Schimbați rolurile. Dacă timpul permite, autorul poate actualiza textul în ra
 
 Pentru această fișă, folosiți **Files changed** și afișarea Markdown din GitHub: fișa nu este una dintre sursele afișate pe site. În [exercițiul 3](03-publicare-site.md) veți putea încerca un preview publicat pentru `docs/seminar/ghid.md`, înainte de merge. Funcția nu este necesară pentru exercițiul de revizuire colegială.
 
+### Cine poate propune și cine poate modifica?
+
+Un cititor din exterior poate trimite o propunere din propriul fork. Nu poate salva modificări în proiectul nostru fără drept de scriere. Verificăm orice propunere în **Files changed** înainte de a o accepta. Dacă activăm publicarea automată, propunerile din fork-uri nu primesc un link de previzualizare și nu pornesc sarcinile Pages. [Ghid de acces și colaborare](../05-resurse/acces-si-colaborare.md).
+
 ## Pasul 4 — Decidem și integrăm
 
 Autorul explică pe scurt ce sugestii acceptă și motivează decizia. Dacă propunerea este potrivită, apăsați **Merge pull request → Confirm merge**. Reveniți în `main` și verificați dacă întrebarea apare în fișă. Nu este obligatoriu să ștergeți ramura după integrare.

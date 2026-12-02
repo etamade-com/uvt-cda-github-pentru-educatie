@@ -2,7 +2,7 @@
 
 **2–3 ore | în perechi**
 
-Unul dintre participanți creează un repository comun, pornind de la [fișa de observare](../03-modele-didactice/fisa-observare.md). Dacă ambii sunt de acord, iar materialul permite lucrul în comun, îi trimite partenerului o invitație de colaborare din **Settings → Collaborators**. Partenerul acceptă invitația înainte de a începe activitatea. Lucrați în același repository: veți putea folosi ramuri de lucru și pull request-uri comune. Două proiecte independente, create din același șablon, nu au un istoric Git comun.
+Unul dintre participanți creează un repository comun, pornind de la [fișa de observare](../03-modele-didactice/fisa-observare.md). Dacă ambii sunt de acord, iar materialul permite lucrul în comun, îi trimite partenerului o invitație de colaborare din **Settings → Collaborators**. Partenerul acceptă invitația înainte de a începe activitatea. Acordați acces de scriere numai persoanelor care trebuie să modifice proiectul. [Ghid pentru configurarea accesului](../05-resurse/acces-si-colaborare.md). Lucrați în același repository: veți putea folosi ramuri de lucru și pull request-uri comune. Două proiecte independente, create din același șablon, nu au un istoric Git comun.
 
 - [ ] Înregistrați cel puțin două sugestii concrete în secțiunea **Issues**.
 - [ ] Unul dintre participanți creează o ramură de lucru, modifică fișa și deschide un pull request către `main`.

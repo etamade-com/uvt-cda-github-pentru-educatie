@@ -20,6 +20,8 @@ Folosiți un repository public cu date fictive (în planul gratuit, publicarea d
 4. Așteptați publicarea. Dacă procesul durează, continuați celelalte activități. În fila **Actions** puteți urmări stadiul publicării. Adresa site-ului apare în **Settings → Pages**.
 5. Deschideți adresa afișată. De regulă, va fi `https://UTILIZATOR.github.io/NUME-REPOSITORY/` (exemplu de structură, nu link funcțional). Din pagina principală, alegeți **Seminar demonstrativ** sau adăugați `/seminar/` la adresă.
 
+**Înainte de publicare:** verificați cine are drept de scriere în proiect și limitați mediul `github-pages` la ramura implicită. Numai propunerile interne, trimise și actualizate de persoane autorizate, pot porni publicarea automată. Cititorii externi pot trimite sugestii din propriile copii, dar nu pot porni aceste sarcini. [Ghid de acces și colaborare](../05-resurse/acces-si-colaborare.md).
+
 ## Pasul 3 — Propunem o modificare fără a schimba site-ul oficial
 
 1. Editați din nou `docs/seminar/ghid.md`, dar salvați modificarea într-o ramură nouă, de exemplu `revizuire-ghid`.

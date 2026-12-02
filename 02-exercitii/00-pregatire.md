@@ -15,6 +15,10 @@ Fiecare participant are propriul dosar digital, pe care îl poate modifica făr�
 
 > Nu găsiți butonul? Verificați dacă v-ați autentificat și dacă ați deschis repository-ul original. Formatorul trebuie să fi activat opțiunea Template repository. Nu este nevoie să creați un fork.
 
+## Cine poate modifica proiectul?
+
+Dacă ați ales Public, oricine poate citi materialele, însă nu le poate modifica direct fără drept de scriere. Un cititor poate crea un fork (o copie asociată proiectului, în contul său) și ne poate trimite o propunere. Nu invitați pe cineva în proiect doar pentru a-i permite să citească materialele. [Cum configurăm accesul în siguranță](../05-resurse/acces-si-colaborare.md).
+
 ## Verificați dacă ați reușit
 
 - [ ] Vă vedeți numele de utilizator lângă numele proiectului.

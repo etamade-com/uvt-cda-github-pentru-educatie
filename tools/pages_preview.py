@@ -6,6 +6,7 @@ contents API at an immutable SHA. Never publish PR HTML, JS, CSS or SVG.
 """
 import argparse
 import base64
+from functools import lru_cache
 import html
 import json
 import os
@@ -69,11 +70,64 @@ def open_prs():
     return list(pages(f"/repos/{REPO}/pulls?state=open&base={repository_context()}"))
 
 
-def eligible(pr):
+def internal_pr(pr):
     return (
         (pr.get("head", {}).get("repo") or {}).get("full_name", "").lower() == REPO.lower()
+        and pr.get("base", {}).get("ref") == DEFAULT_BRANCH
+    )
+
+
+@lru_cache(maxsize=256)
+def has_write_access(login):
+    # Metadata: read is implicit for GITHUB_TOKEN. Association is not a role.
+    if not login or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9-]*", login):
+        return False
+    try:
+        result = api(f"/repos/{REPO}/collaborators/{urllib.parse.quote(login, safe='')}/permission")
+    except urllib.error.HTTPError as error:
+        if error.code in (403, 404):
+            return False
+        raise
+    # The endpoint's legacy permission value maps maintain to write.
+    return result.get("permission") in {"write", "maintain", "admin"}
+
+
+def authorized_event(event_name, event, actor, triggering_actor):
+    if event_name in {"push", "workflow_dispatch"}:
+        # The job-level guard accepts only the default branch. GitHub itself
+        # requires write access for a push or manual dispatch in this repository.
+        return True
+    if event_name != "pull_request_target":
+        return False
+    pr = event.get("pull_request") or {}
+    sender = (event.get("sender") or {}).get("login")
+    if not internal_pr(pr):
+        return False
+    # On a re-run, require the original actor AND the user requesting the re-run.
+    return all(has_write_access(login) for login in (sender, actor, triggering_actor))
+
+
+def authorize():
+    repository_context()
+    with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as file:
+        event = json.load(file)
+    actor = os.environ.get("GITHUB_ACTOR", "")
+    allowed = authorized_event(
+        os.environ.get("GITHUB_EVENT_NAME"), event, actor,
+        os.environ.get("GITHUB_TRIGGERING_ACTOR", actor),
+    )
+    with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+        print("authorized=" + str(allowed).lower(), file=out)
+    if not allowed:
+        print("Pages publication skipped: event not authorized.")
+
+
+def eligible(pr):
+    return (
+        internal_pr(pr)
         and not pr.get("draft")
-        and bool(SHA.fullmatch(pr["head"]["sha"]))
+        and bool(SHA.fullmatch(pr.get("head", {}).get("sha") or ""))
+        and has_write_access((pr.get("user") or {}).get("login"))
     )
 
 
@@ -130,6 +184,9 @@ def build(output):
     preview_root = output / "preview"
     preview_root.mkdir()
     for pr in open_prs():
+        # Never publish or comment on an external contribution.
+        if not internal_pr(pr):
+            continue
         number = int(pr["number"])
         sha = pr["head"]["sha"]
         entry = {"number": number, "sha": sha, "status": "skipped"}
@@ -198,12 +255,16 @@ def notify():
             body = (
                 f"{MARKER}\n### Previzualizare indisponibilă\n\n"
                 "Previzualizarea este disponibilă pentru PR-uri fără statut de draft, "
-                "din ramurile aceluiași repository, cu surse Markdown valide. "
+                "din ramurile aceluiași repository, deschise de persoane cu drept de scriere, cu surse Markdown valide. "
                 "Verificați jurnalul workflow-ului dacă PR-ul îndeplinește condițiile."
             )
-        upsert_comment(number, body)
+        if not internal_pr(pr):
+            continue
+        upsert_comment(number, body, create=has_write_access((pr.get("user") or {}).get("login")))
     # Reconcile old comments too, including closed events coalesced by concurrency.
     for pr in pages(f"/repos/{REPO}/pulls?state=closed&base={repository_context()}"):
+        if not internal_pr(pr):
+            continue
         upsert_comment(
             pr["number"],
             MARKER + "\n### Previzualizare retrasă\n\nPR-ul a fost închis. "
@@ -214,12 +275,14 @@ def notify():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["build", "notify"])
+    parser.add_argument("command", choices=["authorize", "build", "notify"])
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     if args.command == "build":
         if args.output is None:
             parser.error("--output is required for build")
         build(args.output)
+    elif args.command == "authorize":
+        authorize()
     else:
         notify()
