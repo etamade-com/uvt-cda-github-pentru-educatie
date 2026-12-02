@@ -8,6 +8,16 @@
   const repo = match && parts.length && !['prezentare','seminar','assets','index.html'].includes(parts[0])
     ? `https://github.com/${match[1]}/${encodeURIComponent(parts[0])}` : fallbackRepository;
   const fallbackSite = fallbackRepository.replace('https://github.com/', 'https://').replace(/^(https:\/\/[^/]+)\//, '$1.github.io/');
+  // The trusted Pages builder inserts these metadata only in PR previews.
+  const previewRef = document.querySelector('meta[name="cda-preview-ref"]')?.content;
+  const previewNumber = document.querySelector('meta[name="cda-preview-number"]')?.content;
+  const preview = /^[a-f0-9]{40}$/.test(previewRef || '') && /^[1-9][0-9]*$/.test(previewNumber || '');
+  const sourceRef = preview ? previewRef : 'main';
+  function repoUrl(path) {
+    // Previews point to an immutable PR revision, never to the production source.
+    if (preview) path = path.replace(/^\/(blob|tree|edit)\/main(?=\/|$)/, (_, kind) => '/' + (kind === 'edit' ? 'blob' : kind) + '/' + sourceRef);
+    return repo + path;
+  }
   const offline = location.protocol === 'file:' || Boolean(window.CDA_OFFLINE);
   const el = (tag, cls, text) => {
     const node = document.createElement(tag);
@@ -15,9 +25,14 @@
     if (text !== undefined) node.textContent = text;
     return node;
   };
+  async function loadMarkdown(file) {
+    const response = await fetch(preview ? file.replace(/\.md$/, '.json') : file, {cache:'no-cache'});
+    if (!response.ok) throw new Error('Sursa Markdown nu a putut fi încărcată.');
+    return preview ? response.json() : response.text();
+  }
   function safeUrl(raw) {
     const value = raw.trim();
-    if (/^\.\.\/\.\.\//.test(value)) return `${repo}/blob/main/${value.slice(6)}`;
+    if (/^\.\.\/\.\.\//.test(value)) return repoUrl('/blob/main/' + value.slice(6));
     if (offline && /^\.\.\/seminar\/?$/.test(value)) return `${fallbackSite}/seminar/`;
     if (/^(https?:\/\/|mailto:|#|\.\.?\/)/i.test(value)) {
       try {
@@ -95,6 +110,6 @@
       out.append(inline(data.join(' '),el('p')));
     }return out;
   }
-  function setupLinks(){document.querySelectorAll('[data-repo-path]').forEach(a=>{a.href=repo+(a.dataset.repoPath||'');a.target='_blank';a.rel='noopener noreferrer'});if(offline)document.querySelectorAll('[data-site-home]').forEach(a=>a.href=fallbackSite+'/');}
-  window.CDA={repo, fallbackSite, offline, el, inline, blocks, setupLinks};
+  function setupLinks(){document.querySelectorAll('[data-repo-path]').forEach(a=>{a.href=repoUrl(a.dataset.repoPath||'');a.target='_blank';a.rel='noopener noreferrer'});if(offline)document.querySelectorAll('[data-site-home]').forEach(a=>a.href=fallbackSite+'/');}
+  window.CDA={repo, repoUrl, preview, loadMarkdown, fallbackSite, offline, el, inline, blocks, setupLinks};
 })();

@@ -19,7 +19,7 @@ Site-ul folosește HTML, CSS, JavaScript și Markdown. Nu este nevoie să instal
 
 ## Publicare
 
-Repository-ul original este public și poate fi utilizat drept șablon. În **Settings → Pages → Build and deployment**, folosiți **Deploy from a branch**, ramura `main` și directorul `/docs`. Păstrați `docs/.nojekyll`. Publicarea folosește infrastructura GitHub Pages; nu necesită un workflow propriu de compilare.
+Repository-ul original este public și poate fi utilizat drept șablon. În repository-ul original, selectați **Settings → Pages → Build and deployment → Source → GitHub Actions**. Workflow-ul publică directorul `docs/` din `main` și previzualizările PR-urilor într-un singur deployment. Consultați [configurarea preview-urilor](pages-preview.md). Pentru copiile participanților rămâne disponibilă publicarea simplă **Deploy from a branch**, din `main` / `docs`. Păstrați `docs/.nojekyll`.
 
 Pentru actualizări, editați sursa Markdown în ramura de lucru, verificați rezultatul, apoi deschideți un pull request către `main`. După merge, verificați publicarea din fila Actions și deschideți site-ul.
 

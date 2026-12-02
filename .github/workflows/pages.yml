@@ -1,0 +1,83 @@
+name: GitHub Pages — production and PR previews
+
+on:
+  push:
+    branches: [main]
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, closed, ready_for_review, converted_to_draft]
+  workflow_dispatch:
+
+permissions: {}
+
+# Every run rebuilds the entire site from current main and current open PRs.
+# Pending runs may be coalesced without losing any preview.
+concurrency:
+  group: pages-aggregate
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository == 'etamade-com/uvt-cda-github-pentru-educatie' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      manifest: ${{ steps.build.outputs.manifest }}
+    steps:
+      - name: Checkout trusted main only
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Assemble production and Markdown previews
+        id: build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/pages_preview.py build --output "$RUNNER_TEMP/pages-site"
+      - name: Upload aggregate site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/pages-site
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy production and previews atomically
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  notify:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: write
+    steps:
+      - name: Checkout trusted notification script
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Update one comment per pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PREVIEW_MANIFEST: ${{ needs.build.outputs.manifest }}
+          PAGES_URL: ${{ needs.deploy.outputs.page_url }}
+        run: python3 tools/pages_preview.py notify
