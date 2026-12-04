@@ -1093,16 +1093,16 @@ Nu evaluăm doar rezultatul final. Putem înțelege mai bine procesul de elabora
 Vă mulțumesc pentru participare!
 
 ## Bibliografie și resurse
-Spațiu rezervat codului QR · URL de verificat după publicare.
+[QR: Deschideți bibliografia și resursele](../bibliografie/)
 
-[Bibliografia atelierului](../../05-resurse/bibliografie.md)
+[Sursa Markdown](../../05-resurse/bibliografie.md)
 
 > ChatGPT (OpenAI): analiză, restructurare și reformulare. Verificarea finală de către autor este necesară înainte de publicare.
 
 <!-- notes
 Durată: 2 min · 12:43–12:45. Sursa: slide-urile 45, 46 ale ediției inițiale (blob 6f18dcdf1aa4).
 
-Reveniți la întrebarea inițială despre versiunea finală a unei lucrări. GitHub oferă dovezi despre etapele consemnate; interpretarea și responsabilitatea academică rămân ale oamenilor. Solicitați biletul de ieșire: un lucru învățat, o utilizare concretă și o întrebare rămasă. Mulțumiți participanților, organizatorilor CDA și Universității de Vest din Timișoara. Indicați sursa deschisă, bibliografia și resursele. Contact: Adrian Marinescu · ETAMADE · [adrian@etamade.com](mailto:adrian@etamade.com). Reperele pedagogice din anexa originală sunt păstrate în bibliografie, nu demonstrează eficiența GitHub în sine. URL aprobat pentru bibliografia publică: https://etamade-com.github.io/uvt-cda-github-pentru-educatie/bibliografie/. Generați codul QR numai după verificarea publicării. AI: ChatGPT a sprijinit auditul, restructurarea, reformularea, implementarea și verificările de sursă; autorul trebuie să confirme verificarea finală înainte de a declara că a făcut-o.
+Reveniți la întrebarea inițială despre versiunea finală a unei lucrări. GitHub oferă dovezi despre etapele consemnate; interpretarea și responsabilitatea academică rămân ale oamenilor. Solicitați biletul de ieșire: un lucru învățat, o utilizare concretă și o întrebare rămasă. Mulțumiți participanților, organizatorilor CDA și Universității de Vest din Timișoara. Indicați sursa deschisă, bibliografia și resursele. Contact: Adrian Marinescu · ETAMADE · [adrian@etamade.com](mailto:adrian@etamade.com). Reperele pedagogice din anexa originală sunt păstrate în bibliografie, nu demonstrează eficiența GitHub în sine. Codul QR este generat local de browser din linkul relativ ../bibliografie/. Într-un preview eligibil va indica bibliografia din acel preview, iar în producție pagina oficială. Verificați adresa și scanați codul înainte de atelier; după închiderea PR-ului folosiți codul din prezentarea oficială. În exportul offline, configurați adresa publică a copiei prin --site-url dacă este diferită de cea originală. AI: ChatGPT a sprijinit auditul, restructurarea, reformularea, implementarea și verificările de sursă; autorul trebuie să confirme verificarea finală înainte de a declara că a făcut-o.
 
 [ADĂUGAT – sursă: cerințele editoriale aprobate, transparență AI și acces la bibliografie]
 

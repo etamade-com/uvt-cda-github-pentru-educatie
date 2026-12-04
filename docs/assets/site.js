@@ -35,8 +35,18 @@
   }
   function safeUrl(raw) {
     const value = raw.trim();
+    // Bibliography Markdown lives in 05-resurse/, not in the published docs/ tree.
+    if (document.body?.dataset.repositorySource === '05-resurse/bibliografie.md' && !/^(?:[a-z][a-z0-9+.-]*:|#|\/)/i.test(value)) {
+      try {
+        const source = new URL(value, 'https://repository.invalid/05-resurse/bibliografie.md');
+        if (source.origin === 'https://repository.invalid') return repoUrl('/blob/main' + source.pathname) + source.search + source.hash;
+      } catch (_) { return null; }
+    }
     if (/^\.\.\/\.\.\//.test(value)) return repoUrl('/blob/main/' + value.slice(6));
-    if (offline && /^\.\.\/seminar\/?$/.test(value)) return `${fallbackSite}/seminar/`;
+    if (offline && /^\.\.\/(seminar|bibliografie)\/?$/.test(value)) {
+      const base = window.CDA_OFFLINE_SITE || fallbackSite;
+      try { return new URL(value.slice(3), base.replace(/\/?$/, '/')).href; } catch (_) { return null; }
+    }
     if (/^(https?:\/\/|mailto:|#|\.\.?\/)/i.test(value)) {
       try {
         const u = new URL(value, location.href);
@@ -62,8 +72,23 @@
       } else {
         const m=token.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
         const label=m?m[1]:token.replace(/[.,;:]$/, ''); const href=safeUrl(m?m[2]:label);
-        if (href) { const a=el('a'); a.href=href; inlinePlain(label,a); if (/^https?:/.test(href)) { a.target='_blank'; a.rel='noopener noreferrer'; } target.append(a); }
-        else target.append(document.createTextNode(label));
+        const wantsQr=Boolean(m && /^QR:\s+/.test(label));
+        const visibleLabel=wantsQr?label.replace(/^QR:\s+/,''):label;
+        if (href) {
+          const a=el('a'); a.href=href;
+          if (wantsQr && window.CDA_QR) {
+            const url=window.CDA_QR.resolveHref(href, location.href, offline ? (window.CDA_OFFLINE_SITE || fallbackSite) : null);
+            if (url) {
+              a.href=url;
+              a.classList.add('qr-link');
+              try { a.append(window.CDA_QR.graphic(document,url)); }
+              catch (_) { /* Keep the same clickable link if the encoder fails. */ }
+            }
+          }
+          a.append(document.createTextNode(visibleLabel));
+          if (/^https?:/.test(a.href)) { a.target='_blank'; a.rel='noopener noreferrer'; }
+          target.append(a);
+        } else target.append(document.createTextNode(visibleLabel));
         if (!m && label!==token) target.append(document.createTextNode(token.slice(label.length)));
       }
       last=match.index+token.length;
