@@ -25,13 +25,39 @@ Versiunea oficială păstrează adresa existentă. Un PR #12 eligibil are previe
 - Linkurile de previzualizare către sursele GitHub indică SHA-ul PR-ului; editorul GitHub devine link de consultare a acelei versiuni.
 - Previzualizările au noindex, nofollow și noarchive. Aceste metadate nu sunt control de acces.
 
+## Depanare: preview-ul nu apare după deschiderea unui PR
+
+Dacă verificările CI sunt verzi, dar lipsește comentariul cu linkul de preview, verificați separat workflow-ul **GitHub Pages — production and PR previews** din Actions. În proiectul original, la 4 decembrie 2026, PR #11 a avut două execuții `pull_request_target` cu `startup_failure`, fără joburi alocate, deși autorul avea drept de administrator și PR-ul era intern. Aceasta este compatibilă cu aplicarea politicii GitHub anunțate pentru 2 decembrie 2026; motivul exact trebuie confirmat în detaliile execuției/politicii aplicabile, nu dedus doar din status.
+
+### Soluția imediată, fără schimbarea politicii
+
+1. Deschideți **Actions → GitHub Pages — production and PR previews → Run workflow**.
+2. Selectați ramura implicită (de exemplu `main`), nu ramura propunerii, și confirmați.
+3. Verificați succesul joburilor build, deploy și notify. După publicare, comentariul botului indică adresa `/preview/pr-N/prezentare/` și SHA-ul propunerii.
+
+Această execuție `workflow_dispatch` reconstruiește site-ul oficial din ramura implicită și toate preview-urile interne eligibile. Nu presupune merge al PR-ului. Un push pe ramura PR-ului nu declanșează publicarea Pages: starea Skipped este normală.
+
+### Restabilirea declanșării automate
+
+Consultați [politica oficială pull_request_target](https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target). Administratorul verifică politicile Actions aplicabile repository-ului și organizației (Settings → Actions; Policies / Policy insights dacă sunt disponibile în cont). Confirmați că blocarea este într-adevăr cauzată de politica privind evenimentele. Dacă planul și politica superioară permit o excepție, autorizați explicit `pull_request_target` numai pentru repository-ul și workflow-ul Pages necesare, folosind cele mai restrânse condiții disponibile. Nu modificați drepturile implicite ale tokenului, protecțiile de checkout sau mediul github-pages. Nu activați evenimentul global pentru proiecte neimplicate. Dacă opțiunea nu este disponibilă, rămâne alternativa manuală din ramura implicită.
+
+Verificați cu un PR intern de test și unul extern: primul trebuie să publice după autorizare, iar al doilea nu trebuie să aloce runner pentru Pages, să publice sau să primească un comentariu automat. Nu înlocuiți pur și simplu triggerul privilegiat cu `pull_request`; cele două evenimente au contexte și drepturi diferite.
+
 ## Limite de securitate
 
 Workflow-ul exclude evenimentele din fork-uri și cele care vizează alte ramuri decât cea implicită înainte de alocarea unui runner. Evenimentele ignorate au un grup de concurență separat, astfel încât nu anulează o publicare autorizată aflată în așteptare. Pentru PR-uri interne, o verificare suplimentară consultă dreptul actual de scriere al persoanei care a declanșat evenimentul (inclusiv la reluarea execuției) și al autorului fiecărei propuneri. Dacă permisiunea nu poate fi confirmată, nu se publică. Un eveniment intern care trece filtrul inițial poate aloca un runner pentru verificarea permisiunilor, chiar dacă ulterior publicarea este refuzată. O propunere al cărei autor și-a pierdut accesul este retrasă la următoarea publicare autorizată.
 
 **Politica GitHub pentru `pull_request_target`:** documentația oficială descrie blocarea implicită în anumite repository-uri publice, cu aplicarea politicii anunțată pentru 2 decembrie 2026 în proiectele afectate. Dacă Actions indică un eveniment blocat de politică, administratorul trebuie să evalueze [regulile GitHub](https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target) și, numai dacă este permis și necesar, să autorizeze explicit acest eveniment printr-o politică aplicabilă proiectului. Nu dezactivați protecțiile pentru checkout sau alte repository-uri. Dacă politica nu permite evenimentul, folosiți Run workflow din ramura implicită pentru actualizarea manuală a previzualizărilor interne; publicarea la push în ramura implicită rămâne disponibilă.
 
-GitHub Pages servește preview-urile de pe aceeași origine cu producția. De aceea, workflow-ul folosește pull_request_target, dar execută exclusiv codul aprobat din ramura implicită. Nu face checkout al ramurii PR și nu execută comenzi din contribuții. Numai cele trei surse Markdown afișate pe site sunt preluate din SHA-ul PR-ului, ca date JSON, și interpretate de rendererul aprobat. HTML, CSS, JS, SVG, imagini și alte fișiere ale PR-ului nu sunt publicate. PR-urile din fork-uri și draft-urile nu primesc preview. Pentru modificări ale interfeței sau ale codului, folosiți testarea locală ori un mediu separat, cu altă origine web.
+GitHub Pages servește preview-urile de pe aceeași origine cu producția. De aceea, workflow-ul folosește pull_request_target, dar execută exclusiv codul aprobat din ramura implicită. Nu face checkout al ramurii PR și nu execută comenzi din contribuții. Numai cele trei surse Markdown afișate pe site sunt preluate din SHA-ul PR-ului, ca date JSON, și interpretate de rendererul aprobat. Pe lângă aceste surse, imaginile raster din `docs/assets/` sunt sincronizate la SHA-ul PR-ului: adăugări, modificări și ștergeri. HTML, CSS, JS, SVG, fonturi și alte fișiere ale PR-ului nu sunt publicate. PR-urile din fork-uri și draft-urile nu primesc preview. Pentru modificări ale interfeței sau ale codului, folosiți testarea locală ori un mediu separat, cu altă origine web.
+
+### Imagini în preview
+
+Formate permise: PNG, JPEG (.jpg/.jpeg), WebP și GIF. Folosiți nume de fișiere și directoare ASCII (litere, cifre, punct, cratimă, underscore; fiecare componentă începe cu literă sau cifră), de exemplu `docs/assets/instructional/exemplu.png`. Dintr-un slide Markdown folosiți `![Descriere](../assets/instructional/exemplu.png)`.
+
+Scriptul verifică arborele Git la SHA-ul imuabil al PR-ului, acceptă numai bloburi obișnuite cu modul 100644, validează calea, extensia, semnătura/containerul, dimensiunea și identitatea blobului. Limite: 2 MB per imagine, 100 de imagini raster în snapshot și 20 MB de imagini noi/modificate per preview (MB zecimali). Un PNG are și verificări de structură, CRC și dimensiuni. Aceste verificări nu constituie decodare integrală sau scanare antimalware. Imaginile identice cu cele aprobate nu sunt descărcate din nou. Un fișier raster absent din snapshot este eliminat numai din preview. Dacă validarea eșuează, preview-ul respectiv este indisponibil, nu parțial publicat. Codul și celelalte resurse rămân cele aprobate; producția nu este modificată de overlay.
+
+Modificarea scriptului trebuie să ajungă în ramura implicită printr-un PR revizuit înainte ca funcția să se aplice altor PR-uri. Un PR care modifică scriptul nu își poate activa singur noul comportament.
 
 Preview-urile sunt publice. Nu introduceți date personale ori materiale confidențiale. Nu utilizați linkuri sau imagini externe nesigure. Modificările ghidurilor din afara docs sunt consultabile prin linkurile către SHA-ul PR-ului.
 
@@ -92,7 +118,8 @@ Fiecare execuție reconstruiește versiunea oficială și toate preview-urile el
 - Adăugați un commit într-un PR; verificați actualizarea aceluiași comentariu și a preview-ului.
 - Închideți un PR; verificați dispariția directorului și păstrarea celuilalt preview.
 - Integrați un PR; verificați publicarea conținutului oficial și retragerea preview-ului.
-- Verificați că un PR cu modificări JS/HTML nu poate publica acele fișiere.
+- Verificați adăugarea, înlocuirea și ștergerea imaginilor raster dintr-un PR intern; imaginile din producție rămân neschimbate.
+- Verificați că un PR cu modificări JS/HTML/CSS/SVG nu poate publica acele fișiere și că imaginile invalide, legăturile simbolice și limitele depășite sunt respinse.
 - Deschideți un PR din fork; verificați că joburile Pages apar ca Skipped sau că evenimentul este blocat de politică, fără runner, publicare ori comentariu automat. Verificați că o publicare internă în așteptare nu este anulată.
 - Verificați un PR intern al cărui autor nu mai are drept de scriere; la următoarea publicare autorizată acesta nu trebuie să mai aibă preview.
 

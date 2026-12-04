@@ -50,7 +50,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: python3 tools/pages_preview.py authorize
-      - name: Assemble production and Markdown previews
+      - name: Assemble production and Markdown/raster previews
         if: steps.authorize.outputs.authorized == 'true'
         id: build
         env:

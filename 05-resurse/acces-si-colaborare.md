@@ -36,7 +36,7 @@ După activarea GitHub Pages prin Actions, verificați **Settings → Environmen
 
 În acest șablon, automatizarea ignoră propunerile din fork-uri externe: nu pornește sarcinile de pregătire, publicare și comentare. GitHub poate afișa o execuție cu starea **Skipped**, sau poate bloca evenimentul prin politica sa de securitate. Pentru o propunere internă, scriptul verifică și dreptul efectiv de scriere. Dacă nu îl poate confirma, nu publică. O propunere dintr-un fork, acceptată ulterior printr-un merge autorizat, intră normal în versiunea oficială.
 
-Numai materialele Markdown prevăzute de șablon sunt afișate în previzualizări. Nu este publicat cod propus de colaboratori. Pentru detalii de configurare și politica GitHub privind `pull_request_target`, consultați [ghidul de publicare](../organizare/pages-preview.md). Previzualizările și site-ul sunt publice; nu încărcați date personale ori materiale confidențiale.
+Materialele Markdown prevăzute de șablon și imaginile raster validate din docs/assets/ sunt afișate în previzualizări. Nu este publicat cod propus de colaboratori. Pentru detalii de configurare și politica GitHub privind `pull_request_target`, consultați [ghidul de publicare](../organizare/pages-preview.md). Previzualizările și site-ul sunt publice; nu încărcați date personale ori materiale confidențiale.
 
 ## Exercițiu opțional: două roluri, aceeași fișă
 
