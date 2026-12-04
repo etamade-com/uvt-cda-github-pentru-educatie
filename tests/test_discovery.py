@@ -71,6 +71,9 @@ class DiscoveryTests(unittest.TestCase):
                     self.assertEqual(len(scan.descriptions), 1)
                     self.assertEqual(len(scan.schemas), 1)
                     self.assertEqual(scan.schemas[0]["@context"], "https://schema.org")
+                    author = next(node for node in scan.schemas[0]["@graph"] if node.get("@type") == self.build.schema["authorType"])
+                    if "sameAs" in self.build.site["author"]:
+                        self.assertEqual(author["sameAs"], self.build.site["author"]["sameAs"])
                     self.assertNotIn("noindex", scan.robots[0])
                 else:
                     self.assertIn("noindex", scan.robots[0])

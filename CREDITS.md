@@ -7,6 +7,11 @@
 - CDA–UVT: https://cda.uvt.ro/conferinta-cda-2026/. Sigla originală este stocată în `docs/assets/brand/cda-logo.webp`. Sursa oficială: https://cda.uvt.ro/wp-content/uploads/2022/11/cropped-Logo-CDA-03-1.png. Accentele albastre și aurii sunt inspirate din identitatea vizuală CDA și nu constituie o specificație oficială de brand.
 - Referințele pedagogice sunt indicate în materialele respective și în [bibliografie](05-resurse/bibliografie.md).
 
+## Metodologie pentru elaborarea materialelor didactice cu GenAI
+
+- Conf. univ. dr. Gabriela Grosseck și Lect. univ. dr. Dana Carleta Crăciun — atelierul „Elaborarea de materiale didactice folosind GenAI”, ziua 1 a Conferinței naționale „Formarea pedagogică a universitarilor”, CDA–UVT, 2026. [Conferința](https://cda.uvt.ro/conferinta-cda-2026/).
+- Cu acordul de integrare comunicat de organizatorul atelierului GitHub, metodologia este documentată în [resursa de prompt reutilizabil](05-resurse/prompt-genai-prezentari-academice.md). Textul este o versiune reconstituită și adaptată cu ChatGPT, nu o transcriere fidelă sau o adaptare confirmată de autoare. Drepturile asupra materialului original rămân ale titularilor.
+
 ## Licențe și drepturi
 
 Codul original este licențiat [MIT](LICENSE), iar materialele didactice originale [CC BY 4.0](LICENSE-CONTENT.md).
