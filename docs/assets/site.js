@@ -86,7 +86,7 @@
             }
           }
           a.append(document.createTextNode(visibleLabel));
-          if (/^https?:/.test(a.href)) { a.target='_blank'; a.rel='noopener noreferrer'; }
+          if (/^https?:/.test(href) || (wantsQr && /^https?:/.test(a.href))) { a.target='_blank'; a.rel='noopener noreferrer'; }
           target.append(a);
         } else target.append(document.createTextNode(visibleLabel));
         if (!m && label!==token) target.append(document.createTextNode(token.slice(label.length)));

@@ -1083,14 +1083,14 @@ Referințele și legăturile suplimentare se găsesc în conținutul slide-ului 
 
 ---
 
-<!-- section: 11 / Concluzii; layout: quote -->
+<!-- section: 11 / Concluzii; layout: compare -->
 # GitHub face vizibile etapele documentate ale activității academice.
 
 Nu evaluăm doar rezultatul final. Putem înțelege mai bine procesul de elaborare, colaborare și revizuire.
 
-**Valoarea contribuțiilor rămâne o chestiune de judecată academică.**
+## Vă mulțumesc pentru participare!
 
-Vă mulțumesc pentru participare!
+**Valoarea contribuțiilor rămâne o chestiune de judecată academică.**
 
 ## Bibliografie și resurse
 [QR: Deschideți bibliografia și resursele](../bibliografie/)

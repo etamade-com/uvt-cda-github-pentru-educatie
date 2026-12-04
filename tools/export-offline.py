@@ -36,6 +36,9 @@ def js_json(value):
     return json.dumps(value, ensure_ascii=False).replace('<', '\\u003c').replace('>', '\\u003e')
 
 html = inline_brand(html)
+# Preserve the third-party MIT notice in standalone HTML, too.
+qr_license = (assets / 'vendor' / 'LICENSE-qrcode.txt').read_text(encoding='utf-8')
+html = html.replace('</head>', '<!-- QR Code Generator license:\n' + qr_license.replace('--', '- -') + '\n-->\n</head>', 1)
 for css in ('base.css', 'deck.css'):
     html = html.replace(f'<link rel="stylesheet" href="../assets/{css}">', '<style>\n' + inline_brand((assets/css).read_text(encoding='utf-8')) + '\n</style>')
 markdown = (root / 'docs' / 'prezentare' / source).read_text(encoding='utf-8')
