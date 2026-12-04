@@ -31,6 +31,13 @@
     },
     "prezentare/atelier.html": {
       "alias": "prezentare/index.html"
+    },
+    "bibliografie/index.html": {
+      "title": "Bibliografie și resurse – GitHub pentru educație | CDA 2026 UVT",
+      "name": "Bibliografie și resurse",
+      "description": "Referințe pedagogice, cercetare, evaluarea contribuțiilor, GitHub și resursele atelierului.",
+      "kind": "guide",
+      "source": "05-resurse/bibliografie.md"
     }
   },
   "catalog": {

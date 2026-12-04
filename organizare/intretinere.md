@@ -56,6 +56,14 @@ python3 tools/export-offline.py --demo seminar-offline.html
 
 Fișierele rezultate (`prezentare-offline.html`, `seminar-offline.html`) pot fi deschise în browser fără server. Exportul include stilurile, codul, slide-urile și resursele de brand locale. Regenerați-l după modificarea sursei. Pentru imaginile sau fișierele multimedia adăugate ulterior, utilizați serverul local și verificați dacă pot fi accesate fără internet.
 
+Codurile QR sunt generate și în HTML-ul offline, fără rețea, folosind encoderul local inclus și licența sa. Pentru o copie a proiectului, configurați adresa publică:
+
+```bash
+python3 tools/export-offline.py --site-url https://exemplu.github.io/curs/ prezentare-offline.html
+```
+
+Adresa implicită este cea a atelierului original; accesarea resursei online prin scanare necesită conectivitate. Verificați rezultatul cu un telefon.
+
 ## Verificări înainte de atelier
 
 - Deschideți prezentarea și exemplul de seminar.

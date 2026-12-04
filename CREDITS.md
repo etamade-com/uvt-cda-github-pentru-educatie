@@ -19,3 +19,7 @@ Codul original este licențiat [MIT](LICENSE), iar materialele didactice origina
 Drepturile asupra siglelor, mărcilor și materialelor terților aparțin titularilor. Aceste elemente sunt excluse din licențele proiectului. Reutilizați aceste elemente numai în condițiile permise de lege. Nu prezentați materialele adaptate drept resurse aprobate de ETAMADE, CDA ori UVT și nu sugerați o afiliere inexistentă.
 
 Acesta este suportul atelierului, nu site-ul oficial al conferinței sau al universității.
+
+## Componentă software terță
+
+- **QR Code Generator for JavaScript** — Kazuhiko Arase, copyright 2009, licență MIT. Versiunea locală este preluată nemodificată din [qrcode-generator, revizia 83b7e8f](https://github.com/kazuhikoarase/qrcode-generator/tree/83b7e8fe3fddd3b0368dbafd6ce56995bd25e3c8/js/dist). [Textul licenței componentei](docs/assets/vendor/LICENSE-qrcode.txt). Encoderul nu transmite URL-urile către un serviciu extern.
