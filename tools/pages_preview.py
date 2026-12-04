@@ -32,6 +32,10 @@ PREVIEW_FILES = (
     "docs/prezentare/seminar-exemplu.md",
     "docs/seminar/ghid.md",
 )
+# A single additional, fixed Markdown source for the bibliography page.
+PREVIEW_RESOURCE_FILES = {
+    "05-resurse/bibliografie.md": "bibliografie/bibliografie.json",
+}
 MARKER = "<!-- cda-pages-preview -->"
 MAX_BYTES = 500_000
 ASSET_PREFIX = "docs/assets/"
@@ -366,6 +370,13 @@ def build(output):
                 destination.with_suffix(".json").write_text(
                     json.dumps(text, ensure_ascii=True), encoding="utf-8"
                 )
+            for source, relative in PREVIEW_RESOURCE_FILES.items():
+                destination = target / relative
+                # Only approved page shells from the default branch can host this data.
+                if (destination.parent / "index.html").is_file():
+                    destination.write_text(
+                        json.dumps(fetch_markdown(source, sha), ensure_ascii=True), encoding="utf-8"
+                    )
             annotate_site(target, number, sha)
             entry["status"] = "published"
         except (ValueError, OSError, urllib.error.HTTPError) as error:
@@ -407,7 +418,8 @@ def notify():
                 f"- [Site-ul atelierului]({url})\n"
                 f"- [Prezentarea]({url}prezentare/)\n"
                 f"- [Prezentarea demonstrativă]({url}prezentare/seminar-exemplu.html)\n"
-                f"- [Ghidul de seminar]({url}seminar/)\n\n"
+                f"- [Ghidul de seminar]({url}seminar/)\n"
+                f"- [Bibliografie și resurse]({url}bibliografie/)\n\n"
                 f"Versiune PR: `{entry['sha'][:12]}`. "
                 "Sunt previzualizate textele Markdown și imaginile raster validate, cu interfața aprobată din ramura implicită. "
                 "Pagina este publică și va fi eliminată la închiderea PR-ului."
