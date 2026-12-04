@@ -9,6 +9,8 @@ Senior Software Engineer și AI Ambassador · Fondator ETAMADE
 
 5 decembrie 2026 · 10:15–12:45
 
+E-mail: [adrian@etamade.com](mailto:adrian@etamade.com) · [LinkedIn](https://www.linkedin.com/in/adrian-marinescu-ch/)
+
 > [CDA 2026](https://cda.uvt.ro/conferinta-cda-2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 <!-- notes
@@ -1092,6 +1094,8 @@ Nu evaluăm doar rezultatul final. Putem înțelege mai bine procesul de elabora
 
 **Valoarea contribuțiilor rămâne o chestiune de judecată academică.**
 
+E-mail: [adrian@etamade.com](mailto:adrian@etamade.com) · [LinkedIn](https://www.linkedin.com/in/adrian-marinescu-ch/)
+
 ## Bibliografie și resurse
 [QR: Deschideți bibliografia și resursele](../bibliografie/)
 
@@ -1102,7 +1106,7 @@ Nu evaluăm doar rezultatul final. Putem înțelege mai bine procesul de elabora
 <!-- notes
 Durată: 2 min · 12:43–12:45. Sursa: slide-urile 45, 46 ale ediției inițiale (blob 6f18dcdf1aa4).
 
-Reveniți la întrebarea inițială despre versiunea finală a unei lucrări. GitHub oferă dovezi despre etapele consemnate; interpretarea și responsabilitatea academică rămân ale oamenilor. Solicitați biletul de ieșire: un lucru învățat, o utilizare concretă și o întrebare rămasă. Mulțumiți participanților, organizatorilor CDA și Universității de Vest din Timișoara. Indicați sursa deschisă, bibliografia și resursele. Contact: Adrian Marinescu · ETAMADE · [adrian@etamade.com](mailto:adrian@etamade.com). Reperele pedagogice din anexa originală sunt păstrate în bibliografie, nu demonstrează eficiența GitHub în sine. Codul QR este generat local de browser din linkul relativ ../bibliografie/. Într-un preview eligibil va indica bibliografia din acel preview, iar în producție pagina oficială. Verificați adresa și scanați codul înainte de atelier; după închiderea PR-ului folosiți codul din prezentarea oficială. În exportul offline, configurați adresa publică a copiei prin --site-url dacă este diferită de cea originală. 
+Reveniți la întrebarea inițială despre versiunea finală a unei lucrări. GitHub oferă dovezi despre etapele consemnate; interpretarea și responsabilitatea academică rămân ale oamenilor. Solicitați biletul de ieșire: un lucru învățat, o utilizare concretă și o întrebare rămasă. Mulțumiți participanților, organizatorilor CDA și Universității de Vest din Timișoara. Indicați sursa deschisă, bibliografia și resursele. Contact: Adrian Marinescu · ETAMADE · [adrian@etamade.com](mailto:adrian@etamade.com) · [LinkedIn](https://www.linkedin.com/in/adrian-marinescu-ch/). Reperele pedagogice din anexa originală sunt păstrate în bibliografie, nu demonstrează eficiența GitHub în sine. Codul QR este generat local de browser din linkul relativ ../bibliografie/. Într-un preview eligibil va indica bibliografia din acel preview, iar în producție pagina oficială. Verificați adresa și scanați codul înainte de atelier; după închiderea PR-ului folosiți codul din prezentarea oficială. În exportul offline, configurați adresa publică a copiei prin --site-url dacă este diferită de cea originală. 
 
 Declarație privind utilizarea AI, conform informațiilor furnizate de autor:
 
