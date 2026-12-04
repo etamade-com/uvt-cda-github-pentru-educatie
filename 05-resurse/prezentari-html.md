@@ -38,7 +38,7 @@ Pentru a adapta materialul nu trebuie să instalați programe sau să scrieți c
 | Sursă → Previzualizează | Numai în browserul dumneavoastră | Rămâne neschimbată; editarea este temporară. |
 | Pull request → preview | Adresă publică `/preview/pr-N/prezentare/` | Rămâne neschimbată până la merge și publicare. |
 
-Propunem o modificare, o vedem pe o pagină separată, discutăm cu un coleg și o corectăm. Numai după ce suntem mulțumiți o acceptăm și o publicăm. GitHub se ocupă de partea tehnică; decizia privind materialul ne aparține. Previzualizarea publicată este disponibilă pentru cele trei materiale Markdown afișate pe site, dacă propunerea vine dintr-o ramură a proiectului și este deschisă de un autor cu drept de scriere. Propunerile din fork-uri externe se discută în GitHub, fără publicare automată. [Drepturi de acces](../05-resurse/acces-si-colaborare.md). Modificările de cod sau design nu sunt afișate în preview. [Activare și detalii](../organizare/pages-preview.md).
+Propunem o modificare, o vedem pe o pagină separată, discutăm cu un coleg și o corectăm. Numai după ce suntem mulțumiți o acceptăm și o publicăm. GitHub se ocupă de partea tehnică; decizia privind materialul ne aparține. Previzualizarea publicată este disponibilă pentru materialele Markdown autorizate și imaginile raster validate, dacă propunerea vine dintr-o ramură a proiectului și este deschisă de un autor cu drept de scriere. Propunerile din fork-uri externe se discută în GitHub, fără publicare automată. [Drepturi de acces](../05-resurse/acces-si-colaborare.md). Modificările de cod sau design nu sunt afișate în preview. [Activare și detalii](../organizare/pages-preview.md).
 
 ### Limite și consum
 
@@ -68,6 +68,18 @@ Ce informație ar trebui să primească elevul?
 ```
 
 Aspecte disponibile: `cover`, `quote`, `cards`, `steps`, `compare`, `files`, `numbers`, `table`, `code`, `activity`. Recomandăm cel mult 3–4 casete pe slide și propoziții scurte. Notele rămân ascunse în prezentarea obișnuită, dar sunt publice în fișierul Markdown. Dacă o prezentare conține informații care nu sunt destinate publicului, nu o publicați prin acest site.
+
+## Coduri QR generate în browser
+
+Pentru a oferi acces rapid la o resursă din prezentare, scrieți:
+
+```markdown
+[QR: Bibliografie și resurse](../bibliografie/)
+```
+
+Sintaxa extinde un link Markdown obișnuit. Browserul generează codul QR local, fără un serviciu extern. Linkul rămâne accesibil prin tastatură și se poate deschide și fără scanare; varianta de lectură fără JavaScript afișează linkul textual. Păstrați adresele site-ului relative, cu prefixul `./` sau `../`, pentru a funcționa în preview și în copiile șablonului. Pentru resurse externe sunt acceptate adrese HTTP(S). Codul QR dintr-un preview indică resursa din acel preview, nu ediția oficială. Verificați linkul și scanați codul înainte de distribuire. Un cod QR nu garantează disponibilitatea destinației.
+
+În exportul offline, destinațiile relative folosesc adresa publică a atelierului original dacă nu specificați o altă rădăcină cu `python3 tools/export-offline.py --site-url https://exemplu.github.io/curs/ prezentare-offline.html`.
 
 ## Reutilizarea prezentărilor
 
