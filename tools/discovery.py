@@ -212,10 +212,7 @@ class Build:
                     # The link may reference a repository image; no raw HTML is accepted.
                     pieces.append(f'<img src="{esc(href)}" alt="{esc(link[2])}" loading="lazy">' if href else esc(link[2]))
                 else:
-                    # QR is a browser-only enhancement. The reading version remains
-                    # usable without JavaScript and links to the identical resource.
-                    label = re.sub(r"^QR:\s+", "", link[2])
-                    pieces.append(f'<a href="{esc(href)}">{esc(label)}</a>' if href else esc(label))
+                    pieces.append(f'<a href="{esc(href)}">{esc(link[2])}</a>' if href else esc(link[2]))
             elif token.startswith(FENCE[0]):
                 pieces.append("<code>" + esc(token[1:-1]) + "</code>")
             elif token.startswith("**"):
@@ -358,15 +355,10 @@ class Build:
                 meta.update(self.config.get("overrides", {}).get(path, {}))
                 if file in self.pages:
                     raise ValueError(f"Duplicate discovery page: {file}")
-                # Keep the existing generated resource URL, but point its canonical
-                # at a dedicated public guide when the same Markdown is already mapped.
-                canonical = self.sources.get(path)
-                if canonical:
-                    meta["alias"] = canonical
                 self.pages[file] = meta
-                self.sources[path] = canonical or file
+                self.sources[path] = file
                 self.texts[path] = text
-                group.append(canonical or file)
+                group.append(file)
             if not group:
                 raise ValueError(f"Empty public collection: {folder}")
             self.groups[label] = group

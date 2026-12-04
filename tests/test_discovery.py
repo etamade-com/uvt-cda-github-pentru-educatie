@@ -92,20 +92,6 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIn("CDA_EMBEDDED_MARKDOWN", self.read("prezentare/index.html"))
         self.assertIn("Citiți întreaga prezentare fără JavaScript", self.read("prezentare/index.html"))
 
-    def test_bibliography_and_qr_reading_link(self):
-        page = self.read("bibliografie/index.html")
-        self.assertIn("data-static-rendered", page)
-        self.assertIn("10.1007/BF00138871", page)
-        self.assertIn("10.3789/ansi.niso.z39.104-2022", page)
-        self.assertEqual(self.build.sources["05-resurse/bibliografie.md"], "bibliografie/index.html")
-        old = "materiale/05-resurse/bibliografie/index.html"
-        self.assertEqual(Scan(self.read(old)).canonicals, [self.build.url("bibliografie/index.html")])
-        reading = Scan(self.read("prezentare/text/index.html"))
-        self.assertTrue(any(urljoin(self.build.url("prezentare/text/index.html"), href)
-                            == self.build.url("bibliografie/index.html") for href in reading.links))
-        self.assertIn('<script src="../assets/vendor/qrcode.js"></script>', self.read("prezentare/index.html"))
-        self.assertIn('<script src="../assets/qr.js"></script>', self.read("prezentare/index.html"))
-
     def test_local_links(self):
         for file in self.build.pages:
             for href in Scan(self.read(file)).links:
