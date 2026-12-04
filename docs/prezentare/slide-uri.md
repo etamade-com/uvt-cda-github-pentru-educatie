@@ -1097,12 +1097,23 @@ Nu evaluăm doar rezultatul final. Putem înțelege mai bine procesul de elabora
 
 [Sursa Markdown](../../05-resurse/bibliografie.md)
 
-> ChatGPT (OpenAI): analiză, restructurare și reformulare. Verificarea finală de către autor este necesară înainte de publicare.
+> **Transparență AI:** GPT-6.2, raționament Extra High (ChatGPT, OpenAI) · 1–4 decembrie 2026. **Utilizare:** structurarea și redactarea textului slide-urilor și a notelor, pornind de la schița autorului. **Decise și verificate de autor:** mesajul central și ordinea ideilor. Autorul își asumă întreaga responsabilitate pentru conținut. [AIA PAI SeCeNc Hin R GPT-6.2 - Extra High (ChatGPT) v1.0](https://aiattribution.github.io/statements/AIA-PAI-SeCeNc-Hin-R-?model=GPT%252D6.2%20%252D%20Extra%20High%20%28ChatGPT%29-v1.0).
 
 <!-- notes
 Durată: 2 min · 12:43–12:45. Sursa: slide-urile 45, 46 ale ediției inițiale (blob 6f18dcdf1aa4).
 
-Reveniți la întrebarea inițială despre versiunea finală a unei lucrări. GitHub oferă dovezi despre etapele consemnate; interpretarea și responsabilitatea academică rămân ale oamenilor. Solicitați biletul de ieșire: un lucru învățat, o utilizare concretă și o întrebare rămasă. Mulțumiți participanților, organizatorilor CDA și Universității de Vest din Timișoara. Indicați sursa deschisă, bibliografia și resursele. Contact: Adrian Marinescu · ETAMADE · [adrian@etamade.com](mailto:adrian@etamade.com). Reperele pedagogice din anexa originală sunt păstrate în bibliografie, nu demonstrează eficiența GitHub în sine. Codul QR este generat local de browser din linkul relativ ../bibliografie/. Într-un preview eligibil va indica bibliografia din acel preview, iar în producție pagina oficială. Verificați adresa și scanați codul înainte de atelier; după închiderea PR-ului folosiți codul din prezentarea oficială. În exportul offline, configurați adresa publică a copiei prin --site-url dacă este diferită de cea originală. AI: ChatGPT a sprijinit auditul, restructurarea, reformularea, implementarea și verificările de sursă; autorul trebuie să confirme verificarea finală înainte de a declara că a făcut-o.
+Reveniți la întrebarea inițială despre versiunea finală a unei lucrări. GitHub oferă dovezi despre etapele consemnate; interpretarea și responsabilitatea academică rămân ale oamenilor. Solicitați biletul de ieșire: un lucru învățat, o utilizare concretă și o întrebare rămasă. Mulțumiți participanților, organizatorilor CDA și Universității de Vest din Timișoara. Indicați sursa deschisă, bibliografia și resursele. Contact: Adrian Marinescu · ETAMADE · [adrian@etamade.com](mailto:adrian@etamade.com). Reperele pedagogice din anexa originală sunt păstrate în bibliografie, nu demonstrează eficiența GitHub în sine. Codul QR este generat local de browser din linkul relativ ../bibliografie/. Într-un preview eligibil va indica bibliografia din acel preview, iar în producție pagina oficială. Verificați adresa și scanați codul înainte de atelier; după închiderea PR-ului folosiți codul din prezentarea oficială. În exportul offline, configurați adresa publică a copiei prin --site-url dacă este diferită de cea originală. 
+
+Declarație privind utilizarea AI, conform informațiilor furnizate de autor:
+
+- Instrument: ChatGPT (OpenAI), model GPT-6.2, nivel de raționament Extra High.
+- Perioadă: 1–4 decembrie 2026.
+- Utilizare: structurarea și redactarea textului slide-urilor și a notelor, pornind de la schița autorului.
+- Decise și verificate de autor: mesajul central și ordinea ideilor.
+- Autorul își asumă întreaga responsabilitate pentru conținut.
+- Atribuire generată prin [AI Attribution](https://aiattribution.github.io/create-attribution): [AIA PAI SeCeNc Hin R GPT-6.2 - Extra High (ChatGPT) v1.0](https://aiattribution.github.io/statements/AIA-PAI-SeCeNc-Hin-R-?model=GPT%252D6.2%20%252D%20Extra%20High%20%28ChatGPT%29-v1.0).
+
+Asistența AI a inclus și auditul, restructurarea, reformularea, implementarea tehnică și verificări de sursă. Declarația de verificare a autorului se referă la mesajul central și ordinea ideilor; nu implică validarea independentă a tuturor afirmațiilor sau a tuturor referințelor.
 
 [ADĂUGAT – sursă: cerințele editoriale aprobate, transparență AI și acces la bibliografie]
 
