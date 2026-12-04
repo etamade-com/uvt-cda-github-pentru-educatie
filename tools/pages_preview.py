@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
-"""Aggregate GitHub Pages production and safe Markdown-only PR previews.
+"""Aggregate GitHub Pages production and safe Markdown/raster-image PR previews.
 
 Only the trusted default branch is checked out/executed. PR files are data, fetched through GitHub's
-contents API at an immutable SHA. Never publish PR HTML, JS, CSS or SVG.
+contents and Git object APIs at an immutable SHA. Never publish PR HTML, JS, CSS or SVG.
 """
 import argparse
 import base64
 from functools import lru_cache
 import html
+import hashlib
 import json
 import os
 from pathlib import Path
 import re
 import shutil
+import struct
+import zlib
 import urllib.parse
 import urllib.error
 import urllib.request
@@ -31,6 +34,12 @@ PREVIEW_FILES = (
 )
 MARKER = "<!-- cda-pages-preview -->"
 MAX_BYTES = 500_000
+ASSET_PREFIX = "docs/assets/"
+RASTER_SUFFIXES = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
+SAFE_ASSET_COMPONENT = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,127}")
+MAX_IMAGE_BYTES = 2_000_000
+MAX_PREVIEW_IMAGE_BYTES = 20_000_000
+MAX_PREVIEW_IMAGES = 100
 SHA = re.compile(r"[a-f0-9]{40}")
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 DEFAULT_BRANCH = os.environ.get("DEFAULT_BRANCH", "main")
@@ -152,6 +161,151 @@ def fetch_markdown(path, sha):
     return text
 
 
+def raster_path(path):
+    """Return a strictly scoped relative raster path; never accept active content."""
+    if not isinstance(path, str) or not path.startswith(ASSET_PREFIX):
+        return None
+    relative = path[len(ASSET_PREFIX):]
+    if Path(relative).suffix.lower() not in RASTER_SUFFIXES:
+        return None
+    parts = relative.split("/")
+    if len(relative) > 240 or not all(SAFE_ASSET_COMPONENT.fullmatch(p) for p in parts):
+        raise ValueError("Unsafe raster asset path")
+    return Path(*parts)
+
+
+def blob_id(data):
+    # Git object identity, not a cryptographic signature.
+    return hashlib.sha1(b"blob " + str(len(data)).encode("ascii") + b"\x00" + data,
+                        usedforsecurity=False).hexdigest()
+
+
+def validate_png(data):
+    """Check PNG chunk boundaries, CRCs, dimensions and final IEND; do not decode."""
+    if not data.startswith(b"\x89PNG\r\n\x1a\n"):
+        return False
+    offset = 8
+    ihdr = False
+    idat = False
+    while offset + 12 <= len(data):
+        size, kind = struct.unpack_from(">I4s", data, offset)
+        end = offset + 12 + size
+        if end > len(data):
+            return False
+        body = data[offset + 8:end - 4]
+        if zlib.crc32(kind + body) != struct.unpack_from(">I", data, end - 4)[0]:
+            return False
+        if not ihdr:
+            if kind != b"IHDR" or size != 13:
+                return False
+            width, height = struct.unpack_from(">II", body)
+            if not (0 < width <= 16384 and 0 < height <= 16384 and width * height <= 64_000_000):
+                return False
+            ihdr = True
+        elif kind == b"IHDR":
+            return False
+        if kind == b"IDAT":
+            idat = True
+        if kind == b"IEND":
+            return size == 0 and idat and end == len(data)
+        offset = end
+    return False
+
+
+def validate_raster(path, data):
+    """Container/signature checks, not a full decoder or malware scanner."""
+    suffix = path.suffix.lower()
+    if suffix == ".png":
+        valid = validate_png(data)
+    elif suffix in {".jpg", ".jpeg"}:
+        valid = len(data) >= 4 and data.startswith(b"\xff\xd8\xff") and data.endswith(b"\xff\xd9")
+    elif suffix == ".webp":
+        valid = (len(data) >= 20 and data[:4] == b"RIFF" and data[8:12] == b"WEBP"
+                 and int.from_bytes(data[4:8], "little") == len(data) - 8
+                 and data[12:16] in {b"VP8 ", b"VP8L", b"VP8X"}
+                 and 20 + int.from_bytes(data[16:20], "little") <= len(data))
+    elif suffix == ".gif":
+        valid = (len(data) >= 14 and data[:6] in {b"GIF87a", b"GIF89a"}
+                 and data[6:8] != b"\x00\x00" and data[8:10] != b"\x00\x00"
+                 and data.endswith(b"\x3b"))
+    else:
+        valid = False
+    if not valid:
+        raise ValueError("Invalid raster image: " + path.as_posix())
+
+
+def raster_manifest(sha):
+    """Read immutable Git tree metadata; mode checks reject symlinks and submodules."""
+    if not SHA.fullmatch(sha):
+        raise ValueError("Invalid PR SHA")
+    commit = api(f"/repos/{REPO}/git/commits/{sha}")
+    tree_sha = (commit.get("tree") or {}).get("sha", "")
+    if not SHA.fullmatch(tree_sha):
+        raise ValueError("Invalid PR tree SHA")
+    tree = api(f"/repos/{REPO}/git/trees/{tree_sha}?recursive=1")
+    if tree.get("truncated") or not isinstance(tree.get("tree"), list):
+        raise ValueError("Incomplete PR tree")
+    images = {}
+    for entry in tree["tree"]:
+        path = raster_path(entry.get("path"))
+        if path is None:
+            continue
+        if (entry.get("type") != "blob" or entry.get("mode") != "100644"
+                or not SHA.fullmatch(entry.get("sha") or "")
+                or type(entry.get("size")) is not int
+                or not 0 < entry["size"] <= MAX_IMAGE_BYTES):
+            raise ValueError("Not a permitted regular raster asset: " + path.as_posix())
+        if path in images:
+            raise ValueError("Duplicate raster asset path")
+        images[path] = entry
+        if len(images) > MAX_PREVIEW_IMAGES:
+            raise ValueError("Too many raster assets in PR")
+    return images
+
+
+def fetch_raster(path, entry):
+    # Fetch by blob SHA from the tree, not a mutable ref or an arbitrary URL.
+    sha = entry["sha"]
+    item = api(f"/repos/{REPO}/git/blobs/{sha}")
+    if item.get("encoding") != "base64" or item.get("size") != entry["size"]:
+        raise ValueError("Unexpected raster blob metadata")
+    data = base64.b64decode("".join(item["content"].split()), validate=True)
+    if len(data) != entry["size"] or len(data) > MAX_IMAGE_BYTES or blob_id(data) != sha:
+        raise ValueError("Raster blob size or identity mismatch")
+    validate_raster(path, data)
+    return data
+
+
+def sync_preview_assets(target, sha):
+    """Overlay only raster assets on the trusted preview; production is untouched."""
+    manifest = raster_manifest(sha)
+    root = target / "assets"
+    root.mkdir(exist_ok=True)
+    # A missing raster in the PR snapshot means deletion, but never delete
+    # trusted CSS, JavaScript, SVG or other non-raster files.
+    for existing in root.rglob("*"):
+        if not existing.is_file() or existing.is_symlink():
+            continue
+        relative = raster_path(ASSET_PREFIX + existing.relative_to(root).as_posix())
+        if relative is not None and relative not in manifest:
+            existing.unlink()
+    changed_bytes = 0
+    for relative, entry in sorted(manifest.items()):
+        destination = root / relative
+        if not destination.resolve().is_relative_to(root.resolve()) or destination.is_symlink():
+            raise ValueError("Raster destination escapes preview assets")
+        # Identical approved assets need no extra blob API calls.
+        if (destination.is_file() and destination.stat().st_size == entry["size"]
+                and blob_id(destination.read_bytes()) == entry["sha"]):
+            continue
+        changed_bytes += entry["size"]
+        if changed_bytes > MAX_PREVIEW_IMAGE_BYTES:
+            raise ValueError("Raster overlay exceeds per-preview byte limit")
+        data = fetch_raster(relative, entry)
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_bytes(data)
+
+
 def copy_production(destination):
     shutil.copytree(ROOT / "docs", destination)
     if (destination / "preview").exists():
@@ -201,9 +355,10 @@ def build(output):
             continue
         target = preview_root / f"pr-{number}"
         try:
-            # Copy only trusted default-branch assets; proposed Markdown is JSON-encoded
-            # and consumed as text by the existing safe DOM renderer.
+            # Copy trusted site code, overlay only validated raster data, then
+            # JSON-encode proposed Markdown for the safe DOM renderer.
             shutil.copytree(ROOT / "docs", target)
+            sync_preview_assets(target, sha)
             for path in PREVIEW_FILES:
                 text = fetch_markdown(path, sha)
                 destination = target / path.removeprefix("docs/")
@@ -254,14 +409,14 @@ def notify():
                 f"- [Prezentarea demonstrativă]({url}prezentare/seminar-exemplu.html)\n"
                 f"- [Ghidul de seminar]({url}seminar/)\n\n"
                 f"Versiune PR: `{entry['sha'][:12]}`. "
-                "Sunt previzualizate textele Markdown, cu interfața aprobată din ramura implicită. "
+                "Sunt previzualizate textele Markdown și imaginile raster validate, cu interfața aprobată din ramura implicită. "
                 "Pagina este publică și va fi eliminată la închiderea PR-ului."
             )
         else:
             body = (
                 f"{MARKER}\n### Previzualizare indisponibilă\n\n"
                 "Previzualizarea este disponibilă pentru PR-uri fără statut de draft, "
-                "din ramurile aceluiași repository, deschise de persoane cu drept de scriere, cu surse Markdown valide. "
+                "din ramurile aceluiași repository, deschise de persoane cu drept de scriere, cu surse Markdown și imagini raster valide. "
                 "Verificați jurnalul workflow-ului dacă PR-ul îndeplinește condițiile."
             )
         if not internal_pr(pr):
