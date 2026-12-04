@@ -42,6 +42,7 @@ Bine ați venit! Nu trebuie să știți să programați. Pornim de la o fișă d
 - [GitHub Education și Copilot](05-resurse/github-education.md).
 - [Cine poate modifica materialele?](05-resurse/acces-si-colaborare.md) — colaborare și publicare în siguranță.
 - [Repere pedagogice și bibliografie](05-resurse/bibliografie.md).
+- [Elaborarea prezentărilor academice cu GenAI — prompt reutilizabil](05-resurse/prompt-genai-prezentari-academice.md) — resursă opțională, adaptată din metodologia atelierului susținut de Conf. univ. dr. Gabriela Grosseck și Lect. univ. dr. Dana Carleta Crăciun la CDA 2026–UVT.
 
 ## Reutilizarea materialelor și protecția datelor
 

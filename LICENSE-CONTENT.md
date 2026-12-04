@@ -25,6 +25,8 @@ Licența [MIT](LICENSE) se aplică exclusiv codului software original (HTML, CSS
 
 Siglele și mărcile ETAMADE, CDA și UVT, resursele grafice din `docs/assets/brand/`, precum și conținutul aparținând terților (inclusiv operele citate sau către care trimit linkurile bibliografice) nu fac obiectul licențelor MIT sau CC BY 4.0 acordate prin acest repository. Consultați [creditele](CREDITS.md) și drepturile titularilor. În adaptările destinate altor contexte, înlocuiți sau eliminați siglele pentru care nu aveți permisiune de reutilizare. Menționarea autorului și a sursei nu impune păstrarea siglelor.
 
+Promptul original prezentat în atelierul „Elaborarea de materiale didactice folosind GenAI” (Gabriela Grosseck și Dana Carleta Crăciun, CDA–UVT 2026) este material al terților. Acordul de integrare comunicat de organizator nu este o licență CC BY 4.0 sau MIT pentru textul original. Versiunea de lucru adaptată și statutul drepturilor sunt explicate în [documentația dedicată](05-resurse/prompt-genai-prezentari-academice.md).
+
 Nu sunt acordate drepturi asupra datelor personale sau materialelor confidențiale. Licențele nu modifică excepțiile sau limitările legale aplicabile.
 
 ## English summary
