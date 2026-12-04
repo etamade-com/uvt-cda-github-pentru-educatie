@@ -11,12 +11,16 @@ Senior Software Engineer și AI Ambassador · Fondator ETAMADE
 
 E-mail: [adrian@etamade.com](mailto:adrian@etamade.com) · [LinkedIn](https://www.linkedin.com/in/adrian-marinescu-ch/)
 
+[QR: Accesați resursele atelierului](../)
+
 > [CDA 2026](https://cda.uvt.ro/conferinta-cda-2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 <!-- notes
 Durată: 1 min · 10:15–10:16. Sursa: slide-urile 1 ale ediției inițiale (blob 6f18dcdf1aa4).
 
 Bună dimineața! În activitatea mea profesională folosesc instrumente care permit echipelor să documenteze evoluția proiectelor. Astăzi vom vedea cum putem transfera aceste metode în mediul universitar. Nu este necesar să știm să programăm. Vom lucra cu documente, propuneri și feedback pentru a urmări dezvoltarea unui material didactic sau a unei lucrări de cercetare. Prezentarea este deschisă în browser și constituie ea însăși un exemplu de material versionat.
+
+Codul QR este generat local de browser din linkul relativ ../. Într-un preview eligibil va indica pagina principală a preview-ului, iar în producție pagina principală a proiectului. Verificați adresa și scanați codul înainte de atelier; după închiderea PR-ului utilizați codul din prezentarea oficială. În exportul offline, configurați adresa publică a copiei prin --site-url dacă este diferită de cea originală.
 
 Licență pentru materialul didactic original: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Autor: Adrian Marinescu (ETAMADE). Sursa: https://github.com/etamade-com/uvt-cda-github-pentru-educatie. La reutilizare, indicați modificările; siglele și materialele terților sunt excluse.
 
