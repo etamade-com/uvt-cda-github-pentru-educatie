@@ -37,19 +37,6 @@ function toSlide(data,n,total){
   const callouts=nodes.filter(n=>n.tagName==='BLOCKQUOTE');
   const before=[];const cards=[];let card=null;
   nodes.forEach(node=>{if(node.tagName==='BLOCKQUOTE')return;if(node.tagName==='H2'){card=el('section','slide-card');card.append(node);cards.push(card);}else if(card){card.append(node);}else{before.push(node);}});
-  // A standalone QR link on a cover belongs beside the heading, not in the body.
-  if(data.layout==='cover'){
-    const qrIndex=before.findIndex(node=>{
-      const link=node.firstElementChild;
-      return node.tagName==='P' && node.children.length===1 && link?.matches('a.qr-link') && node.textContent.trim()===link.textContent.trim();
-    });
-    if(qrIndex!==-1){
-      const [qr]=before.splice(qrIndex,1);
-      qr.classList.add('cover-qr');
-      head.classList.add('cover-header-with-qr');
-      head.append(qr);
-    }
-  }
   if(data.layout==='steps')cards.forEach((c,j)=>c.prepend(el('span','step-number',String(j+1).padStart(2,'0'))));
   if(data.layout==='code'&&before.length===1&&before[0].tagName==='PRE'&&cards.length===1){const mix=el('div','mixed-grid');mix.append(before[0],cards[0]);content.append(mix);}
   else{before.forEach(n=>content.append(n));if(cards.length){const grid=el('div','card-grid');let cols=cards.length<=3?cards.length:cards.length===4?2:cards.length===5&&data.layout==='steps'?5:3;grid.style.setProperty('--cols',cols);cards.forEach(c=>grid.append(c));content.append(grid);}}
