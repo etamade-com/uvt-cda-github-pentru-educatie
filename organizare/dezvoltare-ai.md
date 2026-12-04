@@ -24,6 +24,7 @@ Consultați [DESIGN.md](../DESIGN.md) pentru paleta, tipografia, componentele ș
 | docs/prezentare/seminar-exemplu.md | Prezentarea demonstrativă |
 | docs/seminar/ghid.md | Ghidul online demonstrativ |
 | docs/assets/site.js | Renderer Markdown comun, validare URL, legături către repository, încărcare surse |
+| docs/assets/qr.js și docs/assets/vendor/qrcode.js | Coduri QR locale, rezolvarea adreselor relative și encoder MIT fixat la o revizie upstream |
 | docs/assets/deck.js | Parsare, navigare, cuprins, note, editor local, export sursă |
 | docs/assets/base.css, deck.css, brand/ | Aspect, accesibilitate, resurse grafice locale |
 | tools/export-offline.py | Export autonom HTML, fără dependențe |
@@ -40,11 +41,13 @@ Consultați [DESIGN.md](../DESIGN.md) pentru paleta, tipografia, componentele ș
 - Linkurile de tip ../../ din prezentare sunt interpretate ca legături către fișiere GitHub; cele către resurse publicate pe site trebuie să rămână relative. Verificați comportamentul în producție, preview, offline și în copii ale șablonului.
 - Nu tratați notele ascunse ca informații private. Sunt accesibile în sursa Markdown.
 
+- Extensia Markdown `[QR: Etichetă](../bibliografie/)` rezolvă URL-ul din contextul paginii curente, generează SVG prin DOM, fără HTML brut sau API extern. Versiunea statică păstrează linkul textual. Exportul offline include encoderul și licența; `--site-url` configurează destinația publică. Nu transformați QR în imagine generată de un serviciu extern.
+
 ## Publicare: contracte de păstrat
 
 Site-ul oficial provine din directorul docs al ramurii implicite. GitHub Actions publică un singur artefact cu site-ul oficial și directoarele preview/pr-N/. Scriptul reconstruiește agregatul; nu există o ramură gh-pages obligatorie. Detaliile actuale ale autorizării și limitele sunt în [pages-preview.md](pages-preview.md).
 
-Preview-ul utilizează HTML, CSS și JS din ramura de încredere și aceste trei surse de text de la SHA-ul PR-ului: docs/prezentare/slide-uri.md, docs/prezentare/seminar-exemplu.md și docs/seminar/ghid.md. Acestea sunt salvate ca JSON pentru consum de către renderer; nu ca documente HTML navigabile. Imaginile raster PNG/JPEG/WebP/GIF din docs/assets/ sunt sincronizate din arborele Git imuabil, cu validarea căii, modului 100644, extensiei, structurii/semnăturii, identității blobului și limitelor de resurse. Codul, SVG și alte fișiere nu sunt preluate din PR. Consultați ghidul Pages pentru limite și depanarea startup_failure. Metadatele cda-preview-ref și cda-preview-number identifică versiunea, iar cda-repository și cda-default-branch configurează legăturile. Păstrați linkurile către SHA și separarea producției de preview. Nu promiteți că o modificare a designului din PR este afișată în preview.
+Preview-ul utilizează HTML, CSS și JS din ramura de încredere și sursele autorizate de text de la SHA-ul PR-ului: docs/prezentare/slide-uri.md, docs/prezentare/seminar-exemplu.md, docs/seminar/ghid.md și 05-resurse/bibliografie.md (numai dacă pagina bibliografiei există în ramura de încredere). Acestea sunt salvate ca JSON pentru consum de către renderer; nu ca documente HTML navigabile. Imaginile raster PNG/JPEG/WebP/GIF din docs/assets/ sunt sincronizate din arborele Git imuabil, cu validarea căii, modului 100644, extensiei, structurii/semnăturii, identității blobului și limitelor de resurse. Codul, SVG și alte fișiere nu sunt preluate din PR. Consultați ghidul Pages pentru limite și depanarea startup_failure. Metadatele cda-preview-ref și cda-preview-number identifică versiunea, iar cda-repository și cda-default-branch configurează legăturile. Păstrați linkurile către SHA și separarea producției de preview. Nu promiteți că o modificare a designului din PR este afișată în preview.
 
 Politica GitHub și setările administratorului pot împiedica declanșarea automată; documentați alternativa manuală autorizată, nu eliminarea protecțiilor. Toate preview-urile publicate trebuie tratate ca publice. noindex nu oferă control de acces.
 

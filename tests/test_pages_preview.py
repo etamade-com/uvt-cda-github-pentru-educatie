@@ -206,6 +206,36 @@ class RasterPreviewTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 preview.sync_preview_assets(self.target, self.sha)
 
+    def test_bibliography_uses_pr_data_and_trusted_page_shell(self):
+        source = Path(self.temp.name) / "repo"
+        docs = source / "docs"
+        (docs / "assets").mkdir(parents=True)
+        for file in preview.PREVIEW_FILES:
+            path = source / file
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text("# Original", encoding="utf-8")
+        bibliography = docs / "bibliografie"
+        bibliography.mkdir()
+        (bibliography / "index.html").write_text("<html><head></head><body>Trusted</body></html>", encoding="utf-8")
+        output = Path(self.temp.name) / "out-bibliography"
+        envfile = Path(self.temp.name) / "output-bibliography"
+        candidate = pr()
+        candidate["number"] = 11
+        def content(path, sha):
+            self.assertEqual(sha, candidate["head"]["sha"])
+            return "# Bibliografie PR" if path == "05-resurse/bibliografie.md" else "# Slide PR"
+        with patch.object(preview, "ROOT", source), patch.object(preview, "REPO", "example/materiale"), \
+                patch.object(preview, "DEFAULT_BRANCH", "main"), patch.object(preview, "open_prs", return_value=[candidate]), \
+                patch.object(preview, "eligible", return_value=True), \
+                patch.object(preview.discovery, "render_production"), patch.object(preview, "annotate_site"), \
+                patch.object(preview, "sync_preview_assets"), patch.object(preview, "fetch_markdown", side_effect=content), \
+                patch.dict(os.environ, {"GITHUB_OUTPUT": str(envfile)}):
+            preview.build(output)
+        target = output / "preview" / "pr-11" / "bibliografie"
+        self.assertIn("Trusted", (target / "index.html").read_text(encoding="utf-8"))
+        self.assertEqual(json.loads((target / "bibliografie.json").read_text(encoding="utf-8")), "# Bibliografie PR")
+        self.assertFalse((output / "bibliografie" / "bibliografie.json").exists())
+
     def test_build_rejects_invalid_asset_without_publishing_partial_preview(self):
         source = Path(self.temp.name) / "repo"
         docs = source / "docs"
