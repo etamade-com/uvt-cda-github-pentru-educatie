@@ -8,6 +8,14 @@
 
 Bine ați venit! Nu trebuie să știți să programați. Pornim de la o fișă de seminar și învățăm să o revizuim, să urmărim istoricul modificărilor și să lucrăm împreună, direct în browser.
 
+**⭐ V-a plăcut materialul și v-a fost de folos?** Vă invităm să acordați un **Star** [repository-ului pe GitHub](https://github.com/etamade-com/uvt-cda-github-pentru-educatie). Este un gest simplu de apreciere, care ajută și alte cadre didactice să descopere aceste resurse. Vă mulțumim pentru susținere!
+
+Pentru a acorda un Star, autentificați-vă pe GitHub și apăsați butonul **Star** din partea dreaptă sus a paginii acestui repository. După apăsare, butonul va afișa **Starred**.
+
+[![Captură din documentația GitHub: butonul Star evidențiat în partea dreaptă sus a unui repository.](05-resurse/imagini/github-star.png)](https://github.com/etamade-com/uvt-cda-github-pentru-educatie)
+
+*Sursa imaginii: [GitHub Docs — Saving repositories with stars](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars), [CC BY 4.0](https://github.com/github/docs/blob/main/LICENSE). Captură ilustrativă, nemodificată.*
+
 ## Începeți aici
 
 | Pas | Ce facem | Timp orientativ |

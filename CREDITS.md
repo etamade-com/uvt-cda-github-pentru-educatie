@@ -23,3 +23,7 @@ Acesta este suportul atelierului, nu site-ul oficial al conferinței sau al univ
 ## Componentă software terță
 
 - **QR Code Generator for JavaScript** — Kazuhiko Arase, copyright 2009, licență MIT. Versiunea locală este preluată nemodificată din [qrcode-generator, revizia 83b7e8f](https://github.com/kazuhikoarase/qrcode-generator/tree/83b7e8fe3fddd3b0368dbafd6ce56995bd25e3c8/js/dist). [Textul licenței componentei](docs/assets/vendor/LICENSE-qrcode.txt). Encoderul nu transmite URL-urile către un serviciu extern.
+
+## Captură instructivă — GitHub Star
+
+- `05-resurse/imagini/github-star.png`: GitHub Docs, [Saving repositories with stars](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars), [captura originală](https://github.com/github/docs/blob/main/assets/images/help/stars/starring-a-repository.png), [CC BY 4.0](https://github.com/github/docs/blob/main/LICENSE). Reprodusă nemodificat. Mărcile GitHub rămân ale titularilor; captura nu face obiectul licenței acordate pentru materialele originale ale atelierului.
