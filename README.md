@@ -8,6 +8,8 @@
 
 Bine ați venit! Nu trebuie să știți să programați. Pornim de la o fișă de seminar și învățăm să o revizuim, să urmărim istoricul modificărilor și să lucrăm împreună, direct în browser.
 
+**⭐ V-a plăcut materialul și v-a fost de folos?** Vă invităm să acordați un **Star** [repository-ului pe GitHub](https://github.com/etamade-com/uvt-cda-github-pentru-educatie). Este un gest simplu de apreciere, care ajută și alte cadre didactice să descopere aceste resurse. Vă mulțumim pentru susținere!
+
 ## Începeți aici
 
 | Pas | Ce facem | Timp orientativ |
